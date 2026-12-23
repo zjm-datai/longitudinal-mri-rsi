@@ -1,0 +1,22 @@
+{
+  "audit_ok": true,
+  "prediction_count": 15,
+  "valid_json": 15,
+  "change_label_in_prompt": false,
+  "current_report_in_prompt": false,
+  "protected_artifacts_unchanged": true,
+  "resources": {
+    "seconds": 162.41120386123657,
+    "max_device_used_mib": 6276,
+    "max_temperature_c": 42,
+    "peak_allocated_bytes": 5845029376
+  },
+  "gpu_after": {
+    "index": 0,
+    "uuid": "GPU-38254df3-77d1-cc59-a66d-7654ad1ca955",
+    "total_mib": 46068,
+    "free_mib": 45454,
+    "utilization_gpu": 0,
+    "pids": []
+  }
+}

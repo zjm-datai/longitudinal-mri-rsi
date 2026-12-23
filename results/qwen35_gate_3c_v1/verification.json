@@ -1,0 +1,55 @@
+{
+  "audit_ok": true,
+  "stage_calls": 45,
+  "counts_by_stage": {
+    "report_extraction": 15,
+    "visual_gate_wrong_patient_card": 15,
+    "visual_gate_true_report": 5,
+    "visual_gate_no_image": 5,
+    "corrected_adapter_card_solver": 5
+  },
+  "text_gate_allowed": 5,
+  "gate_diagnosis": {
+    "visual_gate_true_report": {
+      "reason_too_long": 2,
+      "valid": 3
+    },
+    "visual_gate_no_image": {
+      "valid": 5
+    },
+    "visual_gate_wrong_patient_card": {
+      "valid": 11,
+      "reason_too_long": 4
+    }
+  },
+  "gate_intended_verdict_before_length_policy": {
+    "visual_gate_true_report": {
+      "not_supported": 5
+    },
+    "visual_gate_no_image": {
+      "uncertain": 5
+    },
+    "visual_gate_wrong_patient_card": {
+      "not_supported": 15
+    }
+  },
+  "true_gate_supported": 0,
+  "full_gate_equals_image_only": true,
+  "text_gate_metrics_recomputed": true,
+  "full_gate_metrics_recomputed": true,
+  "protected_artifacts_unchanged": true,
+  "resources": {
+    "seconds": 305.0484788417816,
+    "max_device_used_mib": 6296,
+    "max_temperature_c": 43,
+    "peak_allocated_bytes": 5845029376
+  },
+  "gpu_after": {
+    "index": 0,
+    "uuid": "GPU-38254df3-77d1-cc59-a66d-7654ad1ca955",
+    "total_mib": 46068,
+    "free_mib": 45454,
+    "utilization_gpu": 0,
+    "pids": []
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "image_only": {
+    "n": 15,
+    "correct": 11,
+    "accuracy": 0.7333333333333333,
+    "macro_f1": 0.4580392156862745,
+    "macro_f1_fixed_classes": 5,
+    "balanced_accuracy": 0.5083333333333333,
+    "all_five_classes_present": true,
+    "class_support": {
+      "new": 1,
+      "resolved": 1,
+      "increased": 2,
+      "decreased": 3,
+      "stable": 8
+    },
+    "per_class_recall": {
+      "new": 0.0,
+      "resolved": 0.0,
+      "increased": 1.0,
+      "decreased": 0.6666666666666666,
+      "stable": 0.875
+    },
+    "confusion_matrix": {
+      "new": {
+        "new": 0,
+        "resolved": 0,
+        "increased": 1,
+        "decreased": 0,
+        "stable": 0,
+        "invalid_or_missing": 0
+      },
+      "resolved": {
+        "new": 0,
+        "resolved": 0,
+        "increased": 0,
+        "decreased": 0,
+        "stable": 1,
+        "invalid_or_missing": 0
+      },
+      "increased": {
+        "new": 0,
+        "resolved": 0,
+        "increased": 2,
+        "decreased": 0,
+        "stable": 0,
+        "invalid_or_missing": 0
+      },
+      "decreased": {
+        "new": 0,
+        "resolved": 0,
+        "increased": 0,
+        "decreased": 2,
+        "stable": 1,
+        "invalid_or_missing": 0
+      },
+      "stable": {
+        "new": 0,
+        "resolved": 0,
+        "increased": 0,
+        "decreased": 1,
+        "stable": 7,
+        "invalid_or_missing": 0
+      }
+    }
+  },
+  "deterministic_evidence": {
+    "n": 15,
+    "correct": 8,
+    "accuracy": 0.5333333333333333,
+    "macro_f1": 0.32,
+    "macro_f1_fixed_classes": 5,
+    "balanced_accuracy": 0.31666666666666665,
+    "all_five_classes_present": true,
+    "class_support": {
+      "new": 1,
+      "resolved": 1,
+      "increased": 2,
+      "decreased": 3,
+      "stable": 8
+    },
+    "per_class_recall": {
+      "new": 0.0,
+      "resolved": 0.0,
+      "increased": 0.5,
+      "decreased": 0.3333333333333333,
+      "stable": 0.75
+    },
+    "confusion_matrix": {
+      "new": {
+        "new": 0,
+        "resolved": 0,
+        "increased": 1,
+        "decreased": 0,
+        "stable": 0,
+        "invalid_or_missing": 0
+      },
+      "resolved": {
+        "new": 1,
+        "resolved": 0,
+        "increased": 0,
+        "decreased": 0,
+        "stable": 0,
+        "invalid_or_missing": 0
+      },
+      "increased": {
+        "new": 0,
+        "resolved": 0,
+        "increased": 1,
+        "decreased": 0,
+        "stable": 1,
+        "invalid_or_missing": 0
+      },
+      "decreased": {
+        "new": 0,
+        "resolved": 1,
+        "increased": 1,
+        "decreased": 1,
+        "stable": 0,
+        "invalid_or_missing": 0
+      },
+      "stable": {
+        "new": 1,
+        "resolved": 0,
+        "increased": 0,
+        "decreased": 1,
+        "stable": 6,
+        "invalid_or_missing": 0
+      }
+    }
+  },
+  "valid_json": 15,
+  "prediction_count": 15,
+  "claim_limit": "same 15 validation patients; diagnostic interface comparison",
+  "evidence_sentence_counts": {
+    "2": 12,
+    "1": 3
+  }
+}

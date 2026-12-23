@@ -1,0 +1,28 @@
+{
+  "repo": "mlinslab/neurovfm-encoder",
+  "revision": "d5194fc70a162185f8ef062e362bd522a35312a9",
+  "kind": "official_encoder_config_weights_and_readme_download",
+  "downloaded_bytes": 286580090,
+  "files": [
+    {
+      "name": "config.json",
+      "bytes": 385,
+      "sha256": "c7a4ef6aa982611f067b36aa3a9847fe4f20798dbd6642ff58d210100bbfaef9",
+      "seconds": 1.15
+    },
+    {
+      "name": "README.md",
+      "bytes": 3663,
+      "sha256": "e4eff33fd5901f663d9d2f79b94381dcb136924ca53c53b3f4bec9125ce74022",
+      "seconds": 1.42
+    },
+    {
+      "name": "pytorch_model.bin",
+      "bytes": 286576042,
+      "sha256": "744cf058edf34be85118dd2b5410da6fa50dc0ebad648c73ead86eceb1398fc7",
+      "seconds": 41.02
+    }
+  ],
+  "training_started": false,
+  "license": "see downloaded upstream README; no separate license file declared in model card metadata"
+}

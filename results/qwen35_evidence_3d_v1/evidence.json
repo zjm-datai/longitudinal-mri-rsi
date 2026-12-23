@@ -1,0 +1,239 @@
+{
+  "method": "deterministic lexical sentence selection",
+  "cases": [
+    {
+      "case_id": "04dd891b58c4557e7a4f",
+      "report_sha256": "5dca5fde7cdfb824ff41ccd16a011579984e65087f4d977daaf824651f75a16e",
+      "evidence": {
+        "sentences": [
+          "In the initial examination, similar lesions were observed in the right frontal type subcortical area, pulvinar, posterior limb and genu of the internal capsule, and splenium of the corpus callosum bilaterally, and focal nodular contrast enhancements were observed in these areas.",
+          "With loss of mass effect, turned into volume loss, gliosis and cystic degeneration areas, primarily involving the parenchyma adjacent to the right atrium, temporal and occipital horn, but sequel changes in the right temporal subcortical area, parahippocampal and hippocampal gyrus, pulvinar, internal capsule and thalamus areas."
+        ],
+        "candidate_count": 5,
+        "candidate_indices": [
+          9,
+          18
+        ],
+        "method": "lexical_positive_lesion_location_sentence_v1"
+      }
+    },
+    {
+      "case_id": "06a2ac7e1595341aa61d",
+      "report_sha256": "47012148da3ffd3d11aaee83dac946de7ab0a00b8d68c819c00f1ce989c6caea",
+      "evidence": {
+        "sentences": [
+          "Bilateral parieto-occipital cortical laminar necrosis converted, posterior watershed zone infarcts are present..",
+          "Additionally, chronic lacunar infarcts <3 mm in diameter are present in the left cerebellar, right temporal, and bilateral centrum semiovale.."
+        ],
+        "candidate_count": 4,
+        "candidate_indices": [
+          7,
+          8
+        ],
+        "method": "lexical_positive_lesion_location_sentence_v1"
+      }
+    },
+    {
+      "case_id": "0909eb48327eced5b223",
+      "report_sha256": "0fe09849be34591366736dfcae9c39e3088148861ce05947c6cd3642f03b948e",
+      "evidence": {
+        "sentences": [
+          "Findings: Bilateral centrum semiovale, frontal subcortical white matter: non-specific appearance sequela ischemic-gliotic foci are observed.",
+          "Impression: \"Bilateral centrum semiovale, frontal subcortical white matter non-specific appearance sequela ischemic-gliotic foci."
+        ],
+        "candidate_count": 2,
+        "candidate_indices": [
+          5,
+          17
+        ],
+        "method": "lexical_positive_lesion_location_sentence_v1"
+      }
+    },
+    {
+      "case_id": "244941edce43ca9728c3",
+      "report_sha256": "ad9355132f61e9e978b695e74d92545953f007604adc5550e370e7adacf26326",
+      "evidence": {
+        "sentences": [
+          "The dimensions of the right occipital metastasis with a 3 mm diameter detected in the previous examination are stable.",
+          "Right occipital 3 mm diameter solitary parenchymal metastasis with stable dimensions and added minimal peripheral edema.."
+        ],
+        "candidate_count": 2,
+        "candidate_indices": [
+          6,
+          12
+        ],
+        "method": "lexical_positive_lesion_location_sentence_v1"
+      }
+    },
+    {
+      "case_id": "2c40e1563646df455f33",
+      "report_sha256": "86fa26f3b3fdc64c139afca4d4700fc6e1f9ad444661d3846a4d9d7dfe917674",
+      "evidence": {
+        "sentences": [
+          "Several gliotic lesions are present in the cerebral white matter.",
+          "The expansile metastasis in the left parietal bone has regressed"
+        ],
+        "candidate_count": 2,
+        "candidate_indices": [
+          5,
+          11
+        ],
+        "method": "lexical_positive_lesion_location_sentence_v1"
+      }
+    },
+    {
+      "case_id": "2c6f62470865db2276af",
+      "report_sha256": "39ed5521af4d2d3d890a0551c40c9f1e0878b51e96c43d699516a5c9a67611ed",
+      "evidence": {
+        "sentences": [
+          "The surgical cavity and peripheral edema of the partially excised mass of 6 cm diameter originating from the vermis and left cerebellum have decreased",
+          "A cyst measuring 2.5 x 1 cm within the 4th ventricle, with non-enhancing walls, adherent to the left ependymal surface of the residual tumor, has transformed into a tubular structure measuring 15 x 6 mm (FLAIR coronal 126-134).."
+        ],
+        "candidate_count": 4,
+        "candidate_indices": [
+          7,
+          9
+        ],
+        "method": "lexical_positive_lesion_location_sentence_v1"
+      }
+    },
+    {
+      "case_id": "5428dee610831169524e",
+      "report_sha256": "c406f6b977c3b31a387d44fdd16d993b867baec1ce69984babfb4a7d78e62d75",
+      "evidence": {
+        "sentences": [
+          "o The expansile mass narrows the right frontal horn and frontal sulci.",
+          "Locally recurrent mass in the right frontal lobe, infiltrating the corpus callosum, developed over 3 months.."
+        ],
+        "candidate_count": 2,
+        "candidate_indices": [
+          8,
+          14
+        ],
+        "method": "lexical_positive_lesion_location_sentence_v1"
+      }
+    },
+    {
+      "case_id": "9dc4a4503d0cf02a9f72",
+      "report_sha256": "62e2623eef3802eb5528ecde283f039a34f524be6f44900ec77dff0a1d384654",
+      "evidence": {
+        "sentences": [
+          "* There are widespread demyelinating plaques in the genu of the corpus callosum, periventricular white matter, and juxtacortical areas.",
+          "Impression: * Widespread demyelinating plaques in the cerebral white matter, stable in number over the 1-year period, all inactive in nature."
+        ],
+        "candidate_count": 3,
+        "candidate_indices": [
+          7,
+          11
+        ],
+        "method": "lexical_positive_lesion_location_sentence_v1"
+      }
+    },
+    {
+      "case_id": "9e68da3c04564ffbabf5",
+      "report_sha256": "bd522b5fd9ff21bd429618f75cba17d70f55f184be74bf3b9ef68cb15e999928",
+      "evidence": {
+        "sentences": [
+          "Unrelated to the mass defined above, there is a 2 cm diameter hemangioma-like calcified mass located in the right lateral ventricle trigone, choroid plexus glomus, and ependymal-subependymal tissues, forming adhesions and retractions.",
+          "Focal enlargement in the occipital horn related to adhesion and retraction has occurred, and cystic perivascular enlargements extending to the occipital and parietal subcortical areas have formed."
+        ],
+        "candidate_count": 7,
+        "candidate_indices": [
+          12,
+          14
+        ],
+        "method": "lexical_positive_lesion_location_sentence_v1"
+      }
+    },
+    {
+      "case_id": "c8230d9e35f12895b985",
+      "report_sha256": "f604b8fcbab088b67595602b729ef90902b3f975c0a2d06e44586b8e0cd25467",
+      "evidence": {
+        "sentences": [
+          "An intra-axial lesion measuring 5 mm in diameter is present in the parasagittal region of the right occipital lobe (scan number 802 slice 79), evaluated as suspicious for metastasis.",
+          "Otherwise, it is understood that the other metastatic lesions observed in both cerebral hemispheres on the examination dated [date_1] have disappeared."
+        ],
+        "candidate_count": 3,
+        "candidate_indices": [
+          3,
+          5
+        ],
+        "method": "lexical_positive_lesion_location_sentence_v1"
+      }
+    },
+    {
+      "case_id": "cc4e7270452b9cc4736b",
+      "report_sha256": "906646775829633b947c6fa2e01028c63c91cbc7f4d5e430ec29fa680cd86c79",
+      "evidence": {
+        "sentences": [
+          "In the right hemisphere at the superior temporal gyrus and inferior frontal gyrus locations, sequel encephalomalacia and surrounding gliosis are observed.",
+          "Additionally, at the subinsular location, a sequel gliotic area extending towards the head of the caudate nucleus is observed."
+        ],
+        "candidate_count": 3,
+        "candidate_indices": [
+          6,
+          7
+        ],
+        "method": "lexical_positive_lesion_location_sentence_v1"
+      }
+    },
+    {
+      "case_id": "d61197951c1919e8372e",
+      "report_sha256": "c0ec34d9c5054679a4d6c5e0c08d6415c6e5a8100f6646e84aa2c26a02e9b0ee",
+      "evidence": {
+        "sentences": [
+          "Leptomeningeal metastases causing focal subpial edema located on the bilateral vermis and superior cerebellar peduncles, also found in the patient's previous examination, are stable.."
+        ],
+        "candidate_count": 1,
+        "candidate_indices": [
+          6
+        ],
+        "method": "lexical_positive_lesion_location_sentence_v1"
+      }
+    },
+    {
+      "case_id": "d8ce443f83220d2ab222",
+      "report_sha256": "8e77441ae14b29136a52b0e5aed422cf038f0ff9deec1d12f636c4f436f11f78",
+      "evidence": {
+        "sentences": [
+          "An intra-axial lesion measuring approximately 4x6 mm in size in the subcortical white matter of the left temporal lobe, showing contrast enhancement following IV contrast agent, was observed."
+        ],
+        "candidate_count": 1,
+        "candidate_indices": [
+          3
+        ],
+        "method": "lexical_positive_lesion_location_sentence_v1"
+      }
+    },
+    {
+      "case_id": "ddb14d921ce92ade3a0a",
+      "report_sha256": "46cc00db5dadf1ba0e78fe074c70256c4550a6e3e839d734030e3e63d0b2d927",
+      "evidence": {
+        "sentences": [
+          "The previously seen left parietal enhancing 16 mm diameter area and dense edema have resolved"
+        ],
+        "candidate_count": 1,
+        "candidate_indices": [
+          10
+        ],
+        "method": "lexical_positive_lesion_location_sentence_v1"
+      }
+    },
+    {
+      "case_id": "e6f8f293ccb314dd7483",
+      "report_sha256": "984e888008031588c91de423e15fac39e987783ca53ce841756ed6aced76aabb",
+      "evidence": {
+        "sentences": [
+          "There is minimal reactive dural enhancement related to the performed surgery, and left frontal opercular and anterior-lateral temporal cystic gliotic areas are present..",
+          "Another meningioma with a 1 cm diameter, located left parasagittally, causing erosion in the parietal bone, which was also seen in the patient's preoperative examination (postGd sagittal 10), is present (postGd sagittal 76, axial 184).."
+        ],
+        "candidate_count": 3,
+        "candidate_indices": [
+          7,
+          9
+        ],
+        "method": "lexical_positive_lesion_location_sentence_v1"
+      }
+    }
+  ]
+}

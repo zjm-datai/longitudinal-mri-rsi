@@ -1,0 +1,53 @@
+{
+  "kind": "one_optimizer_step_on_real_frozen_neurovfm_features_not_formal_training",
+  "labels": [
+    "new",
+    "resolved",
+    "increased",
+    "decreased",
+    "stable"
+  ],
+  "train_patients": 70,
+  "shards_checked": 100,
+  "finite_valid_values": 302065,
+  "modes": {
+    "independent": {
+      "trainable_parameters": 66119,
+      "steps": 1,
+      "loss": 1.2329363524913788,
+      "elapsed_s": 2.907,
+      "allocated_mib": 62,
+      "reserved_mib": 84,
+      "device_peak_mib": 516,
+      "device_max_c": 39,
+      "checkpoint": "runs/engineering_real_v1/independent/partial_0001.pt",
+      "checkpoint_bytes": 806609
+    },
+    "shared": {
+      "trainable_parameters": 66119,
+      "steps": 1,
+      "loss": 1.2329363226890564,
+      "elapsed_s": 1.285,
+      "allocated_mib": 62,
+      "reserved_mib": 84,
+      "device_peak_mib": 516,
+      "device_max_c": 39,
+      "checkpoint": "runs/engineering_real_v1/shared/partial_0001.pt",
+      "checkpoint_bytes": 806609
+    },
+    "shared_difference": {
+      "trainable_parameters": 66119,
+      "steps": 1,
+      "loss": 1.2329360991716385,
+      "elapsed_s": 1.471,
+      "allocated_mib": 122,
+      "reserved_mib": 150,
+      "device_peak_mib": 582,
+      "device_max_c": 39,
+      "checkpoint": "runs/engineering_real_v1/shared_difference/partial_0001.pt",
+      "checkpoint_bytes": 806609
+    }
+  },
+  "weights_preserved": "frozen features, only compressor updated",
+  "backend": "pure_pytorch_neurovfm_feature_cache_v1"
+}

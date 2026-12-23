@@ -1,0 +1,31 @@
+{
+  "kind": "real_frozen_neurovfm_to_engineering_compressor_to_random_prefix_projector_qwen_forward_only",
+  "trained_for_prediction": false,
+  "feature_case": "032ae0485ca6aa6becde",
+  "feature_source": "real T0/T1 atlas MRI encoded by local official weights with pure-PyTorch fallback",
+  "neurovfm_feature_width": 768,
+  "compressor_checkpoint_sha256": "963f1d920709258494a1427a892aac43e349c967999836147575ee3adc8e9fab",
+  "compressor_logits_finite": true,
+  "valid_spatial_bins": 64,
+  "prefix_shape": [
+    1,
+    128,
+    2560
+  ],
+  "decoder_logits_shape": [
+    1,
+    1,
+    248320
+  ],
+  "model_config_sha256": "ddc63e1c717afa86c865bb5e01313d89d72bb53b97ad4a8a03ba8510c0621670",
+  "load_s": 37.016,
+  "forward_s": 1.015,
+  "allocated_mib": 8718,
+  "reserved_mib": 8744,
+  "device_peak_mib": 9176,
+  "device_max_c": 39,
+  "gpu": "GPU-38254df3-77d1-cc59-a66d-7654ad1ca955",
+  "torch": "2.13.0+cu130",
+  "transformers": "5.20.2",
+  "backend": "Qwen BF16 SDPA; one forward; no generated answer evaluated"
+}

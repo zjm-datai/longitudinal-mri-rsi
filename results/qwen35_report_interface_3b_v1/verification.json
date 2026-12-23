@@ -1,0 +1,31 @@
+{
+  "audit_ok": true,
+  "prediction_count": 60,
+  "unique_requests": 60,
+  "valid_json": 60,
+  "conditions": {
+    "guarded_report_complete": 15,
+    "structured_hint_complete": 15,
+    "structured_hint_wrong_patient": 15,
+    "image_first_verification": 15
+  },
+  "metrics_recomputed": true,
+  "wrong_patient_prediction_changes": 8,
+  "structured_hint_change_terms": [],
+  "protected_artifacts_unchanged": true,
+  "resources": {
+    "seconds": 351.1079843044281,
+    "inference_seconds": 339.11529183387756,
+    "max_device_used_mib": 6698,
+    "max_temperature_c": 44,
+    "peak_allocated_bytes": 5845029376
+  },
+  "gpu_after": {
+    "index": 0,
+    "uuid": "GPU-38254df3-77d1-cc59-a66d-7654ad1ca955",
+    "total_mib": 46068,
+    "free_mib": 45454,
+    "utilization_gpu": 0,
+    "pids": []
+  }
+}

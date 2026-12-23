@@ -1,0 +1,2823 @@
+{
+  "training": {
+    "increased": 10,
+    "stable": 38,
+    "decreased": 12,
+    "new": 6,
+    "resolved": 4
+  },
+  "validation": {
+    "stable": 8,
+    "new": 1,
+    "decreased": 3,
+    "increased": 2,
+    "resolved": 1
+  },
+  "settings": [
+    {
+      "mode": "difference_drop20",
+      "weight_decay": 0.01,
+      "label": "drop20_wd01"
+    },
+    {
+      "mode": "difference_drop40",
+      "weight_decay": 0.01,
+      "label": "drop40_wd01"
+    },
+    {
+      "mode": "difference_drop20_wd100",
+      "weight_decay": 0.1,
+      "label": "drop20_wd100"
+    }
+  ],
+  "results": [
+    {
+      "mode": "difference_drop20",
+      "label": "drop20_wd01",
+      "weight_decay": 0.01,
+      "seed": 17,
+      "params": 90501,
+      "steps": 540,
+      "weighted_loss": [
+        1.6166529655456543,
+        1.5915998220443726,
+        1.5704741477966309,
+        1.5300118923187256,
+        1.476676106452942,
+        1.3713366985321045,
+        1.2570841312408447,
+        1.1471980810165405,
+        0.9968345761299133,
+        0.9705985188484192,
+        0.8038077354431152,
+        0.6978187561035156,
+        0.6481693983078003,
+        0.5599915385246277,
+        0.5077484250068665,
+        0.46240878105163574,
+        0.3767949044704437,
+        0.30557379126548767,
+        0.31196826696395874,
+        0.23969706892967224,
+        0.20228861272335052,
+        0.17210358381271362,
+        0.15778721868991852,
+        0.15645912289619446,
+        0.09658897668123245,
+        0.08676771819591522,
+        0.11355934292078018,
+        0.0629672184586525,
+        0.060252897441387177,
+        0.07325408607721329
+      ],
+      "train": {
+        "labels": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable"
+        ],
+        "columns": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            6,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            12,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            38,
+            0
+          ]
+        ],
+        "support": [
+          6,
+          4,
+          10,
+          12,
+          38
+        ],
+        "recall": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 1.0,
+          "stable": 1.0
+        },
+        "f1": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 1.0,
+          "stable": 1.0
+        },
+        "macro_f1": 1.0,
+        "balanced_accuracy": 1.0,
+        "missing": 0,
+        "invalid_including_missing": 0,
+        "inverse_errors": 0,
+        "json_valid_rate": null,
+        "reversible_n": 0,
+        "both_correct": null,
+        "inverse_consistency": null,
+        "predictions": {
+          "increased": 10,
+          "stable": 38,
+          "decreased": 12,
+          "new": 6,
+          "resolved": 4
+        },
+        "correct": 70,
+        "changed_correct": 32
+      },
+      "validation": {
+        "labels": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable"
+        ],
+        "columns": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            8,
+            0
+          ]
+        ],
+        "support": [
+          1,
+          1,
+          2,
+          3,
+          8
+        ],
+        "recall": {
+          "new": 0.0,
+          "resolved": 0.0,
+          "increased": 0.5,
+          "decreased": 0.3333333333333333,
+          "stable": 1.0
+        },
+        "f1": {
+          "new": 0.0,
+          "resolved": 0.0,
+          "increased": 0.4,
+          "decreased": 0.4,
+          "stable": 1.0
+        },
+        "macro_f1": 0.36,
+        "balanced_accuracy": 0.36666666666666664,
+        "missing": 0,
+        "invalid_including_missing": 0,
+        "inverse_errors": 3,
+        "json_valid_rate": null,
+        "reversible_n": 0,
+        "both_correct": null,
+        "inverse_consistency": null,
+        "predictions": {
+          "stable": 8,
+          "decreased": 2,
+          "new": 2,
+          "increased": 3
+        },
+        "correct": 10,
+        "changed_correct": 2,
+        "swap_changed": 8,
+        "perm_f1": [
+          0.3377777777777778,
+          0.31137254901960787,
+          0.3349019607843137,
+          0.3349019607843137,
+          0.32
+        ],
+        "perm_changed": 11,
+        "perm_mean_prob_shift": 0.21808894246816635
+      },
+      "curve": [
+        {
+          "epoch": 5,
+          "steps": 90,
+          "train_correct": 30,
+          "val_correct": 5,
+          "val_f1": 0.2349206349206349,
+          "val_balanced": 0.425
+        },
+        {
+          "epoch": 10,
+          "steps": 180,
+          "train_correct": 55,
+          "val_correct": 7,
+          "val_f1": 0.32051282051282054,
+          "val_balanced": 0.39166666666666666
+        },
+        {
+          "epoch": 15,
+          "steps": 270,
+          "train_correct": 58,
+          "val_correct": 7,
+          "val_f1": 0.28717948717948716,
+          "val_balanced": 0.29166666666666663
+        },
+        {
+          "epoch": 20,
+          "steps": 360,
+          "train_correct": 67,
+          "val_correct": 10,
+          "val_f1": 0.36,
+          "val_balanced": 0.36666666666666664
+        },
+        {
+          "epoch": 25,
+          "steps": 450,
+          "train_correct": 69,
+          "val_correct": 10,
+          "val_f1": 0.36,
+          "val_balanced": 0.36666666666666664
+        },
+        {
+          "epoch": 30,
+          "steps": 540,
+          "train_correct": 70,
+          "val_correct": 10,
+          "val_f1": 0.36,
+          "val_balanced": 0.36666666666666664
+        }
+      ],
+      "versus_t1_only": {
+        "gained_correct": [
+          "244941edce43ca9728c3",
+          "2c40e1563646df455f33"
+        ],
+        "lost_correct": [
+          "5428dee610831169524e",
+          "c8230d9e35f12895b985"
+        ],
+        "net": 0
+      },
+      "seconds": 8.14,
+      "checkpoint_sha256": "f7bab8b646f906ac0efee02e7d43dbad48c779c2b956b8581b89e5d9be8c8246"
+    },
+    {
+      "mode": "difference_drop40",
+      "label": "drop40_wd01",
+      "weight_decay": 0.01,
+      "seed": 17,
+      "params": 90501,
+      "steps": 540,
+      "weighted_loss": [
+        1.6144300699234009,
+        1.5949006080627441,
+        1.5733612775802612,
+        1.5427684783935547,
+        1.4974937438964844,
+        1.417516827583313,
+        1.3246994018554688,
+        1.2218438386917114,
+        1.0738991498947144,
+        1.0493032932281494,
+        0.8805685639381409,
+        0.782666802406311,
+        0.7309207320213318,
+        0.6445395946502686,
+        0.5811934471130371,
+        0.5341682434082031,
+        0.45552173256874084,
+        0.3779173195362091,
+        0.3781260848045349,
+        0.3062426447868347,
+        0.26360276341438293,
+        0.20988792181015015,
+        0.20753228664398193,
+        0.2044195532798767,
+        0.1317070722579956,
+        0.12250055372714996,
+        0.1563584953546524,
+        0.08701487630605698,
+        0.08474791795015335,
+        0.10899476706981659
+      ],
+      "train": {
+        "labels": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable"
+        ],
+        "columns": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            6,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            12,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            37,
+            0
+          ]
+        ],
+        "support": [
+          6,
+          4,
+          10,
+          12,
+          38
+        ],
+        "recall": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 1.0,
+          "stable": 0.9736842105263158
+        },
+        "f1": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 0.9523809523809523,
+          "decreased": 1.0,
+          "stable": 0.9866666666666667
+        },
+        "macro_f1": 0.9878095238095238,
+        "balanced_accuracy": 0.9947368421052631,
+        "missing": 0,
+        "invalid_including_missing": 0,
+        "inverse_errors": 0,
+        "json_valid_rate": null,
+        "reversible_n": 0,
+        "both_correct": null,
+        "inverse_consistency": null,
+        "predictions": {
+          "increased": 11,
+          "stable": 37,
+          "decreased": 12,
+          "new": 6,
+          "resolved": 4
+        },
+        "correct": 69,
+        "changed_correct": 32
+      },
+      "validation": {
+        "labels": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable"
+        ],
+        "columns": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            8,
+            0
+          ]
+        ],
+        "support": [
+          1,
+          1,
+          2,
+          3,
+          8
+        ],
+        "recall": {
+          "new": 0.0,
+          "resolved": 0.0,
+          "increased": 0.5,
+          "decreased": 0.3333333333333333,
+          "stable": 1.0
+        },
+        "f1": {
+          "new": 0.0,
+          "resolved": 0.0,
+          "increased": 0.4,
+          "decreased": 0.4,
+          "stable": 1.0
+        },
+        "macro_f1": 0.36,
+        "balanced_accuracy": 0.36666666666666664,
+        "missing": 0,
+        "invalid_including_missing": 0,
+        "inverse_errors": 3,
+        "json_valid_rate": null,
+        "reversible_n": 0,
+        "both_correct": null,
+        "inverse_consistency": null,
+        "predictions": {
+          "stable": 8,
+          "decreased": 2,
+          "new": 2,
+          "increased": 3
+        },
+        "correct": 10,
+        "changed_correct": 2,
+        "swap_changed": 8,
+        "perm_f1": [
+          0.28380952380952384,
+          0.32166666666666666,
+          0.32,
+          0.32,
+          0.29523809523809524
+        ],
+        "perm_changed": 13,
+        "perm_mean_prob_shift": 0.2212310359068215
+      },
+      "curve": [
+        {
+          "epoch": 5,
+          "steps": 90,
+          "train_correct": 29,
+          "val_correct": 6,
+          "val_f1": 0.27999999999999997,
+          "val_balanced": 0.45
+        },
+        {
+          "epoch": 10,
+          "steps": 180,
+          "train_correct": 50,
+          "val_correct": 7,
+          "val_f1": 0.32051282051282054,
+          "val_balanced": 0.39166666666666666
+        },
+        {
+          "epoch": 15,
+          "steps": 270,
+          "train_correct": 57,
+          "val_correct": 6,
+          "val_f1": 0.2571428571428571,
+          "val_balanced": 0.26666666666666666
+        },
+        {
+          "epoch": 20,
+          "steps": 360,
+          "train_correct": 65,
+          "val_correct": 9,
+          "val_f1": 0.33333333333333337,
+          "val_balanced": 0.3416666666666667
+        },
+        {
+          "epoch": 25,
+          "steps": 450,
+          "train_correct": 69,
+          "val_correct": 10,
+          "val_f1": 0.36,
+          "val_balanced": 0.36666666666666664
+        },
+        {
+          "epoch": 30,
+          "steps": 540,
+          "train_correct": 69,
+          "val_correct": 10,
+          "val_f1": 0.36,
+          "val_balanced": 0.36666666666666664
+        }
+      ],
+      "versus_t1_only": {
+        "gained_correct": [
+          "244941edce43ca9728c3",
+          "2c40e1563646df455f33"
+        ],
+        "lost_correct": [
+          "5428dee610831169524e",
+          "c8230d9e35f12895b985"
+        ],
+        "net": 0
+      },
+      "seconds": 7.737,
+      "checkpoint_sha256": "7828d621518c7a0c6cbdd4339b4b06ec323b52a04ccbf23b4c991a5c3ec695f6"
+    },
+    {
+      "mode": "difference_drop20_wd100",
+      "label": "drop20_wd100",
+      "weight_decay": 0.1,
+      "seed": 17,
+      "params": 90501,
+      "steps": 540,
+      "weighted_loss": [
+        1.6166521310806274,
+        1.5916211605072021,
+        1.5705429315567017,
+        1.5301768779754639,
+        1.4769771099090576,
+        1.371917486190796,
+        1.257951259613037,
+        1.148316740989685,
+        0.9983038902282715,
+        0.9721285104751587,
+        0.8056619167327881,
+        0.7000804543495178,
+        0.6503732204437256,
+        0.5624647736549377,
+        0.510253369808197,
+        0.46511030197143555,
+        0.37973862886428833,
+        0.3083345293998718,
+        0.3150782585144043,
+        0.2426891326904297,
+        0.20524513721466064,
+        0.17458279430866241,
+        0.16064049303531647,
+        0.15909135341644287,
+        0.09871388226747513,
+        0.08886542916297913,
+        0.11617033928632736,
+        0.06461914628744125,
+        0.06198907643556595,
+        0.07536301761865616
+      ],
+      "train": {
+        "labels": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable"
+        ],
+        "columns": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            6,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            12,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            38,
+            0
+          ]
+        ],
+        "support": [
+          6,
+          4,
+          10,
+          12,
+          38
+        ],
+        "recall": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 1.0,
+          "stable": 1.0
+        },
+        "f1": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 1.0,
+          "stable": 1.0
+        },
+        "macro_f1": 1.0,
+        "balanced_accuracy": 1.0,
+        "missing": 0,
+        "invalid_including_missing": 0,
+        "inverse_errors": 0,
+        "json_valid_rate": null,
+        "reversible_n": 0,
+        "both_correct": null,
+        "inverse_consistency": null,
+        "predictions": {
+          "increased": 10,
+          "stable": 38,
+          "decreased": 12,
+          "new": 6,
+          "resolved": 4
+        },
+        "correct": 70,
+        "changed_correct": 32
+      },
+      "validation": {
+        "labels": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable"
+        ],
+        "columns": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            8,
+            0
+          ]
+        ],
+        "support": [
+          1,
+          1,
+          2,
+          3,
+          8
+        ],
+        "recall": {
+          "new": 0.0,
+          "resolved": 0.0,
+          "increased": 0.5,
+          "decreased": 0.3333333333333333,
+          "stable": 1.0
+        },
+        "f1": {
+          "new": 0.0,
+          "resolved": 0.0,
+          "increased": 0.4,
+          "decreased": 0.4,
+          "stable": 1.0
+        },
+        "macro_f1": 0.36,
+        "balanced_accuracy": 0.36666666666666664,
+        "missing": 0,
+        "invalid_including_missing": 0,
+        "inverse_errors": 3,
+        "json_valid_rate": null,
+        "reversible_n": 0,
+        "both_correct": null,
+        "inverse_consistency": null,
+        "predictions": {
+          "stable": 8,
+          "decreased": 2,
+          "new": 2,
+          "increased": 3
+        },
+        "correct": 10,
+        "changed_correct": 2,
+        "swap_changed": 8,
+        "perm_f1": [
+          0.3083333333333333,
+          0.31137254901960787,
+          0.3349019607843137,
+          0.3349019607843137,
+          0.32
+        ],
+        "perm_changed": 12,
+        "perm_mean_prob_shift": 0.2183111542587479
+      },
+      "curve": [
+        {
+          "epoch": 5,
+          "steps": 90,
+          "train_correct": 30,
+          "val_correct": 5,
+          "val_f1": 0.2349206349206349,
+          "val_balanced": 0.425
+        },
+        {
+          "epoch": 10,
+          "steps": 180,
+          "train_correct": 55,
+          "val_correct": 7,
+          "val_f1": 0.32051282051282054,
+          "val_balanced": 0.39166666666666666
+        },
+        {
+          "epoch": 15,
+          "steps": 270,
+          "train_correct": 58,
+          "val_correct": 7,
+          "val_f1": 0.28717948717948716,
+          "val_balanced": 0.29166666666666663
+        },
+        {
+          "epoch": 20,
+          "steps": 360,
+          "train_correct": 67,
+          "val_correct": 10,
+          "val_f1": 0.36,
+          "val_balanced": 0.36666666666666664
+        },
+        {
+          "epoch": 25,
+          "steps": 450,
+          "train_correct": 69,
+          "val_correct": 10,
+          "val_f1": 0.36,
+          "val_balanced": 0.36666666666666664
+        },
+        {
+          "epoch": 30,
+          "steps": 540,
+          "train_correct": 70,
+          "val_correct": 10,
+          "val_f1": 0.36,
+          "val_balanced": 0.36666666666666664
+        }
+      ],
+      "versus_t1_only": {
+        "gained_correct": [
+          "244941edce43ca9728c3",
+          "2c40e1563646df455f33"
+        ],
+        "lost_correct": [
+          "5428dee610831169524e",
+          "c8230d9e35f12895b985"
+        ],
+        "net": 0
+      },
+      "seconds": 7.73,
+      "checkpoint_sha256": "7d71bc1491ae6c333ae62318af000a88e677bf78e6336f9c8cfbb4ed80ccf118"
+    },
+    {
+      "mode": "difference_drop20",
+      "label": "drop20_wd01",
+      "weight_decay": 0.01,
+      "seed": 29,
+      "params": 90501,
+      "steps": 540,
+      "weighted_loss": [
+        1.6205699443817139,
+        1.5923675298690796,
+        1.5613723993301392,
+        1.5249499082565308,
+        1.4584672451019287,
+        1.3615343570709229,
+        1.245646595954895,
+        1.1487921476364136,
+        1.0060527324676514,
+        0.9512045979499817,
+        0.7506107091903687,
+        0.7210263013839722,
+        0.6465969085693359,
+        0.5798813104629517,
+        0.4992114007472992,
+        0.44121938943862915,
+        0.36011168360710144,
+        0.3775860369205475,
+        0.2697323262691498,
+        0.27958956360816956,
+        0.22183384001255035,
+        0.17416633665561676,
+        0.17004506289958954,
+        0.17162233591079712,
+        0.11753902584314346,
+        0.11868106573820114,
+        0.0684283971786499,
+        0.09034226834774017,
+        0.08569396287202835,
+        0.055616945028305054
+      ],
+      "train": {
+        "labels": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable"
+        ],
+        "columns": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            6,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            12,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            37,
+            0
+          ]
+        ],
+        "support": [
+          6,
+          4,
+          10,
+          12,
+          38
+        ],
+        "recall": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 1.0,
+          "stable": 0.9736842105263158
+        },
+        "f1": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 0.9523809523809523,
+          "decreased": 1.0,
+          "stable": 0.9866666666666667
+        },
+        "macro_f1": 0.9878095238095238,
+        "balanced_accuracy": 0.9947368421052631,
+        "missing": 0,
+        "invalid_including_missing": 0,
+        "inverse_errors": 0,
+        "json_valid_rate": null,
+        "reversible_n": 0,
+        "both_correct": null,
+        "inverse_consistency": null,
+        "predictions": {
+          "increased": 11,
+          "stable": 37,
+          "decreased": 12,
+          "new": 6,
+          "resolved": 4
+        },
+        "correct": 69,
+        "changed_correct": 32
+      },
+      "validation": {
+        "labels": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable"
+        ],
+        "columns": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            8,
+            0
+          ]
+        ],
+        "support": [
+          1,
+          1,
+          2,
+          3,
+          8
+        ],
+        "recall": {
+          "new": 0.0,
+          "resolved": 0.0,
+          "increased": 0.5,
+          "decreased": 0.3333333333333333,
+          "stable": 1.0
+        },
+        "f1": {
+          "new": 0.0,
+          "resolved": 0.0,
+          "increased": 0.4,
+          "decreased": 0.4,
+          "stable": 1.0
+        },
+        "macro_f1": 0.36,
+        "balanced_accuracy": 0.36666666666666664,
+        "missing": 0,
+        "invalid_including_missing": 0,
+        "inverse_errors": 3,
+        "json_valid_rate": null,
+        "reversible_n": 0,
+        "both_correct": null,
+        "inverse_consistency": null,
+        "predictions": {
+          "stable": 8,
+          "decreased": 2,
+          "new": 2,
+          "increased": 3
+        },
+        "correct": 10,
+        "changed_correct": 2,
+        "swap_changed": 8,
+        "perm_f1": [
+          0.27051282051282055,
+          0.29714285714285715,
+          0.27051282051282055,
+          0.29523809523809524,
+          0.27051282051282055
+        ],
+        "perm_changed": 18,
+        "perm_mean_prob_shift": 0.24942591374119122
+      },
+      "curve": [
+        {
+          "epoch": 5,
+          "steps": 90,
+          "train_correct": 26,
+          "val_correct": 2,
+          "val_f1": 0.11666666666666665,
+          "val_balanced": 0.26666666666666666
+        },
+        {
+          "epoch": 10,
+          "steps": 180,
+          "train_correct": 52,
+          "val_correct": 9,
+          "val_f1": 0.32,
+          "val_balanced": 0.3083333333333333
+        },
+        {
+          "epoch": 15,
+          "steps": 270,
+          "train_correct": 62,
+          "val_correct": 9,
+          "val_f1": 0.3466666666666667,
+          "val_balanced": 0.3416666666666667
+        },
+        {
+          "epoch": 20,
+          "steps": 360,
+          "train_correct": 68,
+          "val_correct": 10,
+          "val_f1": 0.36,
+          "val_balanced": 0.36666666666666664
+        },
+        {
+          "epoch": 25,
+          "steps": 450,
+          "train_correct": 69,
+          "val_correct": 10,
+          "val_f1": 0.36,
+          "val_balanced": 0.36666666666666664
+        },
+        {
+          "epoch": 30,
+          "steps": 540,
+          "train_correct": 69,
+          "val_correct": 10,
+          "val_f1": 0.36,
+          "val_balanced": 0.36666666666666664
+        }
+      ],
+      "versus_t1_only": {
+        "gained_correct": [
+          "244941edce43ca9728c3",
+          "2c40e1563646df455f33"
+        ],
+        "lost_correct": [
+          "5428dee610831169524e",
+          "c8230d9e35f12895b985"
+        ],
+        "net": 0
+      },
+      "seconds": 7.34,
+      "checkpoint_sha256": "9d5b83dbb2a2c807c7ed3215b347bdfc9df2aeb0867ad2656773dad6091aa9de"
+    },
+    {
+      "mode": "difference_drop40",
+      "label": "drop40_wd01",
+      "weight_decay": 0.01,
+      "seed": 29,
+      "params": 90501,
+      "steps": 540,
+      "weighted_loss": [
+        1.619075894355774,
+        1.5965484380722046,
+        1.5739916563034058,
+        1.5417249202728271,
+        1.483721375465393,
+        1.408062219619751,
+        1.3085780143737793,
+        1.2138301134109497,
+        1.0776865482330322,
+        1.0274255275726318,
+        0.8335387110710144,
+        0.7972993850708008,
+        0.7219963073730469,
+        0.6567307114601135,
+        0.5770536065101624,
+        0.5188373327255249,
+        0.4237615764141083,
+        0.445773184299469,
+        0.3316502869129181,
+        0.33834585547447205,
+        0.2717425227165222,
+        0.2254219949245453,
+        0.21905645728111267,
+        0.22722484171390533,
+        0.1590050607919693,
+        0.1522551327943802,
+        0.09376759082078934,
+        0.12716899812221527,
+        0.11109619587659836,
+        0.07290631532669067
+      ],
+      "train": {
+        "labels": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable"
+        ],
+        "columns": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            6,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            12,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            37,
+            0
+          ]
+        ],
+        "support": [
+          6,
+          4,
+          10,
+          12,
+          38
+        ],
+        "recall": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 1.0,
+          "stable": 0.9736842105263158
+        },
+        "f1": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 0.9523809523809523,
+          "decreased": 1.0,
+          "stable": 0.9866666666666667
+        },
+        "macro_f1": 0.9878095238095238,
+        "balanced_accuracy": 0.9947368421052631,
+        "missing": 0,
+        "invalid_including_missing": 0,
+        "inverse_errors": 0,
+        "json_valid_rate": null,
+        "reversible_n": 0,
+        "both_correct": null,
+        "inverse_consistency": null,
+        "predictions": {
+          "increased": 11,
+          "stable": 37,
+          "decreased": 12,
+          "new": 6,
+          "resolved": 4
+        },
+        "correct": 69,
+        "changed_correct": 32
+      },
+      "validation": {
+        "labels": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable"
+        ],
+        "columns": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            8,
+            0
+          ]
+        ],
+        "support": [
+          1,
+          1,
+          2,
+          3,
+          8
+        ],
+        "recall": {
+          "new": 0.0,
+          "resolved": 0.0,
+          "increased": 0.5,
+          "decreased": 0.3333333333333333,
+          "stable": 1.0
+        },
+        "f1": {
+          "new": 0.0,
+          "resolved": 0.0,
+          "increased": 0.4,
+          "decreased": 0.4,
+          "stable": 1.0
+        },
+        "macro_f1": 0.36,
+        "balanced_accuracy": 0.36666666666666664,
+        "missing": 0,
+        "invalid_including_missing": 0,
+        "inverse_errors": 3,
+        "json_valid_rate": null,
+        "reversible_n": 0,
+        "both_correct": null,
+        "inverse_consistency": null,
+        "predictions": {
+          "stable": 8,
+          "decreased": 2,
+          "new": 2,
+          "increased": 3
+        },
+        "correct": 10,
+        "changed_correct": 2,
+        "swap_changed": 8,
+        "perm_f1": [
+          0.27051282051282055,
+          0.29714285714285715,
+          0.27051282051282055,
+          0.29523809523809524,
+          0.27051282051282055
+        ],
+        "perm_changed": 18,
+        "perm_mean_prob_shift": 0.26231141018370785
+      },
+      "curve": [
+        {
+          "epoch": 5,
+          "steps": 90,
+          "train_correct": 26,
+          "val_correct": 2,
+          "val_f1": 0.14666666666666667,
+          "val_balanced": 0.26666666666666666
+        },
+        {
+          "epoch": 10,
+          "steps": 180,
+          "train_correct": 48,
+          "val_correct": 8,
+          "val_f1": 0.37142857142857144,
+          "val_balanced": 0.5
+        },
+        {
+          "epoch": 15,
+          "steps": 270,
+          "train_correct": 56,
+          "val_correct": 7,
+          "val_f1": 0.29098901098901103,
+          "val_balanced": 0.29166666666666663
+        },
+        {
+          "epoch": 20,
+          "steps": 360,
+          "train_correct": 65,
+          "val_correct": 9,
+          "val_f1": 0.3466666666666667,
+          "val_balanced": 0.3416666666666667
+        },
+        {
+          "epoch": 25,
+          "steps": 450,
+          "train_correct": 69,
+          "val_correct": 10,
+          "val_f1": 0.36,
+          "val_balanced": 0.36666666666666664
+        },
+        {
+          "epoch": 30,
+          "steps": 540,
+          "train_correct": 69,
+          "val_correct": 10,
+          "val_f1": 0.36,
+          "val_balanced": 0.36666666666666664
+        }
+      ],
+      "versus_t1_only": {
+        "gained_correct": [
+          "244941edce43ca9728c3",
+          "2c40e1563646df455f33"
+        ],
+        "lost_correct": [
+          "5428dee610831169524e",
+          "c8230d9e35f12895b985"
+        ],
+        "net": 0
+      },
+      "seconds": 7.22,
+      "checkpoint_sha256": "9ccd7fdf550e96d7ee048fda6951142a12293eda1dc53028568d1160312ba07a"
+    },
+    {
+      "mode": "difference_drop20_wd100",
+      "label": "drop20_wd100",
+      "weight_decay": 0.1,
+      "seed": 29,
+      "params": 90501,
+      "steps": 540,
+      "weighted_loss": [
+        1.6205670833587646,
+        1.592385172843933,
+        1.5614453554153442,
+        1.5251175165176392,
+        1.4588017463684082,
+        1.3621034622192383,
+        1.2465016841888428,
+        1.1498534679412842,
+        1.0074254274368286,
+        0.9528002142906189,
+        0.752566397190094,
+        0.723074197769165,
+        0.6488094329833984,
+        0.5823090672492981,
+        0.5018331408500671,
+        0.44379931688308716,
+        0.3626880645751953,
+        0.38048309087753296,
+        0.27254632115364075,
+        0.28236091136932373,
+        0.22487303614616394,
+        0.17684116959571838,
+        0.17267748713493347,
+        0.1744149923324585,
+        0.1198141798377037,
+        0.12088584899902344,
+        0.07017969340085983,
+        0.09238484501838684,
+        0.08763792365789413,
+        0.05719849094748497
+      ],
+      "train": {
+        "labels": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable"
+        ],
+        "columns": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            6,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            12,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            37,
+            0
+          ]
+        ],
+        "support": [
+          6,
+          4,
+          10,
+          12,
+          38
+        ],
+        "recall": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 1.0,
+          "stable": 0.9736842105263158
+        },
+        "f1": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 0.9523809523809523,
+          "decreased": 1.0,
+          "stable": 0.9866666666666667
+        },
+        "macro_f1": 0.9878095238095238,
+        "balanced_accuracy": 0.9947368421052631,
+        "missing": 0,
+        "invalid_including_missing": 0,
+        "inverse_errors": 0,
+        "json_valid_rate": null,
+        "reversible_n": 0,
+        "both_correct": null,
+        "inverse_consistency": null,
+        "predictions": {
+          "increased": 11,
+          "stable": 37,
+          "decreased": 12,
+          "new": 6,
+          "resolved": 4
+        },
+        "correct": 69,
+        "changed_correct": 32
+      },
+      "validation": {
+        "labels": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable"
+        ],
+        "columns": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            8,
+            0
+          ]
+        ],
+        "support": [
+          1,
+          1,
+          2,
+          3,
+          8
+        ],
+        "recall": {
+          "new": 0.0,
+          "resolved": 0.0,
+          "increased": 0.5,
+          "decreased": 0.3333333333333333,
+          "stable": 1.0
+        },
+        "f1": {
+          "new": 0.0,
+          "resolved": 0.0,
+          "increased": 0.4,
+          "decreased": 0.4,
+          "stable": 1.0
+        },
+        "macro_f1": 0.36,
+        "balanced_accuracy": 0.36666666666666664,
+        "missing": 0,
+        "invalid_including_missing": 0,
+        "inverse_errors": 3,
+        "json_valid_rate": null,
+        "reversible_n": 0,
+        "both_correct": null,
+        "inverse_consistency": null,
+        "predictions": {
+          "stable": 8,
+          "decreased": 2,
+          "new": 2,
+          "increased": 3
+        },
+        "correct": 10,
+        "changed_correct": 2,
+        "swap_changed": 8,
+        "perm_f1": [
+          0.27051282051282055,
+          0.29714285714285715,
+          0.27051282051282055,
+          0.29523809523809524,
+          0.27051282051282055
+        ],
+        "perm_changed": 18,
+        "perm_mean_prob_shift": 0.25002947948873044
+      },
+      "curve": [
+        {
+          "epoch": 5,
+          "steps": 90,
+          "train_correct": 26,
+          "val_correct": 2,
+          "val_f1": 0.11666666666666665,
+          "val_balanced": 0.26666666666666666
+        },
+        {
+          "epoch": 10,
+          "steps": 180,
+          "train_correct": 51,
+          "val_correct": 9,
+          "val_f1": 0.32,
+          "val_balanced": 0.3083333333333333
+        },
+        {
+          "epoch": 15,
+          "steps": 270,
+          "train_correct": 62,
+          "val_correct": 9,
+          "val_f1": 0.3466666666666667,
+          "val_balanced": 0.3416666666666667
+        },
+        {
+          "epoch": 20,
+          "steps": 360,
+          "train_correct": 68,
+          "val_correct": 10,
+          "val_f1": 0.36,
+          "val_balanced": 0.36666666666666664
+        },
+        {
+          "epoch": 25,
+          "steps": 450,
+          "train_correct": 69,
+          "val_correct": 10,
+          "val_f1": 0.36,
+          "val_balanced": 0.36666666666666664
+        },
+        {
+          "epoch": 30,
+          "steps": 540,
+          "train_correct": 69,
+          "val_correct": 10,
+          "val_f1": 0.36,
+          "val_balanced": 0.36666666666666664
+        }
+      ],
+      "versus_t1_only": {
+        "gained_correct": [
+          "244941edce43ca9728c3",
+          "2c40e1563646df455f33"
+        ],
+        "lost_correct": [
+          "5428dee610831169524e",
+          "c8230d9e35f12895b985"
+        ],
+        "net": 0
+      },
+      "seconds": 7.513,
+      "checkpoint_sha256": "6211f3c8b66df0a984bc028e6a1749503b2dafd1bed4a4e569147efeb082a8a2"
+    },
+    {
+      "mode": "difference_drop20",
+      "label": "drop20_wd01",
+      "weight_decay": 0.01,
+      "seed": 41,
+      "params": 90501,
+      "steps": 540,
+      "weighted_loss": [
+        1.6189284324645996,
+        1.5874725580215454,
+        1.5676971673965454,
+        1.5297667980194092,
+        1.4621964693069458,
+        1.3688597679138184,
+        1.2509046792984009,
+        1.1782382726669312,
+        1.0191479921340942,
+        0.9333670735359192,
+        0.8357145190238953,
+        0.7327947020530701,
+        0.6701081991195679,
+        0.6075512766838074,
+        0.5333191752433777,
+        0.4243280589580536,
+        0.42623844742774963,
+        0.3564794361591339,
+        0.33334818482398987,
+        0.25445300340652466,
+        0.25837576389312744,
+        0.18087725341320038,
+        0.18670551478862762,
+        0.14481903612613678,
+        0.11150883138179779,
+        0.14734622836112976,
+        0.0732150748372078,
+        0.08549249172210693,
+        0.06247090548276901,
+        0.10345475375652313
+      ],
+      "train": {
+        "labels": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable"
+        ],
+        "columns": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            6,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            12,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            37,
+            0
+          ]
+        ],
+        "support": [
+          6,
+          4,
+          10,
+          12,
+          38
+        ],
+        "recall": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 1.0,
+          "stable": 0.9736842105263158
+        },
+        "f1": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 0.9523809523809523,
+          "decreased": 1.0,
+          "stable": 0.9866666666666667
+        },
+        "macro_f1": 0.9878095238095238,
+        "balanced_accuracy": 0.9947368421052631,
+        "missing": 0,
+        "invalid_including_missing": 0,
+        "inverse_errors": 0,
+        "json_valid_rate": null,
+        "reversible_n": 0,
+        "both_correct": null,
+        "inverse_consistency": null,
+        "predictions": {
+          "increased": 11,
+          "stable": 37,
+          "decreased": 12,
+          "new": 6,
+          "resolved": 4
+        },
+        "correct": 69,
+        "changed_correct": 32
+      },
+      "validation": {
+        "labels": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable"
+        ],
+        "columns": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            8,
+            0
+          ]
+        ],
+        "support": [
+          1,
+          1,
+          2,
+          3,
+          8
+        ],
+        "recall": {
+          "new": 0.0,
+          "resolved": 0.0,
+          "increased": 0.5,
+          "decreased": 0.3333333333333333,
+          "stable": 1.0
+        },
+        "f1": {
+          "new": 0.0,
+          "resolved": 0.0,
+          "increased": 0.4,
+          "decreased": 0.4,
+          "stable": 1.0
+        },
+        "macro_f1": 0.36,
+        "balanced_accuracy": 0.36666666666666664,
+        "missing": 0,
+        "invalid_including_missing": 0,
+        "inverse_errors": 3,
+        "json_valid_rate": null,
+        "reversible_n": 0,
+        "both_correct": null,
+        "inverse_consistency": null,
+        "predictions": {
+          "stable": 8,
+          "decreased": 2,
+          "new": 2,
+          "increased": 3
+        },
+        "correct": 10,
+        "changed_correct": 2,
+        "swap_changed": 7,
+        "perm_f1": [
+          0.30857142857142855,
+          0.33333333333333337,
+          0.33333333333333337,
+          0.32,
+          0.30857142857142855
+        ],
+        "perm_changed": 8,
+        "perm_mean_prob_shift": 0.20814241754511992
+      },
+      "curve": [
+        {
+          "epoch": 5,
+          "steps": 90,
+          "train_correct": 24,
+          "val_correct": 3,
+          "val_f1": 0.10909090909090909,
+          "val_balanced": 0.2
+        },
+        {
+          "epoch": 10,
+          "steps": 180,
+          "train_correct": 50,
+          "val_correct": 8,
+          "val_f1": 0.4005128205128205,
+          "val_balanced": 0.4916666666666666
+        },
+        {
+          "epoch": 15,
+          "steps": 270,
+          "train_correct": 62,
+          "val_correct": 8,
+          "val_f1": 0.30857142857142855,
+          "val_balanced": 0.31666666666666665
+        },
+        {
+          "epoch": 20,
+          "steps": 360,
+          "train_correct": 67,
+          "val_correct": 10,
+          "val_f1": 0.36,
+          "val_balanced": 0.36666666666666664
+        },
+        {
+          "epoch": 25,
+          "steps": 450,
+          "train_correct": 69,
+          "val_correct": 10,
+          "val_f1": 0.36,
+          "val_balanced": 0.36666666666666664
+        },
+        {
+          "epoch": 30,
+          "steps": 540,
+          "train_correct": 69,
+          "val_correct": 10,
+          "val_f1": 0.36,
+          "val_balanced": 0.36666666666666664
+        }
+      ],
+      "versus_t1_only": {
+        "gained_correct": [
+          "244941edce43ca9728c3",
+          "2c40e1563646df455f33"
+        ],
+        "lost_correct": [
+          "5428dee610831169524e",
+          "c8230d9e35f12895b985"
+        ],
+        "net": 0
+      },
+      "seconds": 8.066,
+      "checkpoint_sha256": "76dec88dc7e75c8921af4502a03c78e041f6f81d448bb67d0223a2db23e39e77"
+    },
+    {
+      "mode": "difference_drop40",
+      "label": "drop40_wd01",
+      "weight_decay": 0.01,
+      "seed": 41,
+      "params": 90501,
+      "steps": 540,
+      "weighted_loss": [
+        1.621220350265503,
+        1.5932307243347168,
+        1.5751745700836182,
+        1.541674256324768,
+        1.4953290224075317,
+        1.4108906984329224,
+        1.3228402137756348,
+        1.2430442571640015,
+        1.0976835489273071,
+        1.0228668451309204,
+        0.9101232886314392,
+        0.8169383406639099,
+        0.7550466060638428,
+        0.6925504207611084,
+        0.6042419672012329,
+        0.499694287776947,
+        0.5038354396820068,
+        0.4336690306663513,
+        0.391865074634552,
+        0.32271793484687805,
+        0.3287277817726135,
+        0.23220482468605042,
+        0.2389412522315979,
+        0.18825137615203857,
+        0.1521977335214615,
+        0.1855033040046692,
+        0.10646587610244751,
+        0.11545457690954208,
+        0.08396682888269424,
+        0.13405856490135193
+      ],
+      "train": {
+        "labels": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable"
+        ],
+        "columns": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            6,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            12,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            37,
+            0
+          ]
+        ],
+        "support": [
+          6,
+          4,
+          10,
+          12,
+          38
+        ],
+        "recall": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 1.0,
+          "stable": 0.9736842105263158
+        },
+        "f1": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 0.9523809523809523,
+          "decreased": 1.0,
+          "stable": 0.9866666666666667
+        },
+        "macro_f1": 0.9878095238095238,
+        "balanced_accuracy": 0.9947368421052631,
+        "missing": 0,
+        "invalid_including_missing": 0,
+        "inverse_errors": 0,
+        "json_valid_rate": null,
+        "reversible_n": 0,
+        "both_correct": null,
+        "inverse_consistency": null,
+        "predictions": {
+          "increased": 11,
+          "stable": 37,
+          "decreased": 12,
+          "new": 6,
+          "resolved": 4
+        },
+        "correct": 69,
+        "changed_correct": 32
+      },
+      "validation": {
+        "labels": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable"
+        ],
+        "columns": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            8,
+            0
+          ]
+        ],
+        "support": [
+          1,
+          1,
+          2,
+          3,
+          8
+        ],
+        "recall": {
+          "new": 0.0,
+          "resolved": 0.0,
+          "increased": 0.5,
+          "decreased": 0.3333333333333333,
+          "stable": 1.0
+        },
+        "f1": {
+          "new": 0.0,
+          "resolved": 0.0,
+          "increased": 0.4,
+          "decreased": 0.4,
+          "stable": 1.0
+        },
+        "macro_f1": 0.36,
+        "balanced_accuracy": 0.36666666666666664,
+        "missing": 0,
+        "invalid_including_missing": 0,
+        "inverse_errors": 3,
+        "json_valid_rate": null,
+        "reversible_n": 0,
+        "both_correct": null,
+        "inverse_consistency": null,
+        "predictions": {
+          "stable": 8,
+          "decreased": 2,
+          "new": 2,
+          "increased": 3
+        },
+        "correct": 10,
+        "changed_correct": 2,
+        "swap_changed": 7,
+        "perm_f1": [
+          0.33333333333333337,
+          0.33333333333333337,
+          0.33333333333333337,
+          0.33333333333333337,
+          0.30857142857142855
+        ],
+        "perm_changed": 6,
+        "perm_mean_prob_shift": 0.2014276263490319
+      },
+      "curve": [
+        {
+          "epoch": 5,
+          "steps": 90,
+          "train_correct": 24,
+          "val_correct": 3,
+          "val_f1": 0.10909090909090909,
+          "val_balanced": 0.2
+        },
+        {
+          "epoch": 10,
+          "steps": 180,
+          "train_correct": 48,
+          "val_correct": 7,
+          "val_f1": 0.3666666666666666,
+          "val_balanced": 0.4666666666666666
+        },
+        {
+          "epoch": 15,
+          "steps": 270,
+          "train_correct": 57,
+          "val_correct": 7,
+          "val_f1": 0.29098901098901103,
+          "val_balanced": 0.29166666666666663
+        },
+        {
+          "epoch": 20,
+          "steps": 360,
+          "train_correct": 65,
+          "val_correct": 8,
+          "val_f1": 0.30857142857142855,
+          "val_balanced": 0.31666666666666665
+        },
+        {
+          "epoch": 25,
+          "steps": 450,
+          "train_correct": 69,
+          "val_correct": 10,
+          "val_f1": 0.36,
+          "val_balanced": 0.36666666666666664
+        },
+        {
+          "epoch": 30,
+          "steps": 540,
+          "train_correct": 69,
+          "val_correct": 10,
+          "val_f1": 0.36,
+          "val_balanced": 0.36666666666666664
+        }
+      ],
+      "versus_t1_only": {
+        "gained_correct": [
+          "244941edce43ca9728c3",
+          "2c40e1563646df455f33"
+        ],
+        "lost_correct": [
+          "5428dee610831169524e",
+          "c8230d9e35f12895b985"
+        ],
+        "net": 0
+      },
+      "seconds": 8.09,
+      "checkpoint_sha256": "1e4d2266a55d091972a467b9f2d38f6021142a75d88df376d8e57b481f66f6a3"
+    },
+    {
+      "mode": "difference_drop20_wd100",
+      "label": "drop20_wd100",
+      "weight_decay": 0.1,
+      "seed": 41,
+      "params": 90501,
+      "steps": 540,
+      "weighted_loss": [
+        1.61892569065094,
+        1.5874959230422974,
+        1.5677638053894043,
+        1.5299334526062012,
+        1.462540864944458,
+        1.3694311380386353,
+        1.2517714500427246,
+        1.1792973279953003,
+        1.0206172466278076,
+        0.9350700378417969,
+        0.8376247882843018,
+        0.7349479794502258,
+        0.672434389591217,
+        0.6101370453834534,
+        0.5358865857124329,
+        0.4272349774837494,
+        0.4293542504310608,
+        0.3595099151134491,
+        0.3362170159816742,
+        0.2575848698616028,
+        0.2617049217224121,
+        0.18373101949691772,
+        0.18975286185741425,
+        0.14744463562965393,
+        0.1138320341706276,
+        0.14974337816238403,
+        0.07521963119506836,
+        0.08751028031110764,
+        0.06418298184871674,
+        0.1056138128042221
+      ],
+      "train": {
+        "labels": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable"
+        ],
+        "columns": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            6,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            12,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            37,
+            0
+          ]
+        ],
+        "support": [
+          6,
+          4,
+          10,
+          12,
+          38
+        ],
+        "recall": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 1.0,
+          "stable": 0.9736842105263158
+        },
+        "f1": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 0.9523809523809523,
+          "decreased": 1.0,
+          "stable": 0.9866666666666667
+        },
+        "macro_f1": 0.9878095238095238,
+        "balanced_accuracy": 0.9947368421052631,
+        "missing": 0,
+        "invalid_including_missing": 0,
+        "inverse_errors": 0,
+        "json_valid_rate": null,
+        "reversible_n": 0,
+        "both_correct": null,
+        "inverse_consistency": null,
+        "predictions": {
+          "increased": 11,
+          "stable": 37,
+          "decreased": 12,
+          "new": 6,
+          "resolved": 4
+        },
+        "correct": 69,
+        "changed_correct": 32
+      },
+      "validation": {
+        "labels": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable"
+        ],
+        "columns": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            8,
+            0
+          ]
+        ],
+        "support": [
+          1,
+          1,
+          2,
+          3,
+          8
+        ],
+        "recall": {
+          "new": 0.0,
+          "resolved": 0.0,
+          "increased": 0.5,
+          "decreased": 0.3333333333333333,
+          "stable": 1.0
+        },
+        "f1": {
+          "new": 0.0,
+          "resolved": 0.0,
+          "increased": 0.4,
+          "decreased": 0.4,
+          "stable": 1.0
+        },
+        "macro_f1": 0.36,
+        "balanced_accuracy": 0.36666666666666664,
+        "missing": 0,
+        "invalid_including_missing": 0,
+        "inverse_errors": 3,
+        "json_valid_rate": null,
+        "reversible_n": 0,
+        "both_correct": null,
+        "inverse_consistency": null,
+        "predictions": {
+          "stable": 8,
+          "decreased": 2,
+          "new": 2,
+          "increased": 3
+        },
+        "correct": 10,
+        "changed_correct": 2,
+        "swap_changed": 7,
+        "perm_f1": [
+          0.30857142857142855,
+          0.33333333333333337,
+          0.33333333333333337,
+          0.32,
+          0.30857142857142855
+        ],
+        "perm_changed": 8,
+        "perm_mean_prob_shift": 0.20779181480407716
+      },
+      "curve": [
+        {
+          "epoch": 5,
+          "steps": 90,
+          "train_correct": 23,
+          "val_correct": 3,
+          "val_f1": 0.10909090909090909,
+          "val_balanced": 0.2
+        },
+        {
+          "epoch": 10,
+          "steps": 180,
+          "train_correct": 50,
+          "val_correct": 8,
+          "val_f1": 0.4005128205128205,
+          "val_balanced": 0.4916666666666666
+        },
+        {
+          "epoch": 15,
+          "steps": 270,
+          "train_correct": 62,
+          "val_correct": 8,
+          "val_f1": 0.30857142857142855,
+          "val_balanced": 0.31666666666666665
+        },
+        {
+          "epoch": 20,
+          "steps": 360,
+          "train_correct": 67,
+          "val_correct": 10,
+          "val_f1": 0.36,
+          "val_balanced": 0.36666666666666664
+        },
+        {
+          "epoch": 25,
+          "steps": 450,
+          "train_correct": 69,
+          "val_correct": 10,
+          "val_f1": 0.36,
+          "val_balanced": 0.36666666666666664
+        },
+        {
+          "epoch": 30,
+          "steps": 540,
+          "train_correct": 69,
+          "val_correct": 10,
+          "val_f1": 0.36,
+          "val_balanced": 0.36666666666666664
+        }
+      ],
+      "versus_t1_only": {
+        "gained_correct": [
+          "244941edce43ca9728c3",
+          "2c40e1563646df455f33"
+        ],
+        "lost_correct": [
+          "5428dee610831169524e",
+          "c8230d9e35f12895b985"
+        ],
+        "net": 0
+      },
+      "seconds": 7.519,
+      "checkpoint_sha256": "148e970a4a984aab8c8170a1b8b2769d4573dfe346fa067d34308b205b75bf77"
+    }
+  ],
+  "labels": [
+    "new",
+    "resolved",
+    "increased",
+    "decreased",
+    "stable"
+  ],
+  "resources": {
+    "project_before": 7622229936,
+    "max_used_mib": 1162,
+    "max_c": 41,
+    "allocated_mib": 597,
+    "reserved_mib": 682,
+    "elapsed_s": 82.59,
+    "project_before_summary": 7625809249
+  }
+}

@@ -1,0 +1,404 @@
+{
+  "cohort_size": 12,
+  "variants": {
+    "axial8_mosaic": {
+      "image_only": {
+        "n": 12,
+        "correct": 4,
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.14545454545454545,
+        "macro_f1_fixed_classes": 5,
+        "balanced_accuracy": 0.16,
+        "all_five_classes_present": true,
+        "class_support": {
+          "new": 2,
+          "resolved": 1,
+          "increased": 1,
+          "decreased": 3,
+          "stable": 5
+        },
+        "per_class_recall": {
+          "new": 0.0,
+          "resolved": 0.0,
+          "increased": 0.0,
+          "decreased": 0.0,
+          "stable": 0.8
+        },
+        "confusion_matrix": {
+          "new": {
+            "new": 0,
+            "resolved": 0,
+            "increased": 1,
+            "decreased": 0,
+            "stable": 1,
+            "invalid_or_missing": 0
+          },
+          "resolved": {
+            "new": 1,
+            "resolved": 0,
+            "increased": 0,
+            "decreased": 0,
+            "stable": 0,
+            "invalid_or_missing": 0
+          },
+          "increased": {
+            "new": 0,
+            "resolved": 0,
+            "increased": 0,
+            "decreased": 0,
+            "stable": 1,
+            "invalid_or_missing": 0
+          },
+          "decreased": {
+            "new": 1,
+            "resolved": 2,
+            "increased": 0,
+            "decreased": 0,
+            "stable": 0,
+            "invalid_or_missing": 0
+          },
+          "stable": {
+            "new": 1,
+            "resolved": 0,
+            "increased": 0,
+            "decreased": 0,
+            "stable": 4,
+            "invalid_or_missing": 0
+          }
+        }
+      },
+      "oracle_locator": {
+        "n": 12,
+        "correct": 4,
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.19230769230769232,
+        "macro_f1_fixed_classes": 5,
+        "balanced_accuracy": 0.18666666666666668,
+        "all_five_classes_present": true,
+        "class_support": {
+          "new": 2,
+          "resolved": 1,
+          "increased": 1,
+          "decreased": 3,
+          "stable": 5
+        },
+        "per_class_recall": {
+          "new": 0.0,
+          "resolved": 0.0,
+          "increased": 0.0,
+          "decreased": 0.3333333333333333,
+          "stable": 0.6
+        },
+        "confusion_matrix": {
+          "new": {
+            "new": 0,
+            "resolved": 0,
+            "increased": 0,
+            "decreased": 0,
+            "stable": 2,
+            "invalid_or_missing": 0
+          },
+          "resolved": {
+            "new": 1,
+            "resolved": 0,
+            "increased": 0,
+            "decreased": 0,
+            "stable": 0,
+            "invalid_or_missing": 0
+          },
+          "increased": {
+            "new": 0,
+            "resolved": 0,
+            "increased": 0,
+            "decreased": 0,
+            "stable": 1,
+            "invalid_or_missing": 0
+          },
+          "decreased": {
+            "new": 0,
+            "resolved": 0,
+            "increased": 0,
+            "decreased": 1,
+            "stable": 2,
+            "invalid_or_missing": 0
+          },
+          "stable": {
+            "new": 2,
+            "resolved": 0,
+            "increased": 0,
+            "decreased": 0,
+            "stable": 3,
+            "invalid_or_missing": 0
+          }
+        }
+      }
+    },
+    "axial16_mosaic": {
+      "image_only": {
+        "n": 12,
+        "correct": 5,
+        "accuracy": 0.4166666666666667,
+        "macro_f1": 0.2333333333333333,
+        "macro_f1_fixed_classes": 5,
+        "balanced_accuracy": 0.22666666666666666,
+        "all_five_classes_present": true,
+        "class_support": {
+          "new": 2,
+          "resolved": 1,
+          "increased": 1,
+          "decreased": 3,
+          "stable": 5
+        },
+        "per_class_recall": {
+          "new": 0.0,
+          "resolved": 0.0,
+          "increased": 0.0,
+          "decreased": 0.3333333333333333,
+          "stable": 0.8
+        },
+        "confusion_matrix": {
+          "new": {
+            "new": 0,
+            "resolved": 0,
+            "increased": 1,
+            "decreased": 0,
+            "stable": 1,
+            "invalid_or_missing": 0
+          },
+          "resolved": {
+            "new": 1,
+            "resolved": 0,
+            "increased": 0,
+            "decreased": 0,
+            "stable": 0,
+            "invalid_or_missing": 0
+          },
+          "increased": {
+            "new": 0,
+            "resolved": 0,
+            "increased": 0,
+            "decreased": 0,
+            "stable": 1,
+            "invalid_or_missing": 0
+          },
+          "decreased": {
+            "new": 0,
+            "resolved": 1,
+            "increased": 0,
+            "decreased": 1,
+            "stable": 1,
+            "invalid_or_missing": 0
+          },
+          "stable": {
+            "new": 1,
+            "resolved": 0,
+            "increased": 0,
+            "decreased": 0,
+            "stable": 4,
+            "invalid_or_missing": 0
+          }
+        }
+      },
+      "oracle_locator": {
+        "n": 12,
+        "correct": 5,
+        "accuracy": 0.4166666666666667,
+        "macro_f1": 0.2662337662337662,
+        "macro_f1_fixed_classes": 5,
+        "balanced_accuracy": 0.2866666666666666,
+        "all_five_classes_present": true,
+        "class_support": {
+          "new": 2,
+          "resolved": 1,
+          "increased": 1,
+          "decreased": 3,
+          "stable": 5
+        },
+        "per_class_recall": {
+          "new": 0.5,
+          "resolved": 0.0,
+          "increased": 0.0,
+          "decreased": 0.3333333333333333,
+          "stable": 0.6
+        },
+        "confusion_matrix": {
+          "new": {
+            "new": 1,
+            "resolved": 0,
+            "increased": 0,
+            "decreased": 0,
+            "stable": 1,
+            "invalid_or_missing": 0
+          },
+          "resolved": {
+            "new": 1,
+            "resolved": 0,
+            "increased": 0,
+            "decreased": 0,
+            "stable": 0,
+            "invalid_or_missing": 0
+          },
+          "increased": {
+            "new": 0,
+            "resolved": 0,
+            "increased": 0,
+            "decreased": 0,
+            "stable": 1,
+            "invalid_or_missing": 0
+          },
+          "decreased": {
+            "new": 1,
+            "resolved": 0,
+            "increased": 0,
+            "decreased": 1,
+            "stable": 1,
+            "invalid_or_missing": 0
+          },
+          "stable": {
+            "new": 2,
+            "resolved": 0,
+            "increased": 0,
+            "decreased": 0,
+            "stable": 3,
+            "invalid_or_missing": 0
+          }
+        }
+      }
+    },
+    "triplane16_mosaic": {
+      "image_only": {
+        "n": 12,
+        "correct": 5,
+        "accuracy": 0.4166666666666667,
+        "macro_f1": 0.2333333333333333,
+        "macro_f1_fixed_classes": 5,
+        "balanced_accuracy": 0.22666666666666666,
+        "all_five_classes_present": true,
+        "class_support": {
+          "new": 2,
+          "resolved": 1,
+          "increased": 1,
+          "decreased": 3,
+          "stable": 5
+        },
+        "per_class_recall": {
+          "new": 0.0,
+          "resolved": 0.0,
+          "increased": 0.0,
+          "decreased": 0.3333333333333333,
+          "stable": 0.8
+        },
+        "confusion_matrix": {
+          "new": {
+            "new": 0,
+            "resolved": 0,
+            "increased": 1,
+            "decreased": 0,
+            "stable": 1,
+            "invalid_or_missing": 0
+          },
+          "resolved": {
+            "new": 1,
+            "resolved": 0,
+            "increased": 0,
+            "decreased": 0,
+            "stable": 0,
+            "invalid_or_missing": 0
+          },
+          "increased": {
+            "new": 0,
+            "resolved": 0,
+            "increased": 0,
+            "decreased": 0,
+            "stable": 1,
+            "invalid_or_missing": 0
+          },
+          "decreased": {
+            "new": 0,
+            "resolved": 1,
+            "increased": 0,
+            "decreased": 1,
+            "stable": 1,
+            "invalid_or_missing": 0
+          },
+          "stable": {
+            "new": 1,
+            "resolved": 0,
+            "increased": 0,
+            "decreased": 0,
+            "stable": 4,
+            "invalid_or_missing": 0
+          }
+        }
+      },
+      "oracle_locator": {
+        "n": 12,
+        "correct": 5,
+        "accuracy": 0.4166666666666667,
+        "macro_f1": 0.2333333333333333,
+        "macro_f1_fixed_classes": 5,
+        "balanced_accuracy": 0.22666666666666666,
+        "all_five_classes_present": true,
+        "class_support": {
+          "new": 2,
+          "resolved": 1,
+          "increased": 1,
+          "decreased": 3,
+          "stable": 5
+        },
+        "per_class_recall": {
+          "new": 0.0,
+          "resolved": 0.0,
+          "increased": 0.0,
+          "decreased": 0.3333333333333333,
+          "stable": 0.8
+        },
+        "confusion_matrix": {
+          "new": {
+            "new": 0,
+            "resolved": 0,
+            "increased": 0,
+            "decreased": 0,
+            "stable": 2,
+            "invalid_or_missing": 0
+          },
+          "resolved": {
+            "new": 1,
+            "resolved": 0,
+            "increased": 0,
+            "decreased": 0,
+            "stable": 0,
+            "invalid_or_missing": 0
+          },
+          "increased": {
+            "new": 0,
+            "resolved": 0,
+            "increased": 0,
+            "decreased": 0,
+            "stable": 1,
+            "invalid_or_missing": 0
+          },
+          "decreased": {
+            "new": 1,
+            "resolved": 1,
+            "increased": 0,
+            "decreased": 1,
+            "stable": 0,
+            "invalid_or_missing": 0
+          },
+          "stable": {
+            "new": 1,
+            "resolved": 0,
+            "increased": 0,
+            "decreased": 0,
+            "stable": 4,
+            "invalid_or_missing": 0
+          }
+        }
+      }
+    }
+  },
+  "valid_json": 72,
+  "prediction_count": 72,
+  "claim_limit": "12-case development representation diagnostic; not validation or generalization"
+}

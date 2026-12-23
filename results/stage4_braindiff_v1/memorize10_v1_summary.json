@@ -1,0 +1,4082 @@
+{
+  "training_only": true,
+  "validation_features_read": 0,
+  "test_features_read": 0,
+  "per_class": 2,
+  "labels": [
+    "new",
+    "resolved",
+    "increased",
+    "decreased",
+    "stable"
+  ],
+  "selection": "first two per class by SHA256(memorize10-v1:case_id)",
+  "interval": 10,
+  "minimum_epochs": 60,
+  "maximum_epochs": 300,
+  "configs": [
+    {
+      "epochs": 300,
+      "accumulation": 4,
+      "learning_rate": 0.0003,
+      "weight_decay": 0.01,
+      "seed": 17,
+      "max_steps": 0
+    },
+    {
+      "epochs": 300,
+      "accumulation": 4,
+      "learning_rate": 0.0003,
+      "weight_decay": 0.01,
+      "seed": 29,
+      "max_steps": 0
+    },
+    {
+      "epochs": 300,
+      "accumulation": 4,
+      "learning_rate": 0.0003,
+      "weight_decay": 0.01,
+      "seed": 41,
+      "max_steps": 0
+    }
+  ],
+  "results": [
+    {
+      "arm": "latest_only",
+      "seed": 17,
+      "first_observed_perfect": 150,
+      "stable_fit": true,
+      "epochs": 170,
+      "steps": 510,
+      "curve": [
+        {
+          "epoch": 10,
+          "steps": 30,
+          "correct": 2,
+          "predicted": {
+            "new": 10
+          },
+          "mean_target_probability": 0.20080533921718596
+        },
+        {
+          "epoch": 20,
+          "steps": 60,
+          "correct": 2,
+          "predicted": {
+            "new": 10
+          },
+          "mean_target_probability": 0.20215780436992645
+        },
+        {
+          "epoch": 30,
+          "steps": 90,
+          "correct": 2,
+          "predicted": {
+            "new": 10
+          },
+          "mean_target_probability": 0.2046714946627617
+        },
+        {
+          "epoch": 40,
+          "steps": 120,
+          "correct": 4,
+          "predicted": {
+            "new": 7,
+            "decreased": 3
+          },
+          "mean_target_probability": 0.2093572273850441
+        },
+        {
+          "epoch": 50,
+          "steps": 150,
+          "correct": 4,
+          "predicted": {
+            "new": 6,
+            "decreased": 4
+          },
+          "mean_target_probability": 0.21771600246429443
+        },
+        {
+          "epoch": 60,
+          "steps": 180,
+          "correct": 4,
+          "predicted": {
+            "new": 6,
+            "decreased": 4
+          },
+          "mean_target_probability": 0.23297628313302993
+        },
+        {
+          "epoch": 70,
+          "steps": 210,
+          "correct": 5,
+          "predicted": {
+            "new": 6,
+            "decreased": 3,
+            "increased": 1
+          },
+          "mean_target_probability": 0.25960211008787154
+        },
+        {
+          "epoch": 80,
+          "steps": 240,
+          "correct": 5,
+          "predicted": {
+            "resolved": 2,
+            "new": 4,
+            "decreased": 4
+          },
+          "mean_target_probability": 0.29839607179164884
+        },
+        {
+          "epoch": 90,
+          "steps": 270,
+          "correct": 6,
+          "predicted": {
+            "resolved": 2,
+            "new": 4,
+            "decreased": 3,
+            "increased": 1
+          },
+          "mean_target_probability": 0.34596533626317977
+        },
+        {
+          "epoch": 100,
+          "steps": 300,
+          "correct": 6,
+          "predicted": {
+            "resolved": 2,
+            "new": 4,
+            "decreased": 3,
+            "increased": 1
+          },
+          "mean_target_probability": 0.3980345666408539
+        },
+        {
+          "epoch": 110,
+          "steps": 330,
+          "correct": 8,
+          "predicted": {
+            "stable": 1,
+            "new": 3,
+            "decreased": 3,
+            "increased": 2,
+            "resolved": 1
+          },
+          "mean_target_probability": 0.45012894570827483
+        },
+        {
+          "epoch": 120,
+          "steps": 360,
+          "correct": 9,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 3,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.5076720148324967
+        },
+        {
+          "epoch": 130,
+          "steps": 390,
+          "correct": 9,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 3,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.5680195361375808
+        },
+        {
+          "epoch": 140,
+          "steps": 420,
+          "correct": 9,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 3,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.6273247480392456
+        },
+        {
+          "epoch": 150,
+          "steps": 450,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.6817472308874131
+        },
+        {
+          "epoch": 160,
+          "steps": 480,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.7325850367546082
+        },
+        {
+          "epoch": 170,
+          "steps": 510,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.7816175758838654
+        }
+      ],
+      "final": {
+        "labels": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable"
+        ],
+        "columns": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0
+          ]
+        ],
+        "support": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "recall": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 1.0,
+          "stable": 1.0
+        },
+        "f1": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 1.0,
+          "stable": 1.0
+        },
+        "macro_f1": 1.0,
+        "balanced_accuracy": 1.0,
+        "missing": 0,
+        "invalid_including_missing": 0,
+        "inverse_errors": 0,
+        "json_valid_rate": null,
+        "reversible_n": 0,
+        "both_correct": null,
+        "inverse_consistency": null,
+        "predictions": {
+          "stable": 2,
+          "new": 2,
+          "decreased": 2,
+          "increased": 2,
+          "resolved": 2
+        },
+        "correct": 10,
+        "changed_correct": 8
+      },
+      "loss_first": 1.612955927848816,
+      "loss_last": 0.2607572674751282,
+      "weight_change": 20.613683700561523,
+      "replay_max_error": 1.1920928955078125e-07,
+      "seconds": 5.324,
+      "checkpoint_sha256": "e446236b3bcd792d4de5f1e92ec770755ff4b96ff56c4cb8ff284536f5aa6be0"
+    },
+    {
+      "arm": "global_pair",
+      "seed": 17,
+      "first_observed_perfect": 110,
+      "stable_fit": true,
+      "epochs": 130,
+      "steps": 390,
+      "curve": [
+        {
+          "epoch": 10,
+          "steps": 30,
+          "correct": 2,
+          "predicted": {
+            "decreased": 10
+          },
+          "mean_target_probability": 0.20095099806785582
+        },
+        {
+          "epoch": 20,
+          "steps": 60,
+          "correct": 3,
+          "predicted": {
+            "decreased": 9,
+            "increased": 1
+          },
+          "mean_target_probability": 0.2033689320087433
+        },
+        {
+          "epoch": 30,
+          "steps": 90,
+          "correct": 7,
+          "predicted": {
+            "resolved": 4,
+            "new": 1,
+            "decreased": 3,
+            "increased": 2
+          },
+          "mean_target_probability": 0.2096438229084015
+        },
+        {
+          "epoch": 40,
+          "steps": 120,
+          "correct": 8,
+          "predicted": {
+            "resolved": 3,
+            "new": 2,
+            "decreased": 3,
+            "increased": 2
+          },
+          "mean_target_probability": 0.22539033591747284
+        },
+        {
+          "epoch": 50,
+          "steps": 150,
+          "correct": 7,
+          "predicted": {
+            "resolved": 3,
+            "new": 2,
+            "decreased": 4,
+            "increased": 1
+          },
+          "mean_target_probability": 0.25978587120771407
+        },
+        {
+          "epoch": 60,
+          "steps": 180,
+          "correct": 5,
+          "predicted": {
+            "resolved": 2,
+            "new": 4,
+            "decreased": 4
+          },
+          "mean_target_probability": 0.333287838101387
+        },
+        {
+          "epoch": 70,
+          "steps": 210,
+          "correct": 7,
+          "predicted": {
+            "resolved": 3,
+            "new": 2,
+            "decreased": 4,
+            "increased": 1
+          },
+          "mean_target_probability": 0.42728083282709123
+        },
+        {
+          "epoch": 80,
+          "steps": 240,
+          "correct": 8,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 4,
+            "resolved": 2,
+            "increased": 1
+          },
+          "mean_target_probability": 0.5081180617213249
+        },
+        {
+          "epoch": 90,
+          "steps": 270,
+          "correct": 9,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 3,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.6021503269672394
+        },
+        {
+          "epoch": 100,
+          "steps": 300,
+          "correct": 9,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 3,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.7038705617189407
+        },
+        {
+          "epoch": 110,
+          "steps": 330,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.7937958657741546
+        },
+        {
+          "epoch": 120,
+          "steps": 360,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.8593197941780091
+        },
+        {
+          "epoch": 130,
+          "steps": 390,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.9010794997215271
+        }
+      ],
+      "final": {
+        "labels": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable"
+        ],
+        "columns": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0
+          ]
+        ],
+        "support": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "recall": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 1.0,
+          "stable": 1.0
+        },
+        "f1": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 1.0,
+          "stable": 1.0
+        },
+        "macro_f1": 1.0,
+        "balanced_accuracy": 1.0,
+        "missing": 0,
+        "invalid_including_missing": 0,
+        "inverse_errors": 0,
+        "json_valid_rate": null,
+        "reversible_n": 0,
+        "both_correct": null,
+        "inverse_consistency": null,
+        "predictions": {
+          "stable": 2,
+          "new": 2,
+          "decreased": 2,
+          "increased": 2,
+          "resolved": 2
+        },
+        "correct": 10,
+        "changed_correct": 8
+      },
+      "loss_first": 1.6111141443252563,
+      "loss_last": 0.11279244720935822,
+      "weight_change": 18.326570510864258,
+      "replay_max_error": 1.341104507446289e-07,
+      "seconds": 5.832,
+      "checkpoint_sha256": "b8827d3d9bae9666747e96d1bcf97a0d67d7f480868ca5d4b969b3e3992e865f"
+    },
+    {
+      "arm": "independent",
+      "seed": 17,
+      "first_observed_perfect": 100,
+      "stable_fit": true,
+      "epochs": 120,
+      "steps": 360,
+      "curve": [
+        {
+          "epoch": 10,
+          "steps": 30,
+          "correct": 2,
+          "predicted": {
+            "increased": 10
+          },
+          "mean_target_probability": 0.20085350722074508
+        },
+        {
+          "epoch": 20,
+          "steps": 60,
+          "correct": 2,
+          "predicted": {
+            "increased": 10
+          },
+          "mean_target_probability": 0.20320369452238082
+        },
+        {
+          "epoch": 30,
+          "steps": 90,
+          "correct": 4,
+          "predicted": {
+            "increased": 8,
+            "new": 2
+          },
+          "mean_target_probability": 0.2096830978989601
+        },
+        {
+          "epoch": 40,
+          "steps": 120,
+          "correct": 6,
+          "predicted": {
+            "increased": 3,
+            "new": 4,
+            "decreased": 3
+          },
+          "mean_target_probability": 0.22646937370300294
+        },
+        {
+          "epoch": 50,
+          "steps": 150,
+          "correct": 5,
+          "predicted": {
+            "stable": 1,
+            "new": 5,
+            "decreased": 4
+          },
+          "mean_target_probability": 0.26266715228557586
+        },
+        {
+          "epoch": 60,
+          "steps": 180,
+          "correct": 5,
+          "predicted": {
+            "stable": 1,
+            "new": 5,
+            "decreased": 4
+          },
+          "mean_target_probability": 0.3329795777797699
+        },
+        {
+          "epoch": 70,
+          "steps": 210,
+          "correct": 5,
+          "predicted": {
+            "stable": 1,
+            "new": 5,
+            "decreased": 4
+          },
+          "mean_target_probability": 0.41863335222005843
+        },
+        {
+          "epoch": 80,
+          "steps": 240,
+          "correct": 8,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 4,
+            "resolved": 2,
+            "increased": 1
+          },
+          "mean_target_probability": 0.48999324440956116
+        },
+        {
+          "epoch": 90,
+          "steps": 270,
+          "correct": 9,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 3,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.5875767171382904
+        },
+        {
+          "epoch": 100,
+          "steps": 300,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.7281889468431473
+        },
+        {
+          "epoch": 110,
+          "steps": 330,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.8476595759391785
+        },
+        {
+          "epoch": 120,
+          "steps": 360,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.9223048031330109
+        }
+      ],
+      "final": {
+        "labels": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable"
+        ],
+        "columns": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0
+          ]
+        ],
+        "support": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "recall": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 1.0,
+          "stable": 1.0
+        },
+        "f1": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 1.0,
+          "stable": 1.0
+        },
+        "macro_f1": 1.0,
+        "balanced_accuracy": 1.0,
+        "missing": 0,
+        "invalid_including_missing": 0,
+        "inverse_errors": 0,
+        "json_valid_rate": null,
+        "reversible_n": 0,
+        "both_correct": null,
+        "inverse_consistency": null,
+        "predictions": {
+          "stable": 2,
+          "new": 2,
+          "decreased": 2,
+          "increased": 2,
+          "resolved": 2
+        },
+        "correct": 10,
+        "changed_correct": 8
+      },
+      "loss_first": 1.6123104095458984,
+      "loss_last": 0.09043153375387192,
+      "weight_change": 17.189865112304688,
+      "replay_max_error": 1.7881393432617188e-07,
+      "seconds": 7.526,
+      "checkpoint_sha256": "a9c5abd319fd27518bbe6e3b01568797188be25936a2a2d8efde3e659c35a977"
+    },
+    {
+      "arm": "shared",
+      "seed": 17,
+      "first_observed_perfect": 100,
+      "stable_fit": true,
+      "epochs": 120,
+      "steps": 360,
+      "curve": [
+        {
+          "epoch": 10,
+          "steps": 30,
+          "correct": 2,
+          "predicted": {
+            "increased": 10
+          },
+          "mean_target_probability": 0.2008535236120224
+        },
+        {
+          "epoch": 20,
+          "steps": 60,
+          "correct": 2,
+          "predicted": {
+            "increased": 10
+          },
+          "mean_target_probability": 0.20320406258106233
+        },
+        {
+          "epoch": 30,
+          "steps": 90,
+          "correct": 4,
+          "predicted": {
+            "increased": 8,
+            "new": 2
+          },
+          "mean_target_probability": 0.20968419164419175
+        },
+        {
+          "epoch": 40,
+          "steps": 120,
+          "correct": 6,
+          "predicted": {
+            "increased": 3,
+            "new": 4,
+            "decreased": 3
+          },
+          "mean_target_probability": 0.22646744549274445
+        },
+        {
+          "epoch": 50,
+          "steps": 150,
+          "correct": 5,
+          "predicted": {
+            "stable": 1,
+            "new": 5,
+            "decreased": 4
+          },
+          "mean_target_probability": 0.26263786256313326
+        },
+        {
+          "epoch": 60,
+          "steps": 180,
+          "correct": 5,
+          "predicted": {
+            "stable": 1,
+            "new": 5,
+            "decreased": 4
+          },
+          "mean_target_probability": 0.33282839357852934
+        },
+        {
+          "epoch": 70,
+          "steps": 210,
+          "correct": 5,
+          "predicted": {
+            "stable": 1,
+            "new": 5,
+            "decreased": 4
+          },
+          "mean_target_probability": 0.4182964637875557
+        },
+        {
+          "epoch": 80,
+          "steps": 240,
+          "correct": 8,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 4,
+            "resolved": 2,
+            "increased": 1
+          },
+          "mean_target_probability": 0.48934783935546877
+        },
+        {
+          "epoch": 90,
+          "steps": 270,
+          "correct": 9,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 3,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.5860330790281296
+        },
+        {
+          "epoch": 100,
+          "steps": 300,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.7255126237869263
+        },
+        {
+          "epoch": 110,
+          "steps": 330,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.8448243916034699
+        },
+        {
+          "epoch": 120,
+          "steps": 360,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.9194463193416595
+        }
+      ],
+      "final": {
+        "labels": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable"
+        ],
+        "columns": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0
+          ]
+        ],
+        "support": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "recall": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 1.0,
+          "stable": 1.0
+        },
+        "f1": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 1.0,
+          "stable": 1.0
+        },
+        "macro_f1": 1.0,
+        "balanced_accuracy": 1.0,
+        "missing": 0,
+        "invalid_including_missing": 0,
+        "inverse_errors": 0,
+        "json_valid_rate": null,
+        "reversible_n": 0,
+        "both_correct": null,
+        "inverse_consistency": null,
+        "predictions": {
+          "stable": 2,
+          "new": 2,
+          "decreased": 2,
+          "increased": 2,
+          "resolved": 2
+        },
+        "correct": 10,
+        "changed_correct": 8
+      },
+      "loss_first": 1.6123104095458984,
+      "loss_last": 0.09389762580394745,
+      "weight_change": 17.190628051757812,
+      "replay_max_error": 1.1920928955078125e-07,
+      "seconds": 5.411,
+      "checkpoint_sha256": "393cf9bfb8f494961f3e54ee7857954d5726ed4b621c7bf5bc26f262c9718b70"
+    },
+    {
+      "arm": "shared_difference",
+      "seed": 17,
+      "first_observed_perfect": 100,
+      "stable_fit": true,
+      "epochs": 120,
+      "steps": 360,
+      "curve": [
+        {
+          "epoch": 10,
+          "steps": 30,
+          "correct": 2,
+          "predicted": {
+            "increased": 10
+          },
+          "mean_target_probability": 0.20085609406232835
+        },
+        {
+          "epoch": 20,
+          "steps": 60,
+          "correct": 2,
+          "predicted": {
+            "increased": 10
+          },
+          "mean_target_probability": 0.20321783870458604
+        },
+        {
+          "epoch": 30,
+          "steps": 90,
+          "correct": 4,
+          "predicted": {
+            "increased": 8,
+            "new": 2
+          },
+          "mean_target_probability": 0.20971385836601258
+        },
+        {
+          "epoch": 40,
+          "steps": 120,
+          "correct": 6,
+          "predicted": {
+            "increased": 3,
+            "new": 4,
+            "decreased": 3
+          },
+          "mean_target_probability": 0.22639729380607604
+        },
+        {
+          "epoch": 50,
+          "steps": 150,
+          "correct": 5,
+          "predicted": {
+            "stable": 1,
+            "new": 5,
+            "decreased": 4
+          },
+          "mean_target_probability": 0.26231911927461626
+        },
+        {
+          "epoch": 60,
+          "steps": 180,
+          "correct": 5,
+          "predicted": {
+            "stable": 1,
+            "new": 5,
+            "decreased": 4
+          },
+          "mean_target_probability": 0.33233464509248734
+        },
+        {
+          "epoch": 70,
+          "steps": 210,
+          "correct": 5,
+          "predicted": {
+            "stable": 1,
+            "new": 5,
+            "decreased": 4
+          },
+          "mean_target_probability": 0.41937850415706635
+        },
+        {
+          "epoch": 80,
+          "steps": 240,
+          "correct": 8,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 4,
+            "resolved": 2,
+            "increased": 1
+          },
+          "mean_target_probability": 0.4946995675563812
+        },
+        {
+          "epoch": 90,
+          "steps": 270,
+          "correct": 9,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 3,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.5988183796405793
+        },
+        {
+          "epoch": 100,
+          "steps": 300,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.7394418448209763
+        },
+        {
+          "epoch": 110,
+          "steps": 330,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.8519441664218903
+        },
+        {
+          "epoch": 120,
+          "steps": 360,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.9216371059417725
+        }
+      ],
+      "final": {
+        "labels": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable"
+        ],
+        "columns": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0
+          ]
+        ],
+        "support": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "recall": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 1.0,
+          "stable": 1.0
+        },
+        "f1": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 1.0,
+          "stable": 1.0
+        },
+        "macro_f1": 1.0,
+        "balanced_accuracy": 1.0,
+        "missing": 0,
+        "invalid_including_missing": 0,
+        "inverse_errors": 0,
+        "json_valid_rate": null,
+        "reversible_n": 0,
+        "both_correct": null,
+        "inverse_consistency": null,
+        "predictions": {
+          "stable": 2,
+          "new": 2,
+          "decreased": 2,
+          "increased": 2,
+          "resolved": 2
+        },
+        "correct": 10,
+        "changed_correct": 8
+      },
+      "loss_first": 1.6123093366622925,
+      "loss_last": 0.09115971624851227,
+      "weight_change": 17.16187286376953,
+      "replay_max_error": 2.384185791015625e-07,
+      "seconds": 9.082,
+      "checkpoint_sha256": "b6251fb920411781120b97cdd5c88da42e0fc56349c1ee19efbbb6bf9b346721"
+    },
+    {
+      "arm": "latest_only",
+      "seed": 29,
+      "first_observed_perfect": 150,
+      "stable_fit": true,
+      "epochs": 170,
+      "steps": 510,
+      "curve": [
+        {
+          "epoch": 10,
+          "steps": 30,
+          "correct": 2,
+          "predicted": {
+            "increased": 10
+          },
+          "mean_target_probability": 0.20073237866163254
+        },
+        {
+          "epoch": 20,
+          "steps": 60,
+          "correct": 2,
+          "predicted": {
+            "increased": 10
+          },
+          "mean_target_probability": 0.20185864567756653
+        },
+        {
+          "epoch": 30,
+          "steps": 90,
+          "correct": 2,
+          "predicted": {
+            "increased": 10
+          },
+          "mean_target_probability": 0.20380869805812835
+        },
+        {
+          "epoch": 40,
+          "steps": 120,
+          "correct": 3,
+          "predicted": {
+            "stable": 2,
+            "increased": 8
+          },
+          "mean_target_probability": 0.20722807347774505
+        },
+        {
+          "epoch": 50,
+          "steps": 150,
+          "correct": 8,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 3,
+            "increased": 3,
+            "resolved": 1
+          },
+          "mean_target_probability": 0.2132454112172127
+        },
+        {
+          "epoch": 60,
+          "steps": 180,
+          "correct": 8,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 3,
+            "increased": 3,
+            "resolved": 1
+          },
+          "mean_target_probability": 0.2235411062836647
+        },
+        {
+          "epoch": 70,
+          "steps": 210,
+          "correct": 8,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 3,
+            "increased": 3,
+            "resolved": 1
+          },
+          "mean_target_probability": 0.24038485586643218
+        },
+        {
+          "epoch": 80,
+          "steps": 240,
+          "correct": 7,
+          "predicted": {
+            "resolved": 2,
+            "new": 2,
+            "decreased": 3,
+            "increased": 3
+          },
+          "mean_target_probability": 0.2675606653094292
+        },
+        {
+          "epoch": 90,
+          "steps": 270,
+          "correct": 8,
+          "predicted": {
+            "resolved": 3,
+            "new": 2,
+            "decreased": 3,
+            "increased": 2
+          },
+          "mean_target_probability": 0.3090777456760406
+        },
+        {
+          "epoch": 100,
+          "steps": 300,
+          "correct": 8,
+          "predicted": {
+            "resolved": 3,
+            "new": 2,
+            "decreased": 3,
+            "increased": 2
+          },
+          "mean_target_probability": 0.36628786772489547
+        },
+        {
+          "epoch": 110,
+          "steps": 330,
+          "correct": 8,
+          "predicted": {
+            "resolved": 3,
+            "new": 2,
+            "decreased": 3,
+            "increased": 2
+          },
+          "mean_target_probability": 0.4413591459393501
+        },
+        {
+          "epoch": 120,
+          "steps": 360,
+          "correct": 9,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 3,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.5223129689693451
+        },
+        {
+          "epoch": 130,
+          "steps": 390,
+          "correct": 9,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 3,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.6046370923519134
+        },
+        {
+          "epoch": 140,
+          "steps": 420,
+          "correct": 9,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 3,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.6802825927734375
+        },
+        {
+          "epoch": 150,
+          "steps": 450,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.7475756645202637
+        },
+        {
+          "epoch": 160,
+          "steps": 480,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.8043890655040741
+        },
+        {
+          "epoch": 170,
+          "steps": 510,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.8481833577156067
+        }
+      ],
+      "final": {
+        "labels": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable"
+        ],
+        "columns": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0
+          ]
+        ],
+        "support": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "recall": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 1.0,
+          "stable": 1.0
+        },
+        "f1": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 1.0,
+          "stable": 1.0
+        },
+        "macro_f1": 1.0,
+        "balanced_accuracy": 1.0,
+        "missing": 0,
+        "invalid_including_missing": 0,
+        "inverse_errors": 0,
+        "json_valid_rate": null,
+        "reversible_n": 0,
+        "both_correct": null,
+        "inverse_consistency": null,
+        "predictions": {
+          "stable": 2,
+          "new": 2,
+          "decreased": 2,
+          "increased": 2,
+          "resolved": 2
+        },
+        "correct": 10,
+        "changed_correct": 8
+      },
+      "loss_first": 1.6106640100479126,
+      "loss_last": 0.17391365766525269,
+      "weight_change": 21.067834854125977,
+      "replay_max_error": 1.1920928955078125e-07,
+      "seconds": 4.777,
+      "checkpoint_sha256": "c5e6e03c746ca4c2d05d62912bdabb17f68e2f7c12cf495a8ea812984334effc"
+    },
+    {
+      "arm": "global_pair",
+      "seed": 29,
+      "first_observed_perfect": 100,
+      "stable_fit": true,
+      "epochs": 120,
+      "steps": 360,
+      "curve": [
+        {
+          "epoch": 10,
+          "steps": 30,
+          "correct": 2,
+          "predicted": {
+            "stable": 10
+          },
+          "mean_target_probability": 0.20095620155334473
+        },
+        {
+          "epoch": 20,
+          "steps": 60,
+          "correct": 3,
+          "predicted": {
+            "stable": 9,
+            "decreased": 1
+          },
+          "mean_target_probability": 0.20343033224344254
+        },
+        {
+          "epoch": 30,
+          "steps": 90,
+          "correct": 8,
+          "predicted": {
+            "stable": 3,
+            "new": 3,
+            "decreased": 2,
+            "increased": 2
+          },
+          "mean_target_probability": 0.2102325141429901
+        },
+        {
+          "epoch": 40,
+          "steps": 120,
+          "correct": 7,
+          "predicted": {
+            "stable": 1,
+            "new": 4,
+            "decreased": 3,
+            "increased": 2
+          },
+          "mean_target_probability": 0.22687932699918748
+        },
+        {
+          "epoch": 50,
+          "steps": 150,
+          "correct": 6,
+          "predicted": {
+            "stable": 1,
+            "new": 5,
+            "decreased": 3,
+            "increased": 1
+          },
+          "mean_target_probability": 0.2666200906038284
+        },
+        {
+          "epoch": 60,
+          "steps": 180,
+          "correct": 6,
+          "predicted": {
+            "stable": 1,
+            "new": 4,
+            "decreased": 4,
+            "resolved": 1
+          },
+          "mean_target_probability": 0.3397888794541359
+        },
+        {
+          "epoch": 70,
+          "steps": 210,
+          "correct": 8,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 4,
+            "resolved": 2,
+            "increased": 1
+          },
+          "mean_target_probability": 0.42673364877700803
+        },
+        {
+          "epoch": 80,
+          "steps": 240,
+          "correct": 9,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 3,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.5150805145502091
+        },
+        {
+          "epoch": 90,
+          "steps": 270,
+          "correct": 9,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 3,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.6212305396795272
+        },
+        {
+          "epoch": 100,
+          "steps": 300,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.7250815778970718
+        },
+        {
+          "epoch": 110,
+          "steps": 330,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.805143004655838
+        },
+        {
+          "epoch": 120,
+          "steps": 360,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.8569977223873139
+        }
+      ],
+      "final": {
+        "labels": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable"
+        ],
+        "columns": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0
+          ]
+        ],
+        "support": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "recall": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 1.0,
+          "stable": 1.0
+        },
+        "f1": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 1.0,
+          "stable": 1.0
+        },
+        "macro_f1": 1.0,
+        "balanced_accuracy": 1.0,
+        "missing": 0,
+        "invalid_including_missing": 0,
+        "inverse_errors": 0,
+        "json_valid_rate": null,
+        "reversible_n": 0,
+        "both_correct": null,
+        "inverse_consistency": null,
+        "predictions": {
+          "stable": 2,
+          "new": 2,
+          "decreased": 2,
+          "increased": 2,
+          "resolved": 2
+        },
+        "correct": 10,
+        "changed_correct": 8
+      },
+      "loss_first": 1.6128524541854858,
+      "loss_last": 0.16868865489959717,
+      "weight_change": 17.968305587768555,
+      "replay_max_error": 2.384185791015625e-07,
+      "seconds": 4.25,
+      "checkpoint_sha256": "add3a2bc155dc09f0a16ef88ae6cfd55fa6e960d7c0f8fcc4f50456e22badb6d"
+    },
+    {
+      "arm": "independent",
+      "seed": 29,
+      "first_observed_perfect": 30,
+      "stable_fit": true,
+      "epochs": 120,
+      "steps": 360,
+      "curve": [
+        {
+          "epoch": 10,
+          "steps": 30,
+          "correct": 4,
+          "predicted": {
+            "new": 6,
+            "increased": 4
+          },
+          "mean_target_probability": 0.20088018625974655
+        },
+        {
+          "epoch": 20,
+          "steps": 60,
+          "correct": 4,
+          "predicted": {
+            "new": 4,
+            "increased": 6
+          },
+          "mean_target_probability": 0.2033337488770485
+        },
+        {
+          "epoch": 30,
+          "steps": 90,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.21013253182172775
+        },
+        {
+          "epoch": 40,
+          "steps": 120,
+          "correct": 8,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 4,
+            "resolved": 2,
+            "increased": 1
+          },
+          "mean_target_probability": 0.22727562636137008
+        },
+        {
+          "epoch": 50,
+          "steps": 150,
+          "correct": 8,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 4,
+            "resolved": 2,
+            "increased": 1
+          },
+          "mean_target_probability": 0.2665108203887939
+        },
+        {
+          "epoch": 60,
+          "steps": 180,
+          "correct": 8,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 4,
+            "resolved": 2,
+            "increased": 1
+          },
+          "mean_target_probability": 0.3386716231703758
+        },
+        {
+          "epoch": 70,
+          "steps": 210,
+          "correct": 7,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 4,
+            "resolved": 3
+          },
+          "mean_target_probability": 0.4206868320703506
+        },
+        {
+          "epoch": 80,
+          "steps": 240,
+          "correct": 8,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 4,
+            "resolved": 2,
+            "increased": 1
+          },
+          "mean_target_probability": 0.5109607100486755
+        },
+        {
+          "epoch": 90,
+          "steps": 270,
+          "correct": 9,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 3,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.629629835486412
+        },
+        {
+          "epoch": 100,
+          "steps": 300,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.7546824634075164
+        },
+        {
+          "epoch": 110,
+          "steps": 330,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.8693326413631439
+        },
+        {
+          "epoch": 120,
+          "steps": 360,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.9457087457180023
+        }
+      ],
+      "final": {
+        "labels": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable"
+        ],
+        "columns": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0
+          ]
+        ],
+        "support": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "recall": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 1.0,
+          "stable": 1.0
+        },
+        "f1": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 1.0,
+          "stable": 1.0
+        },
+        "macro_f1": 1.0,
+        "balanced_accuracy": 1.0,
+        "missing": 0,
+        "invalid_including_missing": 0,
+        "inverse_errors": 0,
+        "json_valid_rate": null,
+        "reversible_n": 0,
+        "both_correct": null,
+        "inverse_consistency": null,
+        "predictions": {
+          "stable": 2,
+          "new": 2,
+          "decreased": 2,
+          "increased": 2,
+          "resolved": 2
+        },
+        "correct": 10,
+        "changed_correct": 8
+      },
+      "loss_first": 1.610490083694458,
+      "loss_last": 0.06050216034054756,
+      "weight_change": 17.404895782470703,
+      "replay_max_error": 1.1920928955078125e-07,
+      "seconds": 7.281,
+      "checkpoint_sha256": "aafd606398891c247605cbe33b1a563e13435ac81f2324457677a0184fd8ce54"
+    },
+    {
+      "arm": "shared",
+      "seed": 29,
+      "first_observed_perfect": 30,
+      "stable_fit": true,
+      "epochs": 120,
+      "steps": 360,
+      "curve": [
+        {
+          "epoch": 10,
+          "steps": 30,
+          "correct": 4,
+          "predicted": {
+            "new": 6,
+            "increased": 4
+          },
+          "mean_target_probability": 0.20088035017251968
+        },
+        {
+          "epoch": 20,
+          "steps": 60,
+          "correct": 4,
+          "predicted": {
+            "new": 4,
+            "increased": 6
+          },
+          "mean_target_probability": 0.20333433151245117
+        },
+        {
+          "epoch": 30,
+          "steps": 90,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.2101329669356346
+        },
+        {
+          "epoch": 40,
+          "steps": 120,
+          "correct": 8,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 4,
+            "resolved": 2,
+            "increased": 1
+          },
+          "mean_target_probability": 0.22726887762546538
+        },
+        {
+          "epoch": 50,
+          "steps": 150,
+          "correct": 8,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 4,
+            "resolved": 2,
+            "increased": 1
+          },
+          "mean_target_probability": 0.2664515808224678
+        },
+        {
+          "epoch": 60,
+          "steps": 180,
+          "correct": 8,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 4,
+            "resolved": 2,
+            "increased": 1
+          },
+          "mean_target_probability": 0.3383829563856125
+        },
+        {
+          "epoch": 70,
+          "steps": 210,
+          "correct": 7,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 4,
+            "resolved": 3
+          },
+          "mean_target_probability": 0.41991067826747897
+        },
+        {
+          "epoch": 80,
+          "steps": 240,
+          "correct": 8,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 4,
+            "resolved": 2,
+            "increased": 1
+          },
+          "mean_target_probability": 0.5094012141227722
+        },
+        {
+          "epoch": 90,
+          "steps": 270,
+          "correct": 9,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 3,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.626717084646225
+        },
+        {
+          "epoch": 100,
+          "steps": 300,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.7510572493076324
+        },
+        {
+          "epoch": 110,
+          "steps": 330,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.8644026637077331
+        },
+        {
+          "epoch": 120,
+          "steps": 360,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.9418911337852478
+        }
+      ],
+      "final": {
+        "labels": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable"
+        ],
+        "columns": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0
+          ]
+        ],
+        "support": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "recall": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 1.0,
+          "stable": 1.0
+        },
+        "f1": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 1.0,
+          "stable": 1.0
+        },
+        "macro_f1": 1.0,
+        "balanced_accuracy": 1.0,
+        "missing": 0,
+        "invalid_including_missing": 0,
+        "inverse_errors": 0,
+        "json_valid_rate": null,
+        "reversible_n": 0,
+        "both_correct": null,
+        "inverse_consistency": null,
+        "predictions": {
+          "stable": 2,
+          "new": 2,
+          "decreased": 2,
+          "increased": 2,
+          "resolved": 2
+        },
+        "correct": 10,
+        "changed_correct": 8
+      },
+      "loss_first": 1.610490083694458,
+      "loss_last": 0.06500446796417236,
+      "weight_change": 17.392196655273438,
+      "replay_max_error": 1.1920928955078125e-07,
+      "seconds": 7.371,
+      "checkpoint_sha256": "ac8f76bbbc5eba08b8ad898ebc7962452422b44fa94881a9ac7ab2c65031a524"
+    },
+    {
+      "arm": "shared_difference",
+      "seed": 29,
+      "first_observed_perfect": 30,
+      "stable_fit": true,
+      "epochs": 120,
+      "steps": 360,
+      "curve": [
+        {
+          "epoch": 10,
+          "steps": 30,
+          "correct": 4,
+          "predicted": {
+            "new": 6,
+            "increased": 4
+          },
+          "mean_target_probability": 0.20088596642017365
+        },
+        {
+          "epoch": 20,
+          "steps": 60,
+          "correct": 4,
+          "predicted": {
+            "new": 4,
+            "increased": 6
+          },
+          "mean_target_probability": 0.20336659401655197
+        },
+        {
+          "epoch": 30,
+          "steps": 90,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.21024734824895858
+        },
+        {
+          "epoch": 40,
+          "steps": 120,
+          "correct": 8,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 4,
+            "resolved": 2,
+            "increased": 1
+          },
+          "mean_target_probability": 0.227552692592144
+        },
+        {
+          "epoch": 50,
+          "steps": 150,
+          "correct": 8,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 4,
+            "resolved": 2,
+            "increased": 1
+          },
+          "mean_target_probability": 0.2667973205447197
+        },
+        {
+          "epoch": 60,
+          "steps": 180,
+          "correct": 8,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 4,
+            "resolved": 2,
+            "increased": 1
+          },
+          "mean_target_probability": 0.3382717654109001
+        },
+        {
+          "epoch": 70,
+          "steps": 210,
+          "correct": 8,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 4,
+            "resolved": 2,
+            "increased": 1
+          },
+          "mean_target_probability": 0.4216699182987213
+        },
+        {
+          "epoch": 80,
+          "steps": 240,
+          "correct": 8,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 4,
+            "resolved": 2,
+            "increased": 1
+          },
+          "mean_target_probability": 0.5173362582921982
+        },
+        {
+          "epoch": 90,
+          "steps": 270,
+          "correct": 9,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 3,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.6369813412427903
+        },
+        {
+          "epoch": 100,
+          "steps": 300,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.7536515414714813
+        },
+        {
+          "epoch": 110,
+          "steps": 330,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.8660243332386017
+        },
+        {
+          "epoch": 120,
+          "steps": 360,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.9445306241512299
+        }
+      ],
+      "final": {
+        "labels": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable"
+        ],
+        "columns": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0
+          ]
+        ],
+        "support": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "recall": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 1.0,
+          "stable": 1.0
+        },
+        "f1": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 1.0,
+          "stable": 1.0
+        },
+        "macro_f1": 1.0,
+        "balanced_accuracy": 1.0,
+        "missing": 0,
+        "invalid_including_missing": 0,
+        "inverse_errors": 0,
+        "json_valid_rate": null,
+        "reversible_n": 0,
+        "both_correct": null,
+        "inverse_consistency": null,
+        "predictions": {
+          "stable": 2,
+          "new": 2,
+          "decreased": 2,
+          "increased": 2,
+          "resolved": 2
+        },
+        "correct": 10,
+        "changed_correct": 8
+      },
+      "loss_first": 1.6104897260665894,
+      "loss_last": 0.06195185333490372,
+      "weight_change": 17.366596221923828,
+      "replay_max_error": 1.1920928955078125e-07,
+      "seconds": 8.934,
+      "checkpoint_sha256": "c93f6d04669d9d9e2e08d1ee1eecfe3cbae7d547e66dd2c9a44d149747cdf5a5"
+    },
+    {
+      "arm": "latest_only",
+      "seed": 41,
+      "first_observed_perfect": 150,
+      "stable_fit": true,
+      "epochs": 170,
+      "steps": 510,
+      "curve": [
+        {
+          "epoch": 10,
+          "steps": 30,
+          "correct": 2,
+          "predicted": {
+            "increased": 10
+          },
+          "mean_target_probability": 0.20076891779899597
+        },
+        {
+          "epoch": 20,
+          "steps": 60,
+          "correct": 2,
+          "predicted": {
+            "increased": 10
+          },
+          "mean_target_probability": 0.20198364853858947
+        },
+        {
+          "epoch": 30,
+          "steps": 90,
+          "correct": 2,
+          "predicted": {
+            "increased": 10
+          },
+          "mean_target_probability": 0.2042984828352928
+        },
+        {
+          "epoch": 40,
+          "steps": 120,
+          "correct": 4,
+          "predicted": {
+            "stable": 3,
+            "increased": 7
+          },
+          "mean_target_probability": 0.20867563039064407
+        },
+        {
+          "epoch": 50,
+          "steps": 150,
+          "correct": 7,
+          "predicted": {
+            "stable": 4,
+            "new": 2,
+            "increased": 3,
+            "resolved": 1
+          },
+          "mean_target_probability": 0.21680954098701477
+        },
+        {
+          "epoch": 60,
+          "steps": 180,
+          "correct": 9,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 3,
+            "resolved": 1
+          },
+          "mean_target_probability": 0.23063857555389405
+        },
+        {
+          "epoch": 70,
+          "steps": 210,
+          "correct": 8,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 3,
+            "increased": 3,
+            "resolved": 1
+          },
+          "mean_target_probability": 0.25430176556110384
+        },
+        {
+          "epoch": 80,
+          "steps": 240,
+          "correct": 6,
+          "predicted": {
+            "stable": 1,
+            "new": 4,
+            "decreased": 4,
+            "resolved": 1
+          },
+          "mean_target_probability": 0.2903680637478828
+        },
+        {
+          "epoch": 90,
+          "steps": 270,
+          "correct": 7,
+          "predicted": {
+            "stable": 1,
+            "new": 4,
+            "decreased": 3,
+            "increased": 1,
+            "resolved": 1
+          },
+          "mean_target_probability": 0.3311011090874672
+        },
+        {
+          "epoch": 100,
+          "steps": 300,
+          "correct": 7,
+          "predicted": {
+            "stable": 1,
+            "new": 4,
+            "decreased": 3,
+            "increased": 1,
+            "resolved": 1
+          },
+          "mean_target_probability": 0.3754224717617035
+        },
+        {
+          "epoch": 110,
+          "steps": 330,
+          "correct": 7,
+          "predicted": {
+            "stable": 1,
+            "new": 4,
+            "decreased": 3,
+            "increased": 1,
+            "resolved": 1
+          },
+          "mean_target_probability": 0.4262688964605331
+        },
+        {
+          "epoch": 120,
+          "steps": 360,
+          "correct": 8,
+          "predicted": {
+            "stable": 1,
+            "new": 3,
+            "decreased": 3,
+            "increased": 2,
+            "resolved": 1
+          },
+          "mean_target_probability": 0.48038926124572756
+        },
+        {
+          "epoch": 130,
+          "steps": 390,
+          "correct": 9,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 3,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.5396847575902939
+        },
+        {
+          "epoch": 140,
+          "steps": 420,
+          "correct": 9,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 3,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.6023488610982894
+        },
+        {
+          "epoch": 150,
+          "steps": 450,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.6687686830759049
+        },
+        {
+          "epoch": 160,
+          "steps": 480,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.7268068432807923
+        },
+        {
+          "epoch": 170,
+          "steps": 510,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.780115008354187
+        }
+      ],
+      "final": {
+        "labels": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable"
+        ],
+        "columns": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0
+          ]
+        ],
+        "support": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "recall": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 1.0,
+          "stable": 1.0
+        },
+        "f1": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 1.0,
+          "stable": 1.0
+        },
+        "macro_f1": 1.0,
+        "balanced_accuracy": 1.0,
+        "missing": 0,
+        "invalid_including_missing": 0,
+        "inverse_errors": 0,
+        "json_valid_rate": null,
+        "reversible_n": 0,
+        "both_correct": null,
+        "inverse_consistency": null,
+        "predictions": {
+          "stable": 2,
+          "new": 2,
+          "decreased": 2,
+          "increased": 2,
+          "resolved": 2
+        },
+        "correct": 10,
+        "changed_correct": 8
+      },
+      "loss_first": 1.612281084060669,
+      "loss_last": 0.26113438606262207,
+      "weight_change": 20.630050659179688,
+      "replay_max_error": 1.1920928955078125e-07,
+      "seconds": 4.762,
+      "checkpoint_sha256": "d0574696d7692c83f199b602bebadcdd2c5bde6e18c8b60b17c112348331d4c9"
+    },
+    {
+      "arm": "global_pair",
+      "seed": 41,
+      "first_observed_perfect": 100,
+      "stable_fit": true,
+      "epochs": 120,
+      "steps": 360,
+      "curve": [
+        {
+          "epoch": 10,
+          "steps": 30,
+          "correct": 2,
+          "predicted": {
+            "decreased": 10
+          },
+          "mean_target_probability": 0.20112714320421218
+        },
+        {
+          "epoch": 20,
+          "steps": 60,
+          "correct": 2,
+          "predicted": {
+            "decreased": 10
+          },
+          "mean_target_probability": 0.20415190160274505
+        },
+        {
+          "epoch": 30,
+          "steps": 90,
+          "correct": 4,
+          "predicted": {
+            "decreased": 8,
+            "new": 2
+          },
+          "mean_target_probability": 0.2125339612364769
+        },
+        {
+          "epoch": 40,
+          "steps": 120,
+          "correct": 6,
+          "predicted": {
+            "decreased": 5,
+            "new": 3,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.23392884582281112
+        },
+        {
+          "epoch": 50,
+          "steps": 150,
+          "correct": 5,
+          "predicted": {
+            "resolved": 2,
+            "new": 4,
+            "decreased": 4
+          },
+          "mean_target_probability": 0.280118827521801
+        },
+        {
+          "epoch": 60,
+          "steps": 180,
+          "correct": 6,
+          "predicted": {
+            "stable": 1,
+            "new": 4,
+            "decreased": 4,
+            "resolved": 1
+          },
+          "mean_target_probability": 0.35671545565128326
+        },
+        {
+          "epoch": 70,
+          "steps": 210,
+          "correct": 8,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 4,
+            "resolved": 2,
+            "increased": 1
+          },
+          "mean_target_probability": 0.4503961533308029
+        },
+        {
+          "epoch": 80,
+          "steps": 240,
+          "correct": 9,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 3,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.5512570828199387
+        },
+        {
+          "epoch": 90,
+          "steps": 270,
+          "correct": 9,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 3,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.6670141756534577
+        },
+        {
+          "epoch": 100,
+          "steps": 300,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.7718390077352524
+        },
+        {
+          "epoch": 110,
+          "steps": 330,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.8391923189163208
+        },
+        {
+          "epoch": 120,
+          "steps": 360,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.8813519060611725
+        }
+      ],
+      "final": {
+        "labels": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable"
+        ],
+        "columns": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0
+          ]
+        ],
+        "support": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "recall": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 1.0,
+          "stable": 1.0
+        },
+        "f1": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 1.0,
+          "stable": 1.0
+        },
+        "macro_f1": 1.0,
+        "balanced_accuracy": 1.0,
+        "missing": 0,
+        "invalid_including_missing": 0,
+        "inverse_errors": 0,
+        "json_valid_rate": null,
+        "reversible_n": 0,
+        "both_correct": null,
+        "inverse_consistency": null,
+        "predictions": {
+          "stable": 2,
+          "new": 2,
+          "decreased": 2,
+          "increased": 2,
+          "resolved": 2
+        },
+        "correct": 10,
+        "changed_correct": 8
+      },
+      "loss_first": 1.6130808591842651,
+      "loss_last": 0.1360044926404953,
+      "weight_change": 17.69711685180664,
+      "replay_max_error": 1.1920928955078125e-07,
+      "seconds": 3.968,
+      "checkpoint_sha256": "91bf3b1f1172ba9c20eca41c74472b3ebddc594de7c7aac25dc5ee16bd43fdfc"
+    },
+    {
+      "arm": "independent",
+      "seed": 41,
+      "first_observed_perfect": 100,
+      "stable_fit": true,
+      "epochs": 120,
+      "steps": 360,
+      "curve": [
+        {
+          "epoch": 10,
+          "steps": 30,
+          "correct": 2,
+          "predicted": {
+            "new": 10
+          },
+          "mean_target_probability": 0.2009163498878479
+        },
+        {
+          "epoch": 20,
+          "steps": 60,
+          "correct": 4,
+          "predicted": {
+            "new": 6,
+            "decreased": 4
+          },
+          "mean_target_probability": 0.20337652117013932
+        },
+        {
+          "epoch": 30,
+          "steps": 90,
+          "correct": 4,
+          "predicted": {
+            "new": 6,
+            "decreased": 4
+          },
+          "mean_target_probability": 0.21032990366220475
+        },
+        {
+          "epoch": 40,
+          "steps": 120,
+          "correct": 6,
+          "predicted": {
+            "resolved": 4,
+            "new": 2,
+            "decreased": 4
+          },
+          "mean_target_probability": 0.2284671813249588
+        },
+        {
+          "epoch": 50,
+          "steps": 150,
+          "correct": 6,
+          "predicted": {
+            "resolved": 4,
+            "new": 2,
+            "decreased": 4
+          },
+          "mean_target_probability": 0.2688747689127922
+        },
+        {
+          "epoch": 60,
+          "steps": 180,
+          "correct": 6,
+          "predicted": {
+            "resolved": 4,
+            "new": 2,
+            "decreased": 4
+          },
+          "mean_target_probability": 0.33795110434293746
+        },
+        {
+          "epoch": 70,
+          "steps": 210,
+          "correct": 7,
+          "predicted": {
+            "resolved": 3,
+            "new": 2,
+            "decreased": 4,
+            "increased": 1
+          },
+          "mean_target_probability": 0.42640231102705
+        },
+        {
+          "epoch": 80,
+          "steps": 240,
+          "correct": 9,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 3,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.5295936599373817
+        },
+        {
+          "epoch": 90,
+          "steps": 270,
+          "correct": 9,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 3,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.6312062263488769
+        },
+        {
+          "epoch": 100,
+          "steps": 300,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.7469489872455597
+        },
+        {
+          "epoch": 110,
+          "steps": 330,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.8490549802780152
+        },
+        {
+          "epoch": 120,
+          "steps": 360,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.9164116561412812
+        }
+      ],
+      "final": {
+        "labels": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable"
+        ],
+        "columns": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0
+          ]
+        ],
+        "support": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "recall": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 1.0,
+          "stable": 1.0
+        },
+        "f1": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 1.0,
+          "stable": 1.0
+        },
+        "macro_f1": 1.0,
+        "balanced_accuracy": 1.0,
+        "missing": 0,
+        "invalid_including_missing": 0,
+        "inverse_errors": 0,
+        "json_valid_rate": null,
+        "reversible_n": 0,
+        "both_correct": null,
+        "inverse_consistency": null,
+        "predictions": {
+          "stable": 2,
+          "new": 2,
+          "decreased": 2,
+          "increased": 2,
+          "resolved": 2
+        },
+        "correct": 10,
+        "changed_correct": 8
+      },
+      "loss_first": 1.6105495691299438,
+      "loss_last": 0.09766372293233871,
+      "weight_change": 16.861507415771484,
+      "replay_max_error": 1.7881393432617188e-07,
+      "seconds": 7.094,
+      "checkpoint_sha256": "739c3f44aeee180c16f45779f4c81b3b090de2067d4be793923f450cfaa1f298"
+    },
+    {
+      "arm": "shared",
+      "seed": 41,
+      "first_observed_perfect": 100,
+      "stable_fit": true,
+      "epochs": 120,
+      "steps": 360,
+      "curve": [
+        {
+          "epoch": 10,
+          "steps": 30,
+          "correct": 2,
+          "predicted": {
+            "new": 10
+          },
+          "mean_target_probability": 0.20091616064310075
+        },
+        {
+          "epoch": 20,
+          "steps": 60,
+          "correct": 4,
+          "predicted": {
+            "new": 6,
+            "decreased": 4
+          },
+          "mean_target_probability": 0.203375443816185
+        },
+        {
+          "epoch": 30,
+          "steps": 90,
+          "correct": 4,
+          "predicted": {
+            "new": 6,
+            "decreased": 4
+          },
+          "mean_target_probability": 0.21032441407442093
+        },
+        {
+          "epoch": 40,
+          "steps": 120,
+          "correct": 6,
+          "predicted": {
+            "resolved": 4,
+            "new": 2,
+            "decreased": 4
+          },
+          "mean_target_probability": 0.22844091504812242
+        },
+        {
+          "epoch": 50,
+          "steps": 150,
+          "correct": 6,
+          "predicted": {
+            "resolved": 4,
+            "new": 2,
+            "decreased": 4
+          },
+          "mean_target_probability": 0.26876877397298815
+        },
+        {
+          "epoch": 60,
+          "steps": 180,
+          "correct": 6,
+          "predicted": {
+            "resolved": 4,
+            "new": 2,
+            "decreased": 4
+          },
+          "mean_target_probability": 0.3376242607831955
+        },
+        {
+          "epoch": 70,
+          "steps": 210,
+          "correct": 7,
+          "predicted": {
+            "resolved": 3,
+            "new": 2,
+            "decreased": 4,
+            "increased": 1
+          },
+          "mean_target_probability": 0.42552972584962845
+        },
+        {
+          "epoch": 80,
+          "steps": 240,
+          "correct": 9,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 3,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.5276944473385811
+        },
+        {
+          "epoch": 90,
+          "steps": 270,
+          "correct": 9,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 3,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.6289706736803055
+        },
+        {
+          "epoch": 100,
+          "steps": 300,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.7447768211364746
+        },
+        {
+          "epoch": 110,
+          "steps": 330,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.8480381309986115
+        },
+        {
+          "epoch": 120,
+          "steps": 360,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.9146998763084412
+        }
+      ],
+      "final": {
+        "labels": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable"
+        ],
+        "columns": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0
+          ]
+        ],
+        "support": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "recall": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 1.0,
+          "stable": 1.0
+        },
+        "f1": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 1.0,
+          "stable": 1.0
+        },
+        "macro_f1": 1.0,
+        "balanced_accuracy": 1.0,
+        "missing": 0,
+        "invalid_including_missing": 0,
+        "inverse_errors": 0,
+        "json_valid_rate": null,
+        "reversible_n": 0,
+        "both_correct": null,
+        "inverse_consistency": null,
+        "predictions": {
+          "stable": 2,
+          "new": 2,
+          "decreased": 2,
+          "increased": 2,
+          "resolved": 2
+        },
+        "correct": 10,
+        "changed_correct": 8
+      },
+      "loss_first": 1.6105499267578125,
+      "loss_last": 0.09966517239809036,
+      "weight_change": 16.857133865356445,
+      "replay_max_error": 2.5331974029541016e-07,
+      "seconds": 5.039,
+      "checkpoint_sha256": "80abb9dd9cc0e962cef8d7bc92243f7b2d19e197342efc272cc5255cf5f21e10"
+    },
+    {
+      "arm": "shared_difference",
+      "seed": 41,
+      "first_observed_perfect": 100,
+      "stable_fit": true,
+      "epochs": 120,
+      "steps": 360,
+      "curve": [
+        {
+          "epoch": 10,
+          "steps": 30,
+          "correct": 2,
+          "predicted": {
+            "new": 10
+          },
+          "mean_target_probability": 0.20091916024684905
+        },
+        {
+          "epoch": 20,
+          "steps": 60,
+          "correct": 4,
+          "predicted": {
+            "new": 6,
+            "decreased": 4
+          },
+          "mean_target_probability": 0.20339446067810057
+        },
+        {
+          "epoch": 30,
+          "steps": 90,
+          "correct": 5,
+          "predicted": {
+            "new": 5,
+            "decreased": 4,
+            "resolved": 1
+          },
+          "mean_target_probability": 0.2103906735777855
+        },
+        {
+          "epoch": 40,
+          "steps": 120,
+          "correct": 6,
+          "predicted": {
+            "resolved": 4,
+            "new": 2,
+            "decreased": 4
+          },
+          "mean_target_probability": 0.22844856977462769
+        },
+        {
+          "epoch": 50,
+          "steps": 150,
+          "correct": 6,
+          "predicted": {
+            "resolved": 4,
+            "new": 2,
+            "decreased": 4
+          },
+          "mean_target_probability": 0.26853535026311875
+        },
+        {
+          "epoch": 60,
+          "steps": 180,
+          "correct": 6,
+          "predicted": {
+            "resolved": 4,
+            "new": 2,
+            "decreased": 4
+          },
+          "mean_target_probability": 0.337955567240715
+        },
+        {
+          "epoch": 70,
+          "steps": 210,
+          "correct": 7,
+          "predicted": {
+            "resolved": 3,
+            "new": 2,
+            "decreased": 4,
+            "increased": 1
+          },
+          "mean_target_probability": 0.42983811646699904
+        },
+        {
+          "epoch": 80,
+          "steps": 240,
+          "correct": 9,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 3,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.5339689433574677
+        },
+        {
+          "epoch": 90,
+          "steps": 270,
+          "correct": 9,
+          "predicted": {
+            "stable": 1,
+            "new": 2,
+            "decreased": 3,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.6303607612848282
+        },
+        {
+          "epoch": 100,
+          "steps": 300,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.7382901012897491
+        },
+        {
+          "epoch": 110,
+          "steps": 330,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.8494829416275025
+        },
+        {
+          "epoch": 120,
+          "steps": 360,
+          "correct": 10,
+          "predicted": {
+            "stable": 2,
+            "new": 2,
+            "decreased": 2,
+            "increased": 2,
+            "resolved": 2
+          },
+          "mean_target_probability": 0.938735157251358
+        }
+      ],
+      "final": {
+        "labels": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable"
+        ],
+        "columns": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0
+          ]
+        ],
+        "support": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "recall": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 1.0,
+          "stable": 1.0
+        },
+        "f1": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 1.0,
+          "stable": 1.0
+        },
+        "macro_f1": 1.0,
+        "balanced_accuracy": 1.0,
+        "missing": 0,
+        "invalid_including_missing": 0,
+        "inverse_errors": 0,
+        "json_valid_rate": null,
+        "reversible_n": 0,
+        "both_correct": null,
+        "inverse_consistency": null,
+        "predictions": {
+          "stable": 2,
+          "new": 2,
+          "decreased": 2,
+          "increased": 2,
+          "resolved": 2
+        },
+        "correct": 10,
+        "changed_correct": 8
+      },
+      "loss_first": 1.6105501651763916,
+      "loss_last": 0.07064570486545563,
+      "weight_change": 16.901796340942383,
+      "replay_max_error": 1.1920928955078125e-07,
+      "seconds": 5.951,
+      "checkpoint_sha256": "67bf758c9c6cec2dc1b5ecb4e9625b649db1a19094919d0d04b6cd6e6ce8964a"
+    }
+  ],
+  "resources": {
+    "project_before": 7587503999,
+    "max_used_mib": 658,
+    "max_c": 41,
+    "allocated_mib": 150,
+    "reserved_mib": 176,
+    "elapsed_s": 106.84,
+    "project_before_summary": 7591551799
+  }
+}

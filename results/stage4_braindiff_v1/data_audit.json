@@ -1,0 +1,38 @@
+{
+  "case_count": 100,
+  "volume_count": 200,
+  "unique_source_studies": 200,
+  "source_shape": "(193, 229, 193)",
+  "source_orientation": "RAS",
+  "source_voxel_mm": "1.0 x 1.0 x 1.0",
+  "series_counts": {
+    "t2w-raw-axi": 72,
+    "flair-raw-axi": 128
+  },
+  "partitions": {
+    "train": 70,
+    "validation": 15,
+    "test": 15
+  },
+  "hash_mismatches": 0,
+  "missing_files": 0,
+  "manifest_sha256": "1bbd7f801adaa5a64eef28260f0809c1237cde7e403b96e3be4a1c6f502e70e7",
+  "reconstructed_receipts": 200,
+  "foreground_token_iou_min_median": [
+    0.5666434054431263,
+    0.8729259394017934
+  ],
+  "local_registration_and_lesion_visibility": "unverified",
+  "label_flags": {
+    "unverified_link": 100,
+    "missing_description": 0,
+    "unmatched_comparison_quote": 0
+  },
+  "change_counts": {
+    "increased": 14,
+    "stable": 54,
+    "decreased": 18,
+    "new": 8,
+    "resolved": 6
+  }
+}

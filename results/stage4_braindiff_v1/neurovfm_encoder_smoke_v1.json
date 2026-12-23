@@ -1,0 +1,37 @@
+{
+  "device_max_used_mib": 924,
+  "device_max_c": 38,
+  "position_encoding_exact_match": true,
+  "parameter_count": 85803234,
+  "checkpoint_keys": 136,
+  "load_cpu_s": 1.118,
+  "seconds_by_call": [
+    0.252,
+    0.01,
+    0.015,
+    0.015
+  ],
+  "repeat_max_abs_diff_t0": 0.0,
+  "repeat_max_abs_diff_t1": 0.0,
+  "exchange_max_abs_diff": 0.0,
+  "valid_token_counts": [
+    1730,
+    1571
+  ],
+  "common_valid_tokens": 1409,
+  "output_std_min_max": [
+    0.056805893778800964,
+    1.862645149230957e-09,
+    0.5828325748443604
+  ],
+  "finite": true,
+  "kind": "pure_pytorch_reference_structure_not_official_flash_kernels",
+  "official_flash_attn": false,
+  "trained": false,
+  "weights_sha256": "744cf058edf34be85118dd2b5410da6fa50dc0ebad648c73ead86eceb1398fc7",
+  "gpu": "GPU-38254df3-77d1-cc59-a66d-7654ad1ca955",
+  "allocated_mib": 423,
+  "reserved_mib": 494,
+  "torch": "2.13.0+cu130",
+  "cuda": "13.0"
+}

@@ -1,0 +1,1294 @@
+{
+  "run_id": "qwen35_report_interface_3b_v1",
+  "status": "completed",
+  "scope": "report_interface_and_verification_on_validation",
+  "source_run": "qwen35_validation_3a_v2",
+  "corrected_adapter": "checkpoints/qwen35_qlora_3a_v2/adapter",
+  "adapter_sha256": "3f46228cd6fe11c70c98164af947f2aeed5dc0f3490539e00d0a3708e0ac245f",
+  "conditions": [
+    "guarded_report_complete",
+    "structured_hint_complete",
+    "structured_hint_wrong_patient",
+    "image_first_verification"
+  ],
+  "existing_metrics": {
+    "base": {
+      "metrics": {
+        "complete": {
+          "n": 15,
+          "correct": 5,
+          "accuracy": 0.3333333333333333,
+          "macro_f1": 0.24666666666666667,
+          "macro_f1_fixed_classes": 5,
+          "balanced_accuracy": 0.24166666666666664,
+          "all_five_classes_present": true,
+          "class_support": {
+            "new": 1,
+            "resolved": 1,
+            "increased": 2,
+            "decreased": 3,
+            "stable": 8
+          },
+          "per_class_recall": {
+            "new": 0.0,
+            "resolved": 0.0,
+            "increased": 0.5,
+            "decreased": 0.3333333333333333,
+            "stable": 0.375
+          },
+          "confusion_matrix": {
+            "new": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 1,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "resolved": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "increased": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 1,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "decreased": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 1,
+              "stable": 1,
+              "invalid_or_missing": 0
+            },
+            "stable": {
+              "new": 2,
+              "resolved": 0,
+              "increased": 1,
+              "decreased": 2,
+              "stable": 3,
+              "invalid_or_missing": 0
+            }
+          }
+        },
+        "latest_only": {
+          "n": 15,
+          "correct": 6,
+          "accuracy": 0.4,
+          "macro_f1": 0.21333333333333332,
+          "macro_f1_fixed_classes": 5,
+          "balanced_accuracy": 0.225,
+          "all_five_classes_present": true,
+          "class_support": {
+            "new": 1,
+            "resolved": 1,
+            "increased": 2,
+            "decreased": 3,
+            "stable": 8
+          },
+          "per_class_recall": {
+            "new": 0.0,
+            "resolved": 0.0,
+            "increased": 0.5,
+            "decreased": 0.0,
+            "stable": 0.625
+          },
+          "confusion_matrix": {
+            "new": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 1,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "resolved": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "increased": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 1,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "decreased": {
+              "new": 0,
+              "resolved": 1,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 2,
+              "invalid_or_missing": 0
+            },
+            "stable": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 1,
+              "decreased": 2,
+              "stable": 5,
+              "invalid_or_missing": 0
+            }
+          }
+        },
+        "no_image": {
+          "n": 15,
+          "correct": 5,
+          "accuracy": 0.3333333333333333,
+          "macro_f1": 0.2333333333333333,
+          "macro_f1_fixed_classes": 5,
+          "balanced_accuracy": 0.3,
+          "all_five_classes_present": true,
+          "class_support": {
+            "new": 1,
+            "resolved": 1,
+            "increased": 2,
+            "decreased": 3,
+            "stable": 8
+          },
+          "per_class_recall": {
+            "new": 1.0,
+            "resolved": 0.0,
+            "increased": 0.0,
+            "decreased": 0.0,
+            "stable": 0.5
+          },
+          "confusion_matrix": {
+            "new": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "resolved": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 1,
+              "invalid_or_missing": 0
+            },
+            "increased": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 1,
+              "invalid_or_missing": 0
+            },
+            "decreased": {
+              "new": 0,
+              "resolved": 1,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 2,
+              "invalid_or_missing": 0
+            },
+            "stable": {
+              "new": 0,
+              "resolved": 1,
+              "increased": 2,
+              "decreased": 1,
+              "stable": 4,
+              "invalid_or_missing": 0
+            }
+          }
+        },
+        "wrong_patient": {
+          "n": 15,
+          "correct": 3,
+          "accuracy": 0.2,
+          "macro_f1": 0.12380952380952381,
+          "macro_f1_fixed_classes": 5,
+          "balanced_accuracy": 0.15,
+          "all_five_classes_present": true,
+          "class_support": {
+            "new": 1,
+            "resolved": 1,
+            "increased": 2,
+            "decreased": 3,
+            "stable": 8
+          },
+          "per_class_recall": {
+            "new": 0.0,
+            "resolved": 0.0,
+            "increased": 0.5,
+            "decreased": 0.0,
+            "stable": 0.25
+          },
+          "confusion_matrix": {
+            "new": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 1,
+              "invalid_or_missing": 0
+            },
+            "resolved": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "increased": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 1,
+              "decreased": 0,
+              "stable": 1,
+              "invalid_or_missing": 0
+            },
+            "decreased": {
+              "new": 0,
+              "resolved": 1,
+              "increased": 2,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "stable": {
+              "new": 2,
+              "resolved": 0,
+              "increased": 2,
+              "decreased": 2,
+              "stable": 2,
+              "invalid_or_missing": 0
+            }
+          }
+        },
+        "image_only": {
+          "n": 15,
+          "correct": 4,
+          "accuracy": 0.26666666666666666,
+          "macro_f1": 0.2,
+          "macro_f1_fixed_classes": 5,
+          "balanced_accuracy": 0.14166666666666666,
+          "all_five_classes_present": true,
+          "class_support": {
+            "new": 1,
+            "resolved": 1,
+            "increased": 2,
+            "decreased": 3,
+            "stable": 8
+          },
+          "per_class_recall": {
+            "new": 0.0,
+            "resolved": 0.0,
+            "increased": 0.0,
+            "decreased": 0.3333333333333333,
+            "stable": 0.375
+          },
+          "confusion_matrix": {
+            "new": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 1,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "resolved": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 1,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "increased": {
+              "new": 2,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "decreased": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 1,
+              "decreased": 1,
+              "stable": 1,
+              "invalid_or_missing": 0
+            },
+            "stable": {
+              "new": 2,
+              "resolved": 1,
+              "increased": 2,
+              "decreased": 0,
+              "stable": 3,
+              "invalid_or_missing": 0
+            }
+          }
+        },
+        "time_swap": {
+          "n": 15,
+          "correct": 7,
+          "accuracy": 0.4666666666666667,
+          "macro_f1": 0.28761904761904755,
+          "macro_f1_fixed_classes": 5,
+          "balanced_accuracy": 0.36666666666666664,
+          "all_five_classes_present": true,
+          "class_support": {
+            "new": 1,
+            "resolved": 1,
+            "increased": 3,
+            "decreased": 2,
+            "stable": 8
+          },
+          "per_class_recall": {
+            "new": 0.0,
+            "resolved": 0.0,
+            "increased": 0.3333333333333333,
+            "decreased": 1.0,
+            "stable": 0.5
+          },
+          "confusion_matrix": {
+            "new": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 1,
+              "invalid_or_missing": 0
+            },
+            "resolved": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 1,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "increased": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 1,
+              "decreased": 0,
+              "stable": 2,
+              "invalid_or_missing": 0
+            },
+            "decreased": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 2,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "stable": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 2,
+              "decreased": 2,
+              "stable": 4,
+              "invalid_or_missing": 0
+            }
+          }
+        }
+      },
+      "report_transitions": {
+        "image_only_to_complete": {
+          "agree": 4,
+          "both_right": 1,
+          "before_only_right": 3,
+          "after_only_right": 4,
+          "both_wrong_agree": 3
+        },
+        "no_image_to_complete": {
+          "agree": 4,
+          "both_right": 2,
+          "before_only_right": 3,
+          "after_only_right": 3,
+          "both_wrong_agree": 2
+        },
+        "latest_only_to_complete": {
+          "agree": 10,
+          "both_right": 4,
+          "before_only_right": 2,
+          "after_only_right": 1,
+          "both_wrong_agree": 6
+        }
+      }
+    },
+    "old_lora": {
+      "metrics": {
+        "complete": {
+          "n": 15,
+          "correct": 7,
+          "accuracy": 0.4666666666666667,
+          "macro_f1": 0.3333333333333333,
+          "macro_f1_fixed_classes": 5,
+          "balanced_accuracy": 0.3333333333333333,
+          "all_five_classes_present": true,
+          "class_support": {
+            "new": 1,
+            "resolved": 1,
+            "increased": 2,
+            "decreased": 3,
+            "stable": 8
+          },
+          "per_class_recall": {
+            "new": 0.0,
+            "resolved": 0.0,
+            "increased": 0.5,
+            "decreased": 0.6666666666666666,
+            "stable": 0.5
+          },
+          "confusion_matrix": {
+            "new": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 1,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "resolved": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "increased": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 1,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "decreased": {
+              "new": 0,
+              "resolved": 1,
+              "increased": 0,
+              "decreased": 2,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "stable": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 3,
+              "stable": 4,
+              "invalid_or_missing": 0
+            }
+          }
+        },
+        "latest_only": {
+          "n": 15,
+          "correct": 7,
+          "accuracy": 0.4666666666666667,
+          "macro_f1": 0.38974358974358975,
+          "macro_f1_fixed_classes": 5,
+          "balanced_accuracy": 0.4666666666666666,
+          "all_five_classes_present": true,
+          "class_support": {
+            "new": 1,
+            "resolved": 1,
+            "increased": 2,
+            "decreased": 3,
+            "stable": 8
+          },
+          "per_class_recall": {
+            "new": 1.0,
+            "resolved": 0.0,
+            "increased": 0.5,
+            "decreased": 0.3333333333333333,
+            "stable": 0.5
+          },
+          "confusion_matrix": {
+            "new": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "resolved": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "increased": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 1,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "decreased": {
+              "new": 0,
+              "resolved": 1,
+              "increased": 0,
+              "decreased": 1,
+              "stable": 1,
+              "invalid_or_missing": 0
+            },
+            "stable": {
+              "new": 2,
+              "resolved": 1,
+              "increased": 1,
+              "decreased": 0,
+              "stable": 4,
+              "invalid_or_missing": 0
+            }
+          }
+        },
+        "no_image": {
+          "n": 15,
+          "correct": 4,
+          "accuracy": 0.26666666666666666,
+          "macro_f1": 0.10666666666666666,
+          "macro_f1_fixed_classes": 5,
+          "balanced_accuracy": 0.1,
+          "all_five_classes_present": true,
+          "class_support": {
+            "new": 1,
+            "resolved": 1,
+            "increased": 2,
+            "decreased": 3,
+            "stable": 8
+          },
+          "per_class_recall": {
+            "new": 0.0,
+            "resolved": 0.0,
+            "increased": 0.0,
+            "decreased": 0.0,
+            "stable": 0.5
+          },
+          "confusion_matrix": {
+            "new": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 1,
+              "invalid_or_missing": 0
+            },
+            "resolved": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "increased": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 1,
+              "invalid_or_missing": 0
+            },
+            "decreased": {
+              "new": 1,
+              "resolved": 1,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 1,
+              "invalid_or_missing": 0
+            },
+            "stable": {
+              "new": 1,
+              "resolved": 1,
+              "increased": 1,
+              "decreased": 1,
+              "stable": 4,
+              "invalid_or_missing": 0
+            }
+          }
+        },
+        "wrong_patient": {
+          "n": 15,
+          "correct": 2,
+          "accuracy": 0.13333333333333333,
+          "macro_f1": 0.12444444444444444,
+          "macro_f1_fixed_classes": 5,
+          "balanced_accuracy": 0.125,
+          "all_five_classes_present": true,
+          "class_support": {
+            "new": 1,
+            "resolved": 1,
+            "increased": 2,
+            "decreased": 3,
+            "stable": 8
+          },
+          "per_class_recall": {
+            "new": 0.0,
+            "resolved": 0.0,
+            "increased": 0.5,
+            "decreased": 0.0,
+            "stable": 0.125
+          },
+          "confusion_matrix": {
+            "new": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 1,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "resolved": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "increased": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 1,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "decreased": {
+              "new": 0,
+              "resolved": 1,
+              "increased": 2,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "stable": {
+              "new": 4,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 3,
+              "stable": 1,
+              "invalid_or_missing": 0
+            }
+          }
+        },
+        "image_only": {
+          "n": 15,
+          "correct": 8,
+          "accuracy": 0.5333333333333333,
+          "macro_f1": 0.3443223443223443,
+          "macro_f1_fixed_classes": 5,
+          "balanced_accuracy": 0.39166666666666666,
+          "all_five_classes_present": true,
+          "class_support": {
+            "new": 1,
+            "resolved": 1,
+            "increased": 2,
+            "decreased": 3,
+            "stable": 8
+          },
+          "per_class_recall": {
+            "new": 0.0,
+            "resolved": 0.0,
+            "increased": 1.0,
+            "decreased": 0.3333333333333333,
+            "stable": 0.625
+          },
+          "confusion_matrix": {
+            "new": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 1,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "resolved": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "increased": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 2,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "decreased": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 1,
+              "decreased": 1,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "stable": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 3,
+              "stable": 5,
+              "invalid_or_missing": 0
+            }
+          }
+        },
+        "time_swap": {
+          "n": 15,
+          "correct": 7,
+          "accuracy": 0.4666666666666667,
+          "macro_f1": 0.20444444444444443,
+          "macro_f1_fixed_classes": 5,
+          "balanced_accuracy": 0.25,
+          "all_five_classes_present": true,
+          "class_support": {
+            "new": 1,
+            "resolved": 1,
+            "increased": 3,
+            "decreased": 2,
+            "stable": 8
+          },
+          "per_class_recall": {
+            "new": 0.0,
+            "resolved": 0.0,
+            "increased": 0.0,
+            "decreased": 0.5,
+            "stable": 0.75
+          },
+          "confusion_matrix": {
+            "new": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 1,
+              "invalid_or_missing": 0
+            },
+            "resolved": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 1,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "increased": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 3,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "decreased": {
+              "new": 0,
+              "resolved": 1,
+              "increased": 0,
+              "decreased": 1,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "stable": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 2,
+              "stable": 6,
+              "invalid_or_missing": 0
+            }
+          }
+        }
+      },
+      "report_transitions": {
+        "image_only_to_complete": {
+          "agree": 10,
+          "both_right": 6,
+          "before_only_right": 2,
+          "after_only_right": 1,
+          "both_wrong_agree": 4
+        },
+        "no_image_to_complete": {
+          "agree": 6,
+          "both_right": 3,
+          "before_only_right": 1,
+          "after_only_right": 4,
+          "both_wrong_agree": 3
+        },
+        "latest_only_to_complete": {
+          "agree": 7,
+          "both_right": 3,
+          "before_only_right": 4,
+          "after_only_right": 4,
+          "both_wrong_agree": 4
+        }
+      }
+    },
+    "corrected_lora": {
+      "metrics": {
+        "complete": {
+          "n": 15,
+          "correct": 6,
+          "accuracy": 0.4,
+          "macro_f1": 0.3030769230769231,
+          "macro_f1_fixed_classes": 5,
+          "balanced_accuracy": 0.26666666666666666,
+          "all_five_classes_present": true,
+          "class_support": {
+            "new": 1,
+            "resolved": 1,
+            "increased": 2,
+            "decreased": 3,
+            "stable": 8
+          },
+          "per_class_recall": {
+            "new": 0.0,
+            "resolved": 0.0,
+            "increased": 0.5,
+            "decreased": 0.3333333333333333,
+            "stable": 0.5
+          },
+          "confusion_matrix": {
+            "new": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 1,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "resolved": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "increased": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 1,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "decreased": {
+              "new": 0,
+              "resolved": 1,
+              "increased": 0,
+              "decreased": 1,
+              "stable": 1,
+              "invalid_or_missing": 0
+            },
+            "stable": {
+              "new": 2,
+              "resolved": 1,
+              "increased": 0,
+              "decreased": 1,
+              "stable": 4,
+              "invalid_or_missing": 0
+            }
+          }
+        },
+        "latest_only": {
+          "n": 15,
+          "correct": 8,
+          "accuracy": 0.5333333333333333,
+          "macro_f1": 0.4095238095238095,
+          "macro_f1_fixed_classes": 5,
+          "balanced_accuracy": 0.4916666666666666,
+          "all_five_classes_present": true,
+          "class_support": {
+            "new": 1,
+            "resolved": 1,
+            "increased": 2,
+            "decreased": 3,
+            "stable": 8
+          },
+          "per_class_recall": {
+            "new": 1.0,
+            "resolved": 0.0,
+            "increased": 0.5,
+            "decreased": 0.3333333333333333,
+            "stable": 0.625
+          },
+          "confusion_matrix": {
+            "new": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "resolved": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "increased": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 1,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "decreased": {
+              "new": 0,
+              "resolved": 1,
+              "increased": 0,
+              "decreased": 1,
+              "stable": 1,
+              "invalid_or_missing": 0
+            },
+            "stable": {
+              "new": 2,
+              "resolved": 0,
+              "increased": 1,
+              "decreased": 0,
+              "stable": 5,
+              "invalid_or_missing": 0
+            }
+          }
+        },
+        "no_image": {
+          "n": 15,
+          "correct": 8,
+          "accuracy": 0.5333333333333333,
+          "macro_f1": 0.16,
+          "macro_f1_fixed_classes": 5,
+          "balanced_accuracy": 0.2,
+          "all_five_classes_present": true,
+          "class_support": {
+            "new": 1,
+            "resolved": 1,
+            "increased": 2,
+            "decreased": 3,
+            "stable": 8
+          },
+          "per_class_recall": {
+            "new": 0.0,
+            "resolved": 0.0,
+            "increased": 0.0,
+            "decreased": 0.0,
+            "stable": 1.0
+          },
+          "confusion_matrix": {
+            "new": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 1,
+              "invalid_or_missing": 0
+            },
+            "resolved": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "increased": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 1,
+              "invalid_or_missing": 0
+            },
+            "decreased": {
+              "new": 0,
+              "resolved": 1,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 2,
+              "invalid_or_missing": 0
+            },
+            "stable": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 8,
+              "invalid_or_missing": 0
+            }
+          }
+        },
+        "wrong_patient": {
+          "n": 15,
+          "correct": 4,
+          "accuracy": 0.26666666666666666,
+          "macro_f1": 0.20909090909090908,
+          "macro_f1_fixed_classes": 5,
+          "balanced_accuracy": 0.175,
+          "all_five_classes_present": true,
+          "class_support": {
+            "new": 1,
+            "resolved": 1,
+            "increased": 2,
+            "decreased": 3,
+            "stable": 8
+          },
+          "per_class_recall": {
+            "new": 0.0,
+            "resolved": 0.0,
+            "increased": 0.5,
+            "decreased": 0.0,
+            "stable": 0.375
+          },
+          "confusion_matrix": {
+            "new": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 1,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "resolved": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "increased": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 1,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "decreased": {
+              "new": 1,
+              "resolved": 1,
+              "increased": 1,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "stable": {
+              "new": 3,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 2,
+              "stable": 3,
+              "invalid_or_missing": 0
+            }
+          }
+        },
+        "image_only": {
+          "n": 15,
+          "correct": 11,
+          "accuracy": 0.7333333333333333,
+          "macro_f1": 0.4580392156862745,
+          "macro_f1_fixed_classes": 5,
+          "balanced_accuracy": 0.5083333333333333,
+          "all_five_classes_present": true,
+          "class_support": {
+            "new": 1,
+            "resolved": 1,
+            "increased": 2,
+            "decreased": 3,
+            "stable": 8
+          },
+          "per_class_recall": {
+            "new": 0.0,
+            "resolved": 0.0,
+            "increased": 1.0,
+            "decreased": 0.6666666666666666,
+            "stable": 0.875
+          },
+          "confusion_matrix": {
+            "new": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 1,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "resolved": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 1,
+              "invalid_or_missing": 0
+            },
+            "increased": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 2,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "decreased": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 2,
+              "stable": 1,
+              "invalid_or_missing": 0
+            },
+            "stable": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 1,
+              "stable": 7,
+              "invalid_or_missing": 0
+            }
+          }
+        },
+        "time_swap": {
+          "n": 15,
+          "correct": 9,
+          "accuracy": 0.6,
+          "macro_f1": 0.2807017543859649,
+          "macro_f1_fixed_classes": 5,
+          "balanced_accuracy": 0.375,
+          "all_five_classes_present": true,
+          "class_support": {
+            "new": 1,
+            "resolved": 1,
+            "increased": 3,
+            "decreased": 2,
+            "stable": 8
+          },
+          "per_class_recall": {
+            "new": 0.0,
+            "resolved": 0.0,
+            "increased": 0.0,
+            "decreased": 1.0,
+            "stable": 0.875
+          },
+          "confusion_matrix": {
+            "new": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 1,
+              "invalid_or_missing": 0
+            },
+            "resolved": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 1,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "increased": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 3,
+              "invalid_or_missing": 0
+            },
+            "decreased": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 2,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "stable": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 1,
+              "stable": 7,
+              "invalid_or_missing": 0
+            }
+          }
+        }
+      },
+      "report_transitions": {
+        "image_only_to_complete": {
+          "agree": 8,
+          "both_right": 6,
+          "before_only_right": 5,
+          "after_only_right": 0,
+          "both_wrong_agree": 2
+        },
+        "no_image_to_complete": {
+          "agree": 7,
+          "both_right": 4,
+          "before_only_right": 4,
+          "after_only_right": 2,
+          "both_wrong_agree": 3
+        },
+        "latest_only_to_complete": {
+          "agree": 11,
+          "both_right": 5,
+          "before_only_right": 3,
+          "after_only_right": 1,
+          "both_wrong_agree": 6
+        }
+      }
+    }
+  },
+  "gpu": {
+    "index": 0,
+    "uuid": "GPU-38254df3-77d1-cc59-a66d-7654ad1ca955",
+    "total_mib": 46068,
+    "free_mib": 45454,
+    "utilization_gpu": 0,
+    "pids": []
+  },
+  "versions": {
+    "torch": "2.13.0",
+    "transformers": "5.20.2",
+    "peft": "0.21.3",
+    "bitsandbytes": "0.51.0",
+    "accelerate": "1.15.0"
+  },
+  "pid": 551614,
+  "started_epoch": 1797679515.6805644,
+  "reference_status": "automatic_report_supported_exploratory_not_expert_gold",
+  "claim_limit": "15-patient diagnostic; the test partition was already inspected and is not used.",
+  "adapter_tensor_count": 256,
+  "max_device_used_mib": 6698,
+  "max_temperature_c": 44,
+  "peak_allocated_bytes": 5845029376,
+  "completed": 60,
+  "seconds": 351.1079843044281,
+  "inference_seconds": 339.11529183387756,
+  "completed_epoch": 1797679866.7885497
+}

@@ -1,0 +1,36 @@
+{
+  "run_id": "qwen35_gate_3c_v1",
+  "status": "completed",
+  "scope": "strict_text_gate_plus_t0_visual_anchor_gate",
+  "source_run": "qwen35_validation_3a_v2",
+  "interface_run": "qwen35_report_interface_3b_v1",
+  "corrected_adapter": "checkpoints/qwen35_qlora_3a_v2/adapter",
+  "adapter_sha256": "3f46228cd6fe11c70c98164af947f2aeed5dc0f3490539e00d0a3708e0ac245f",
+  "gpu": {
+    "index": 0,
+    "uuid": "GPU-38254df3-77d1-cc59-a66d-7654ad1ca955",
+    "total_mib": 46068,
+    "free_mib": 45454,
+    "utilization_gpu": 0,
+    "pids": []
+  },
+  "versions": {
+    "torch": "2.13.0",
+    "transformers": "5.20.2",
+    "peft": "0.21.3",
+    "bitsandbytes": "0.51.0",
+    "accelerate": "1.15.0"
+  },
+  "pid": 560076,
+  "started_epoch": 1797685035.1806922,
+  "reference_status": "automatic_report_supported_exploratory_not_expert_gold",
+  "claim_limit": "same 15 validation patients; gate feasibility diagnostic, not generalization",
+  "stage": "corrected_adapter_card_solver",
+  "max_device_used_mib": 6296,
+  "max_temperature_c": 43,
+  "peak_allocated_bytes": 5845029376,
+  "completed_stage_calls": 45,
+  "adapter_tensor_count": 256,
+  "seconds": 305.0484788417816,
+  "completed_epoch": 1797685340.229172
+}

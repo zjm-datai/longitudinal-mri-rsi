@@ -1,0 +1,96 @@
+{
+  "case_id": "032ae0485ca6aa6becde",
+  "patient_uid": "1242",
+  "partition": "train",
+  "modality": "T2w",
+  "source_order": [
+    "T0",
+    "T1"
+  ],
+  "token_shape": [
+    2016,
+    1024
+  ],
+  "valid_tokens": [
+    1730,
+    1571
+  ],
+  "common_valid_tokens": 1409,
+  "target": "cache/3d_braindiff_v1/032ae0485ca6aa6becde.npz",
+  "records": [
+    {
+      "timepoint": "t0",
+      "source": "data/training/images/atlas/IS2UZ5X43I/IS2UZ5X43I_atlas_t2w-raw-axi.nii.gz",
+      "source_sha256": "58ca5e0dd36502025a90b32c44aa4c9da140b6c0dee3a99d06ebc448b7cc8057",
+      "nifti_shape": [
+        193,
+        229,
+        193
+      ],
+      "affine": [
+        [
+          1.0,
+          0.0,
+          -0.0,
+          -96.0
+        ],
+        [
+          0.0,
+          1.0,
+          -0.0,
+          -132.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -78.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "valid_tokens": 1730
+    },
+    {
+      "timepoint": "t1",
+      "source": "data/training/images/atlas/6VMZPH3WKW/6VMZPH3WKW_atlas_t2w-raw-axi.nii.gz",
+      "source_sha256": "15fa60af398cd9ca091395ee21bfeb0ec839de8491e23ed51235f8cb5a1b73e4",
+      "nifti_shape": [
+        193,
+        229,
+        193
+      ],
+      "affine": [
+        [
+          1.0,
+          0.0,
+          -0.0,
+          -96.0
+        ],
+        [
+          0.0,
+          1.0,
+          -0.0,
+          -132.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -78.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "valid_tokens": 1571
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "run_id": "qwen35_representation_3f_v2",
+  "status": "completed",
+  "scope": "three_representation_image_vs_oracle_locator_development",
+  "variants": [
+    "axial8_mosaic",
+    "axial16_mosaic",
+    "triplane16_mosaic"
+  ],
+  "cohort_size": 12,
+  "adapter_sha256": "3f46228cd6fe11c70c98164af947f2aeed5dc0f3490539e00d0a3708e0ac245f",
+  "gpu": {
+    "index": 0,
+    "uuid": "GPU-38254df3-77d1-cc59-a66d-7654ad1ca955",
+    "total_mib": 46068,
+    "free_mib": 45454,
+    "utilization_gpu": 0,
+    "pids": []
+  },
+  "versions": {
+    "torch": "2.13.0",
+    "transformers": "5.20.2",
+    "peft": "0.21.3",
+    "bitsandbytes": "0.51.0",
+    "accelerate": "1.15.0"
+  },
+  "pid": 578266,
+  "started_epoch": 1797688123.5713887,
+  "claim_limit": "12-case development representation diagnostic; not validation or generalization",
+  "max_device_used_mib": 7298,
+  "max_temperature_c": 46,
+  "peak_allocated_bytes": 6445309440,
+  "completed": 72,
+  "seconds": 443.7458915710449,
+  "completed_epoch": 1797688567.3172815
+}

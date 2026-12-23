@@ -1,0 +1,1638 @@
+{
+  "training": {
+    "increased": 10,
+    "stable": 38,
+    "decreased": 12,
+    "new": 6,
+    "resolved": 4
+  },
+  "validation": {
+    "stable": 8,
+    "new": 1,
+    "decreased": 3,
+    "increased": 2,
+    "resolved": 1
+  },
+  "gate": {
+    "seeds": [
+      17,
+      29,
+      41
+    ],
+    "epochs": 30,
+    "control": "T1-only balanced sampling plain CE epoch 30 saved baseline",
+    "superiority": "at least 2/3 seeds strictly exceed control macro-F1 and balanced accuracy; mean both gains >=0.03",
+    "sensitivity": "descriptive permutation and wrong-patient results; not proof",
+    "test": "only apply once to fixed selected candidate if superiority holds; report all seeds"
+  },
+  "results": [
+    {
+      "mode": "difference_only",
+      "seed": 17,
+      "params": 90501,
+      "trainable_params": 90501,
+      "steps": 540,
+      "weighted_loss": [
+        1.6157656908035278,
+        1.5919373035430908,
+        1.5624836683273315,
+        1.518985390663147,
+        1.457703948020935,
+        1.3462239503860474,
+        1.2216689586639404,
+        1.1031838655471802,
+        0.952623188495636,
+        0.9241705536842346,
+        0.7556808590888977,
+        0.6459921598434448,
+        0.6074511408805847,
+        0.5083841681480408,
+        0.4608765244483948,
+        0.4181904196739197,
+        0.33345872163772583,
+        0.2675662338733673,
+        0.27254828810691833,
+        0.20295314490795135,
+        0.17522671818733215,
+        0.14252007007598877,
+        0.13535840809345245,
+        0.13393224775791168,
+        0.07952599972486496,
+        0.07374889403581619,
+        0.09826337546110153,
+        0.054295022040605545,
+        0.05333095043897629,
+        0.058100972324609756
+      ],
+      "train": {
+        "labels": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable"
+        ],
+        "columns": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            6,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            12,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            38,
+            0
+          ]
+        ],
+        "support": [
+          6,
+          4,
+          10,
+          12,
+          38
+        ],
+        "recall": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 1.0,
+          "stable": 1.0
+        },
+        "f1": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 1.0,
+          "stable": 1.0
+        },
+        "macro_f1": 1.0,
+        "balanced_accuracy": 1.0,
+        "missing": 0,
+        "invalid_including_missing": 0,
+        "inverse_errors": 0,
+        "json_valid_rate": null,
+        "reversible_n": 0,
+        "both_correct": null,
+        "inverse_consistency": null,
+        "predictions": {
+          "increased": 10,
+          "stable": 38,
+          "decreased": 12,
+          "new": 6,
+          "resolved": 4
+        },
+        "correct": 70,
+        "changed_correct": 32
+      },
+      "validation": {
+        "labels": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable"
+        ],
+        "columns": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            8,
+            0
+          ]
+        ],
+        "support": [
+          1,
+          1,
+          2,
+          3,
+          8
+        ],
+        "recall": {
+          "new": 0.0,
+          "resolved": 0.0,
+          "increased": 0.5,
+          "decreased": 0.3333333333333333,
+          "stable": 1.0
+        },
+        "f1": {
+          "new": 0.0,
+          "resolved": 0.0,
+          "increased": 0.4,
+          "decreased": 0.4,
+          "stable": 1.0
+        },
+        "macro_f1": 0.36,
+        "balanced_accuracy": 0.36666666666666664,
+        "missing": 0,
+        "invalid_including_missing": 0,
+        "inverse_errors": 3,
+        "json_valid_rate": null,
+        "reversible_n": 0,
+        "both_correct": null,
+        "inverse_consistency": null,
+        "predictions": {
+          "stable": 8,
+          "decreased": 2,
+          "new": 2,
+          "increased": 3
+        },
+        "correct": 10,
+        "changed_correct": 2,
+        "swap_changed": 7,
+        "perm_f1": [
+          0.3377777777777778,
+          0.3377777777777778,
+          0.3349019607843137,
+          0.3349019607843137,
+          0.32
+        ],
+        "perm_changed": 10,
+        "perm_mean_prob_shift": 0.2148494432369868,
+        "inverse_rule_matches": 9,
+        "wrong_patient_changed": 4,
+        "wrong_patient_predictions": {
+          "stable": 8,
+          "decreased": 5,
+          "new": 1,
+          "increased": 1
+        }
+      },
+      "versus_t1_only": {
+        "gained_correct": [
+          "244941edce43ca9728c3",
+          "2c40e1563646df455f33"
+        ],
+        "lost_correct": [
+          "5428dee610831169524e",
+          "c8230d9e35f12895b985"
+        ],
+        "net": 0
+      },
+      "seconds": 7.006,
+      "checkpoint_sha256": "0f55af181927808a12c0a0a26a12da891ac8d3e61a79424d39288b3d728b7a68"
+    },
+    {
+      "mode": "difference_equivariant",
+      "seed": 17,
+      "params": 61569,
+      "trainable_params": 61569,
+      "steps": 540,
+      "weighted_loss": [
+        1.6078611612319946,
+        1.5931764841079712,
+        1.5656341314315796,
+        1.5311044454574585,
+        1.4750168323516846,
+        1.3992974758148193,
+        1.3285927772521973,
+        1.2632313966751099,
+        1.2101571559906006,
+        1.167114496231079,
+        1.0974595546722412,
+        1.0149661302566528,
+        0.9900168180465698,
+        0.8926280736923218,
+        0.8730526566505432,
+        0.8868231773376465,
+        0.7480793595314026,
+        0.7305333614349365,
+        0.6825875639915466,
+        0.6202574372291565,
+        0.5662251710891724,
+        0.5233010053634644,
+        0.500717282295227,
+        0.48072072863578796,
+        0.39282116293907166,
+        0.3877966105937958,
+        0.40275895595550537,
+        0.3181350827217102,
+        0.2949576675891876,
+        0.3028879165649414
+      ],
+      "train": {
+        "labels": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable"
+        ],
+        "columns": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            6,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            10,
+            2,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            36,
+            0
+          ]
+        ],
+        "support": [
+          6,
+          4,
+          10,
+          12,
+          38
+        ],
+        "recall": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 0.8333333333333334,
+          "stable": 0.9473684210526315
+        },
+        "f1": {
+          "new": 0.9230769230769231,
+          "resolved": 0.8888888888888888,
+          "increased": 1.0,
+          "decreased": 0.9090909090909091,
+          "stable": 0.9473684210526315
+        },
+        "macro_f1": 0.9336850284218705,
+        "balanced_accuracy": 0.956140350877193,
+        "missing": 0,
+        "invalid_including_missing": 0,
+        "inverse_errors": 0,
+        "json_valid_rate": null,
+        "reversible_n": 0,
+        "both_correct": null,
+        "inverse_consistency": null,
+        "predictions": {
+          "increased": 10,
+          "stable": 38,
+          "decreased": 10,
+          "new": 7,
+          "resolved": 5
+        },
+        "correct": 66,
+        "changed_correct": 30
+      },
+      "validation": {
+        "labels": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable"
+        ],
+        "columns": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            6,
+            0
+          ]
+        ],
+        "support": [
+          1,
+          1,
+          2,
+          3,
+          8
+        ],
+        "recall": {
+          "new": 0.0,
+          "resolved": 0.0,
+          "increased": 0.5,
+          "decreased": 0.3333333333333333,
+          "stable": 0.75
+        },
+        "f1": {
+          "new": 0.0,
+          "resolved": 0.0,
+          "increased": 0.4,
+          "decreased": 0.3333333333333333,
+          "stable": 0.8571428571428571
+        },
+        "macro_f1": 0.3180952380952381,
+        "balanced_accuracy": 0.31666666666666665,
+        "missing": 0,
+        "invalid_including_missing": 0,
+        "inverse_errors": 1,
+        "json_valid_rate": null,
+        "reversible_n": 0,
+        "both_correct": null,
+        "inverse_consistency": null,
+        "predictions": {
+          "stable": 6,
+          "decreased": 3,
+          "resolved": 2,
+          "new": 1,
+          "increased": 3
+        },
+        "correct": 8,
+        "changed_correct": 2,
+        "swap_changed": 9,
+        "perm_f1": [
+          0.23809523809523808,
+          0.3238095238095238,
+          0.26666666666666666,
+          0.3238095238095238,
+          0.36
+        ],
+        "perm_changed": 23,
+        "perm_mean_prob_shift": 0.20859982421000797,
+        "inverse_rule_matches": 15,
+        "wrong_patient_changed": 9,
+        "wrong_patient_predictions": {
+          "stable": 7,
+          "decreased": 3,
+          "new": 3,
+          "increased": 2
+        }
+      },
+      "versus_t1_only": {
+        "gained_correct": [
+          "2c40e1563646df455f33"
+        ],
+        "lost_correct": [
+          "5428dee610831169524e",
+          "9e68da3c04564ffbabf5",
+          "c8230d9e35f12895b985"
+        ],
+        "net": -2
+      },
+      "seconds": 9.541,
+      "checkpoint_sha256": "eef600cfa805eaf0bd180766ff9adccf9294f191b5c2252de0e14b67d2846cfd"
+    },
+    {
+      "mode": "difference_only",
+      "seed": 29,
+      "params": 90501,
+      "trainable_params": 90501,
+      "steps": 540,
+      "weighted_loss": [
+        1.6189861297607422,
+        1.5893218517303467,
+        1.5558829307556152,
+        1.5118528604507446,
+        1.4343535900115967,
+        1.325929045677185,
+        1.199864387512207,
+        1.103782057762146,
+        0.9551173448562622,
+        0.9136140942573547,
+        0.7040720582008362,
+        0.6755146384239197,
+        0.6053733229637146,
+        0.5304208993911743,
+        0.45285388827323914,
+        0.4057406187057495,
+        0.32629987597465515,
+        0.3377186357975006,
+        0.23315702378749847,
+        0.24139191210269928,
+        0.18987146019935608,
+        0.1445683389902115,
+        0.14236567914485931,
+        0.14856015145778656,
+        0.10238231718540192,
+        0.09789495170116425,
+        0.06078334525227547,
+        0.07505238801240921,
+        0.07220321148633957,
+        0.04827769473195076
+      ],
+      "train": {
+        "labels": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable"
+        ],
+        "columns": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            6,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            12,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            37,
+            0
+          ]
+        ],
+        "support": [
+          6,
+          4,
+          10,
+          12,
+          38
+        ],
+        "recall": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 1.0,
+          "stable": 0.9736842105263158
+        },
+        "f1": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 0.9523809523809523,
+          "decreased": 1.0,
+          "stable": 0.9866666666666667
+        },
+        "macro_f1": 0.9878095238095238,
+        "balanced_accuracy": 0.9947368421052631,
+        "missing": 0,
+        "invalid_including_missing": 0,
+        "inverse_errors": 0,
+        "json_valid_rate": null,
+        "reversible_n": 0,
+        "both_correct": null,
+        "inverse_consistency": null,
+        "predictions": {
+          "increased": 11,
+          "stable": 37,
+          "decreased": 12,
+          "new": 6,
+          "resolved": 4
+        },
+        "correct": 69,
+        "changed_correct": 32
+      },
+      "validation": {
+        "labels": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable"
+        ],
+        "columns": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            8,
+            0
+          ]
+        ],
+        "support": [
+          1,
+          1,
+          2,
+          3,
+          8
+        ],
+        "recall": {
+          "new": 0.0,
+          "resolved": 0.0,
+          "increased": 0.5,
+          "decreased": 0.3333333333333333,
+          "stable": 1.0
+        },
+        "f1": {
+          "new": 0.0,
+          "resolved": 0.0,
+          "increased": 0.4,
+          "decreased": 0.4,
+          "stable": 1.0
+        },
+        "macro_f1": 0.36,
+        "balanced_accuracy": 0.36666666666666664,
+        "missing": 0,
+        "invalid_including_missing": 0,
+        "inverse_errors": 3,
+        "json_valid_rate": null,
+        "reversible_n": 0,
+        "both_correct": null,
+        "inverse_consistency": null,
+        "predictions": {
+          "stable": 8,
+          "decreased": 2,
+          "new": 2,
+          "increased": 3
+        },
+        "correct": 10,
+        "changed_correct": 2,
+        "swap_changed": 7,
+        "perm_f1": [
+          0.27051282051282055,
+          0.30857142857142855,
+          0.27051282051282055,
+          0.2681318681318682,
+          0.27051282051282055
+        ],
+        "perm_changed": 18,
+        "perm_mean_prob_shift": 0.25278161842996877,
+        "inverse_rule_matches": 9,
+        "wrong_patient_changed": 3,
+        "wrong_patient_predictions": {
+          "stable": 8,
+          "decreased": 5,
+          "new": 1,
+          "increased": 1
+        }
+      },
+      "versus_t1_only": {
+        "gained_correct": [
+          "244941edce43ca9728c3",
+          "2c40e1563646df455f33"
+        ],
+        "lost_correct": [
+          "5428dee610831169524e",
+          "c8230d9e35f12895b985"
+        ],
+        "net": 0
+      },
+      "seconds": 7.419,
+      "checkpoint_sha256": "cd61f8f959a65ea4d94fbbf79f41de0ff4b6f6de5f246208fec8c8739a10879a"
+    },
+    {
+      "mode": "difference_equivariant",
+      "seed": 29,
+      "params": 61569,
+      "trainable_params": 61569,
+      "steps": 540,
+      "weighted_loss": [
+        1.6060173511505127,
+        1.5877715349197388,
+        1.5631670951843262,
+        1.5181087255477905,
+        1.465193271636963,
+        1.4033032655715942,
+        1.3207510709762573,
+        1.292214035987854,
+        1.186934471130371,
+        1.1718831062316895,
+        1.080249547958374,
+        1.0283902883529663,
+        0.9997144341468811,
+        0.9488276839256287,
+        0.8680846095085144,
+        0.8449378609657288,
+        0.7645971775054932,
+        0.745664119720459,
+        0.6539405584335327,
+        0.6398236751556396,
+        0.6126745343208313,
+        0.5471384525299072,
+        0.5036033391952515,
+        0.5053339600563049,
+        0.4232640266418457,
+        0.39982232451438904,
+        0.33379995822906494,
+        0.3502903878688812,
+        0.3443906605243683,
+        0.2935846745967865
+      ],
+      "train": {
+        "labels": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable"
+        ],
+        "columns": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            6,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            10,
+            2,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            37,
+            0
+          ]
+        ],
+        "support": [
+          6,
+          4,
+          10,
+          12,
+          38
+        ],
+        "recall": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 0.8333333333333334,
+          "stable": 0.9736842105263158
+        },
+        "f1": {
+          "new": 1.0,
+          "resolved": 0.8888888888888888,
+          "increased": 1.0,
+          "decreased": 0.9090909090909091,
+          "stable": 0.961038961038961
+        },
+        "macro_f1": 0.9518037518037519,
+        "balanced_accuracy": 0.9614035087719298,
+        "missing": 0,
+        "invalid_including_missing": 0,
+        "inverse_errors": 0,
+        "json_valid_rate": null,
+        "reversible_n": 0,
+        "both_correct": null,
+        "inverse_consistency": null,
+        "predictions": {
+          "increased": 10,
+          "stable": 39,
+          "decreased": 10,
+          "new": 6,
+          "resolved": 5
+        },
+        "correct": 67,
+        "changed_correct": 30
+      },
+      "validation": {
+        "labels": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable"
+        ],
+        "columns": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            6,
+            0
+          ]
+        ],
+        "support": [
+          1,
+          1,
+          2,
+          3,
+          8
+        ],
+        "recall": {
+          "new": 0.0,
+          "resolved": 0.0,
+          "increased": 0.5,
+          "decreased": 0.3333333333333333,
+          "stable": 0.75
+        },
+        "f1": {
+          "new": 0.0,
+          "resolved": 0.0,
+          "increased": 0.4,
+          "decreased": 0.3333333333333333,
+          "stable": 0.8571428571428571
+        },
+        "macro_f1": 0.3180952380952381,
+        "balanced_accuracy": 0.31666666666666665,
+        "missing": 0,
+        "invalid_including_missing": 0,
+        "inverse_errors": 1,
+        "json_valid_rate": null,
+        "reversible_n": 0,
+        "both_correct": null,
+        "inverse_consistency": null,
+        "predictions": {
+          "stable": 6,
+          "decreased": 3,
+          "resolved": 2,
+          "new": 1,
+          "increased": 3
+        },
+        "correct": 8,
+        "changed_correct": 2,
+        "swap_changed": 9,
+        "perm_f1": [
+          0.2897435897435897,
+          0.2897435897435897,
+          0.2897435897435897,
+          0.2897435897435897,
+          0.24666666666666667
+        ],
+        "perm_changed": 22,
+        "perm_mean_prob_shift": 0.22982024684548377,
+        "inverse_rule_matches": 15,
+        "wrong_patient_changed": 9,
+        "wrong_patient_predictions": {
+          "stable": 6,
+          "decreased": 4,
+          "new": 3,
+          "increased": 2
+        }
+      },
+      "versus_t1_only": {
+        "gained_correct": [
+          "2c40e1563646df455f33"
+        ],
+        "lost_correct": [
+          "5428dee610831169524e",
+          "9e68da3c04564ffbabf5",
+          "c8230d9e35f12895b985"
+        ],
+        "net": -2
+      },
+      "seconds": 9.546,
+      "checkpoint_sha256": "1b044d0947041d09077b6f887183fd1d5f7f7994f83016ea30eb62e4b4d09f65"
+    },
+    {
+      "mode": "difference_only",
+      "seed": 41,
+      "params": 90501,
+      "trainable_params": 90501,
+      "steps": 540,
+      "weighted_loss": [
+        1.6169613599777222,
+        1.5919110774993896,
+        1.5662777423858643,
+        1.51898193359375,
+        1.4407087564468384,
+        1.3327434062957764,
+        1.2087396383285522,
+        1.13517427444458,
+        0.9692996740341187,
+        0.8852452039718628,
+        0.7903290390968323,
+        0.6827384829521179,
+        0.6221767067909241,
+        0.5560978651046753,
+        0.4888896942138672,
+        0.3826724886894226,
+        0.3768998980522156,
+        0.31453177332878113,
+        0.2953174114227295,
+        0.21443408727645874,
+        0.2230394035577774,
+        0.14873188734054565,
+        0.16243977844715118,
+        0.12185704708099365,
+        0.0919378250837326,
+        0.12300717830657959,
+        0.06064849719405174,
+        0.07456666976213455,
+        0.05337673798203468,
+        0.08215265721082687
+      ],
+      "train": {
+        "labels": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable"
+        ],
+        "columns": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            6,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            12,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            37,
+            0
+          ]
+        ],
+        "support": [
+          6,
+          4,
+          10,
+          12,
+          38
+        ],
+        "recall": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 1.0,
+          "stable": 0.9736842105263158
+        },
+        "f1": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 0.9523809523809523,
+          "decreased": 1.0,
+          "stable": 0.9866666666666667
+        },
+        "macro_f1": 0.9878095238095238,
+        "balanced_accuracy": 0.9947368421052631,
+        "missing": 0,
+        "invalid_including_missing": 0,
+        "inverse_errors": 0,
+        "json_valid_rate": null,
+        "reversible_n": 0,
+        "both_correct": null,
+        "inverse_consistency": null,
+        "predictions": {
+          "increased": 11,
+          "stable": 37,
+          "decreased": 12,
+          "new": 6,
+          "resolved": 4
+        },
+        "correct": 69,
+        "changed_correct": 32
+      },
+      "validation": {
+        "labels": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable"
+        ],
+        "columns": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            8,
+            0
+          ]
+        ],
+        "support": [
+          1,
+          1,
+          2,
+          3,
+          8
+        ],
+        "recall": {
+          "new": 0.0,
+          "resolved": 0.0,
+          "increased": 0.5,
+          "decreased": 0.3333333333333333,
+          "stable": 1.0
+        },
+        "f1": {
+          "new": 0.0,
+          "resolved": 0.0,
+          "increased": 0.4,
+          "decreased": 0.4,
+          "stable": 1.0
+        },
+        "macro_f1": 0.36,
+        "balanced_accuracy": 0.36666666666666664,
+        "missing": 0,
+        "invalid_including_missing": 0,
+        "inverse_errors": 3,
+        "json_valid_rate": null,
+        "reversible_n": 0,
+        "both_correct": null,
+        "inverse_consistency": null,
+        "predictions": {
+          "stable": 8,
+          "decreased": 2,
+          "new": 2,
+          "increased": 3
+        },
+        "correct": 10,
+        "changed_correct": 2,
+        "swap_changed": 7,
+        "perm_f1": [
+          0.29523809523809524,
+          0.32,
+          0.32,
+          0.32,
+          0.29523809523809524
+        ],
+        "perm_changed": 12,
+        "perm_mean_prob_shift": 0.2060240995635589,
+        "inverse_rule_matches": 9,
+        "wrong_patient_changed": 4,
+        "wrong_patient_predictions": {
+          "stable": 7,
+          "decreased": 6,
+          "new": 1,
+          "increased": 1
+        }
+      },
+      "versus_t1_only": {
+        "gained_correct": [
+          "244941edce43ca9728c3",
+          "2c40e1563646df455f33"
+        ],
+        "lost_correct": [
+          "5428dee610831169524e",
+          "c8230d9e35f12895b985"
+        ],
+        "net": 0
+      },
+      "seconds": 7.475,
+      "checkpoint_sha256": "1cef53e8791d9b1f4dace000539ea04d143f8d63823dd4bb3a59a81e402d0948"
+    },
+    {
+      "mode": "difference_equivariant",
+      "seed": 41,
+      "params": 61569,
+      "trainable_params": 61569,
+      "steps": 540,
+      "weighted_loss": [
+        1.6049612760543823,
+        1.590089201927185,
+        1.567046880722046,
+        1.525500774383545,
+        1.4639266729354858,
+        1.3968584537506104,
+        1.3334424495697021,
+        1.2808972597122192,
+        1.2185592651367188,
+        1.1600645780563354,
+        1.1001018285751343,
+        1.057395100593567,
+        0.9909190535545349,
+        0.9607821106910706,
+        0.8911014795303345,
+        0.8060091137886047,
+        0.8249073028564453,
+        0.7417663335800171,
+        0.6884292960166931,
+        0.6377531886100769,
+        0.5985583662986755,
+        0.5610196590423584,
+        0.5347804427146912,
+        0.45363327860832214,
+        0.4102415442466736,
+        0.4124327600002289,
+        0.36296385526657104,
+        0.35418951511383057,
+        0.29419153928756714,
+        0.31429532170295715
+      ],
+      "train": {
+        "labels": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable"
+        ],
+        "columns": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            6,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            10,
+            2,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            36,
+            0
+          ]
+        ],
+        "support": [
+          6,
+          4,
+          10,
+          12,
+          38
+        ],
+        "recall": {
+          "new": 1.0,
+          "resolved": 1.0,
+          "increased": 1.0,
+          "decreased": 0.8333333333333334,
+          "stable": 0.9473684210526315
+        },
+        "f1": {
+          "new": 1.0,
+          "resolved": 0.8888888888888888,
+          "increased": 1.0,
+          "decreased": 0.8695652173913043,
+          "stable": 0.9473684210526315
+        },
+        "macro_f1": 0.9411645054665649,
+        "balanced_accuracy": 0.956140350877193,
+        "missing": 0,
+        "invalid_including_missing": 0,
+        "inverse_errors": 0,
+        "json_valid_rate": null,
+        "reversible_n": 0,
+        "both_correct": null,
+        "inverse_consistency": null,
+        "predictions": {
+          "increased": 10,
+          "stable": 38,
+          "decreased": 11,
+          "new": 6,
+          "resolved": 5
+        },
+        "correct": 66,
+        "changed_correct": 30
+      },
+      "validation": {
+        "labels": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable"
+        ],
+        "columns": [
+          "new",
+          "resolved",
+          "increased",
+          "decreased",
+          "stable",
+          "invalid"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            7,
+            0
+          ]
+        ],
+        "support": [
+          1,
+          1,
+          2,
+          3,
+          8
+        ],
+        "recall": {
+          "new": 0.0,
+          "resolved": 0.0,
+          "increased": 0.5,
+          "decreased": 0.3333333333333333,
+          "stable": 0.875
+        },
+        "f1": {
+          "new": 0.0,
+          "resolved": 0.0,
+          "increased": 0.5,
+          "decreased": 0.3333333333333333,
+          "stable": 0.9333333333333333
+        },
+        "macro_f1": 0.35333333333333333,
+        "balanced_accuracy": 0.3416666666666667,
+        "missing": 0,
+        "invalid_including_missing": 0,
+        "inverse_errors": 1,
+        "json_valid_rate": null,
+        "reversible_n": 0,
+        "both_correct": null,
+        "inverse_consistency": null,
+        "predictions": {
+          "stable": 7,
+          "decreased": 3,
+          "resolved": 2,
+          "new": 1,
+          "increased": 2
+        },
+        "correct": 9,
+        "changed_correct": 2,
+        "swap_changed": 8,
+        "perm_f1": [
+          0.23809523809523808,
+          0.36,
+          0.2966666666666667,
+          0.2761904761904762,
+          0.36
+        ],
+        "perm_changed": 17,
+        "perm_mean_prob_shift": 0.19509750800828138,
+        "inverse_rule_matches": 15,
+        "wrong_patient_changed": 8,
+        "wrong_patient_predictions": {
+          "stable": 6,
+          "decreased": 4,
+          "new": 3,
+          "increased": 2
+        }
+      },
+      "versus_t1_only": {
+        "gained_correct": [
+          "2c40e1563646df455f33"
+        ],
+        "lost_correct": [
+          "5428dee610831169524e",
+          "c8230d9e35f12895b985"
+        ],
+        "net": -1
+      },
+      "seconds": 9.275,
+      "checkpoint_sha256": "d8fd384d2ad0f689fcafbbe9c1ae480c09f12bdabdee4229df7e7203a1248e2c"
+    }
+  ],
+  "labels": [
+    "new",
+    "resolved",
+    "increased",
+    "decreased",
+    "stable"
+  ],
+  "resources": {
+    "project_before": 7618304501,
+    "max_used_mib": 1162,
+    "max_c": 41,
+    "allocated_mib": 602,
+    "reserved_mib": 682,
+    "elapsed_s": 61.35,
+    "project_before_summary": 7620364661
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "python": "3.10.12",
+  "platform": "Linux-5.15.0-204-generic-x86_64-with-glibc2.35",
+  "root": "/data/workspace/zhujunmiao/longitudinal-mri-rsi",
+  "project_bytes": 6469203330,
+  "data_free_bytes": 3222538207232,
+  "gpu0": {
+    "uuid": "GPU-38254df3-77d1-cc59-a66d-7654ad1ca955",
+    "total_mib": 46068,
+    "free_mib": 45454,
+    "temperature_c": 38,
+    "utilization_gpu": 0
+  },
+  "gpu0_compute_pids": [],
+  "qwen_text_hidden_size": 2560,
+  "qwen_text_layers": 32,
+  "packages": {
+    "torch": true,
+    "transformers": true,
+    "peft": true,
+    "huggingface_hub": true,
+    "neurovfm": false,
+    "flash_attn": false,
+    "nibabel": false,
+    "monai": false
+  },
+  "hf_authenticated": false,
+  "hf_auth_error": "LocalTokenNotFoundError",
+  "encoder_status": "not_downloaded",
+  "training_started": false,
+  "gpu_workload_started": false
+}

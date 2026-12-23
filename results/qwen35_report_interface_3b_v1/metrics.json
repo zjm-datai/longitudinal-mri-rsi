@@ -1,0 +1,2287 @@
+{
+  "existing_metrics": {
+    "base": {
+      "metrics": {
+        "complete": {
+          "n": 15,
+          "correct": 5,
+          "accuracy": 0.3333333333333333,
+          "macro_f1": 0.24666666666666667,
+          "macro_f1_fixed_classes": 5,
+          "balanced_accuracy": 0.24166666666666664,
+          "all_five_classes_present": true,
+          "class_support": {
+            "new": 1,
+            "resolved": 1,
+            "increased": 2,
+            "decreased": 3,
+            "stable": 8
+          },
+          "per_class_recall": {
+            "new": 0.0,
+            "resolved": 0.0,
+            "increased": 0.5,
+            "decreased": 0.3333333333333333,
+            "stable": 0.375
+          },
+          "confusion_matrix": {
+            "new": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 1,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "resolved": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "increased": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 1,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "decreased": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 1,
+              "stable": 1,
+              "invalid_or_missing": 0
+            },
+            "stable": {
+              "new": 2,
+              "resolved": 0,
+              "increased": 1,
+              "decreased": 2,
+              "stable": 3,
+              "invalid_or_missing": 0
+            }
+          }
+        },
+        "latest_only": {
+          "n": 15,
+          "correct": 6,
+          "accuracy": 0.4,
+          "macro_f1": 0.21333333333333332,
+          "macro_f1_fixed_classes": 5,
+          "balanced_accuracy": 0.225,
+          "all_five_classes_present": true,
+          "class_support": {
+            "new": 1,
+            "resolved": 1,
+            "increased": 2,
+            "decreased": 3,
+            "stable": 8
+          },
+          "per_class_recall": {
+            "new": 0.0,
+            "resolved": 0.0,
+            "increased": 0.5,
+            "decreased": 0.0,
+            "stable": 0.625
+          },
+          "confusion_matrix": {
+            "new": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 1,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "resolved": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "increased": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 1,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "decreased": {
+              "new": 0,
+              "resolved": 1,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 2,
+              "invalid_or_missing": 0
+            },
+            "stable": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 1,
+              "decreased": 2,
+              "stable": 5,
+              "invalid_or_missing": 0
+            }
+          }
+        },
+        "no_image": {
+          "n": 15,
+          "correct": 5,
+          "accuracy": 0.3333333333333333,
+          "macro_f1": 0.2333333333333333,
+          "macro_f1_fixed_classes": 5,
+          "balanced_accuracy": 0.3,
+          "all_five_classes_present": true,
+          "class_support": {
+            "new": 1,
+            "resolved": 1,
+            "increased": 2,
+            "decreased": 3,
+            "stable": 8
+          },
+          "per_class_recall": {
+            "new": 1.0,
+            "resolved": 0.0,
+            "increased": 0.0,
+            "decreased": 0.0,
+            "stable": 0.5
+          },
+          "confusion_matrix": {
+            "new": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "resolved": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 1,
+              "invalid_or_missing": 0
+            },
+            "increased": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 1,
+              "invalid_or_missing": 0
+            },
+            "decreased": {
+              "new": 0,
+              "resolved": 1,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 2,
+              "invalid_or_missing": 0
+            },
+            "stable": {
+              "new": 0,
+              "resolved": 1,
+              "increased": 2,
+              "decreased": 1,
+              "stable": 4,
+              "invalid_or_missing": 0
+            }
+          }
+        },
+        "wrong_patient": {
+          "n": 15,
+          "correct": 3,
+          "accuracy": 0.2,
+          "macro_f1": 0.12380952380952381,
+          "macro_f1_fixed_classes": 5,
+          "balanced_accuracy": 0.15,
+          "all_five_classes_present": true,
+          "class_support": {
+            "new": 1,
+            "resolved": 1,
+            "increased": 2,
+            "decreased": 3,
+            "stable": 8
+          },
+          "per_class_recall": {
+            "new": 0.0,
+            "resolved": 0.0,
+            "increased": 0.5,
+            "decreased": 0.0,
+            "stable": 0.25
+          },
+          "confusion_matrix": {
+            "new": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 1,
+              "invalid_or_missing": 0
+            },
+            "resolved": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "increased": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 1,
+              "decreased": 0,
+              "stable": 1,
+              "invalid_or_missing": 0
+            },
+            "decreased": {
+              "new": 0,
+              "resolved": 1,
+              "increased": 2,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "stable": {
+              "new": 2,
+              "resolved": 0,
+              "increased": 2,
+              "decreased": 2,
+              "stable": 2,
+              "invalid_or_missing": 0
+            }
+          }
+        },
+        "image_only": {
+          "n": 15,
+          "correct": 4,
+          "accuracy": 0.26666666666666666,
+          "macro_f1": 0.2,
+          "macro_f1_fixed_classes": 5,
+          "balanced_accuracy": 0.14166666666666666,
+          "all_five_classes_present": true,
+          "class_support": {
+            "new": 1,
+            "resolved": 1,
+            "increased": 2,
+            "decreased": 3,
+            "stable": 8
+          },
+          "per_class_recall": {
+            "new": 0.0,
+            "resolved": 0.0,
+            "increased": 0.0,
+            "decreased": 0.3333333333333333,
+            "stable": 0.375
+          },
+          "confusion_matrix": {
+            "new": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 1,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "resolved": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 1,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "increased": {
+              "new": 2,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "decreased": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 1,
+              "decreased": 1,
+              "stable": 1,
+              "invalid_or_missing": 0
+            },
+            "stable": {
+              "new": 2,
+              "resolved": 1,
+              "increased": 2,
+              "decreased": 0,
+              "stable": 3,
+              "invalid_or_missing": 0
+            }
+          }
+        },
+        "time_swap": {
+          "n": 15,
+          "correct": 7,
+          "accuracy": 0.4666666666666667,
+          "macro_f1": 0.28761904761904755,
+          "macro_f1_fixed_classes": 5,
+          "balanced_accuracy": 0.36666666666666664,
+          "all_five_classes_present": true,
+          "class_support": {
+            "new": 1,
+            "resolved": 1,
+            "increased": 3,
+            "decreased": 2,
+            "stable": 8
+          },
+          "per_class_recall": {
+            "new": 0.0,
+            "resolved": 0.0,
+            "increased": 0.3333333333333333,
+            "decreased": 1.0,
+            "stable": 0.5
+          },
+          "confusion_matrix": {
+            "new": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 1,
+              "invalid_or_missing": 0
+            },
+            "resolved": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 1,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "increased": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 1,
+              "decreased": 0,
+              "stable": 2,
+              "invalid_or_missing": 0
+            },
+            "decreased": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 2,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "stable": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 2,
+              "decreased": 2,
+              "stable": 4,
+              "invalid_or_missing": 0
+            }
+          }
+        }
+      },
+      "report_transitions": {
+        "image_only_to_complete": {
+          "agree": 4,
+          "both_right": 1,
+          "before_only_right": 3,
+          "after_only_right": 4,
+          "both_wrong_agree": 3
+        },
+        "no_image_to_complete": {
+          "agree": 4,
+          "both_right": 2,
+          "before_only_right": 3,
+          "after_only_right": 3,
+          "both_wrong_agree": 2
+        },
+        "latest_only_to_complete": {
+          "agree": 10,
+          "both_right": 4,
+          "before_only_right": 2,
+          "after_only_right": 1,
+          "both_wrong_agree": 6
+        }
+      }
+    },
+    "old_lora": {
+      "metrics": {
+        "complete": {
+          "n": 15,
+          "correct": 7,
+          "accuracy": 0.4666666666666667,
+          "macro_f1": 0.3333333333333333,
+          "macro_f1_fixed_classes": 5,
+          "balanced_accuracy": 0.3333333333333333,
+          "all_five_classes_present": true,
+          "class_support": {
+            "new": 1,
+            "resolved": 1,
+            "increased": 2,
+            "decreased": 3,
+            "stable": 8
+          },
+          "per_class_recall": {
+            "new": 0.0,
+            "resolved": 0.0,
+            "increased": 0.5,
+            "decreased": 0.6666666666666666,
+            "stable": 0.5
+          },
+          "confusion_matrix": {
+            "new": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 1,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "resolved": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "increased": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 1,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "decreased": {
+              "new": 0,
+              "resolved": 1,
+              "increased": 0,
+              "decreased": 2,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "stable": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 3,
+              "stable": 4,
+              "invalid_or_missing": 0
+            }
+          }
+        },
+        "latest_only": {
+          "n": 15,
+          "correct": 7,
+          "accuracy": 0.4666666666666667,
+          "macro_f1": 0.38974358974358975,
+          "macro_f1_fixed_classes": 5,
+          "balanced_accuracy": 0.4666666666666666,
+          "all_five_classes_present": true,
+          "class_support": {
+            "new": 1,
+            "resolved": 1,
+            "increased": 2,
+            "decreased": 3,
+            "stable": 8
+          },
+          "per_class_recall": {
+            "new": 1.0,
+            "resolved": 0.0,
+            "increased": 0.5,
+            "decreased": 0.3333333333333333,
+            "stable": 0.5
+          },
+          "confusion_matrix": {
+            "new": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "resolved": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "increased": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 1,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "decreased": {
+              "new": 0,
+              "resolved": 1,
+              "increased": 0,
+              "decreased": 1,
+              "stable": 1,
+              "invalid_or_missing": 0
+            },
+            "stable": {
+              "new": 2,
+              "resolved": 1,
+              "increased": 1,
+              "decreased": 0,
+              "stable": 4,
+              "invalid_or_missing": 0
+            }
+          }
+        },
+        "no_image": {
+          "n": 15,
+          "correct": 4,
+          "accuracy": 0.26666666666666666,
+          "macro_f1": 0.10666666666666666,
+          "macro_f1_fixed_classes": 5,
+          "balanced_accuracy": 0.1,
+          "all_five_classes_present": true,
+          "class_support": {
+            "new": 1,
+            "resolved": 1,
+            "increased": 2,
+            "decreased": 3,
+            "stable": 8
+          },
+          "per_class_recall": {
+            "new": 0.0,
+            "resolved": 0.0,
+            "increased": 0.0,
+            "decreased": 0.0,
+            "stable": 0.5
+          },
+          "confusion_matrix": {
+            "new": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 1,
+              "invalid_or_missing": 0
+            },
+            "resolved": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "increased": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 1,
+              "invalid_or_missing": 0
+            },
+            "decreased": {
+              "new": 1,
+              "resolved": 1,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 1,
+              "invalid_or_missing": 0
+            },
+            "stable": {
+              "new": 1,
+              "resolved": 1,
+              "increased": 1,
+              "decreased": 1,
+              "stable": 4,
+              "invalid_or_missing": 0
+            }
+          }
+        },
+        "wrong_patient": {
+          "n": 15,
+          "correct": 2,
+          "accuracy": 0.13333333333333333,
+          "macro_f1": 0.12444444444444444,
+          "macro_f1_fixed_classes": 5,
+          "balanced_accuracy": 0.125,
+          "all_five_classes_present": true,
+          "class_support": {
+            "new": 1,
+            "resolved": 1,
+            "increased": 2,
+            "decreased": 3,
+            "stable": 8
+          },
+          "per_class_recall": {
+            "new": 0.0,
+            "resolved": 0.0,
+            "increased": 0.5,
+            "decreased": 0.0,
+            "stable": 0.125
+          },
+          "confusion_matrix": {
+            "new": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 1,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "resolved": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "increased": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 1,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "decreased": {
+              "new": 0,
+              "resolved": 1,
+              "increased": 2,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "stable": {
+              "new": 4,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 3,
+              "stable": 1,
+              "invalid_or_missing": 0
+            }
+          }
+        },
+        "image_only": {
+          "n": 15,
+          "correct": 8,
+          "accuracy": 0.5333333333333333,
+          "macro_f1": 0.3443223443223443,
+          "macro_f1_fixed_classes": 5,
+          "balanced_accuracy": 0.39166666666666666,
+          "all_five_classes_present": true,
+          "class_support": {
+            "new": 1,
+            "resolved": 1,
+            "increased": 2,
+            "decreased": 3,
+            "stable": 8
+          },
+          "per_class_recall": {
+            "new": 0.0,
+            "resolved": 0.0,
+            "increased": 1.0,
+            "decreased": 0.3333333333333333,
+            "stable": 0.625
+          },
+          "confusion_matrix": {
+            "new": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 1,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "resolved": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "increased": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 2,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "decreased": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 1,
+              "decreased": 1,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "stable": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 3,
+              "stable": 5,
+              "invalid_or_missing": 0
+            }
+          }
+        },
+        "time_swap": {
+          "n": 15,
+          "correct": 7,
+          "accuracy": 0.4666666666666667,
+          "macro_f1": 0.20444444444444443,
+          "macro_f1_fixed_classes": 5,
+          "balanced_accuracy": 0.25,
+          "all_five_classes_present": true,
+          "class_support": {
+            "new": 1,
+            "resolved": 1,
+            "increased": 3,
+            "decreased": 2,
+            "stable": 8
+          },
+          "per_class_recall": {
+            "new": 0.0,
+            "resolved": 0.0,
+            "increased": 0.0,
+            "decreased": 0.5,
+            "stable": 0.75
+          },
+          "confusion_matrix": {
+            "new": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 1,
+              "invalid_or_missing": 0
+            },
+            "resolved": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 1,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "increased": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 3,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "decreased": {
+              "new": 0,
+              "resolved": 1,
+              "increased": 0,
+              "decreased": 1,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "stable": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 2,
+              "stable": 6,
+              "invalid_or_missing": 0
+            }
+          }
+        }
+      },
+      "report_transitions": {
+        "image_only_to_complete": {
+          "agree": 10,
+          "both_right": 6,
+          "before_only_right": 2,
+          "after_only_right": 1,
+          "both_wrong_agree": 4
+        },
+        "no_image_to_complete": {
+          "agree": 6,
+          "both_right": 3,
+          "before_only_right": 1,
+          "after_only_right": 4,
+          "both_wrong_agree": 3
+        },
+        "latest_only_to_complete": {
+          "agree": 7,
+          "both_right": 3,
+          "before_only_right": 4,
+          "after_only_right": 4,
+          "both_wrong_agree": 4
+        }
+      }
+    },
+    "corrected_lora": {
+      "metrics": {
+        "complete": {
+          "n": 15,
+          "correct": 6,
+          "accuracy": 0.4,
+          "macro_f1": 0.3030769230769231,
+          "macro_f1_fixed_classes": 5,
+          "balanced_accuracy": 0.26666666666666666,
+          "all_five_classes_present": true,
+          "class_support": {
+            "new": 1,
+            "resolved": 1,
+            "increased": 2,
+            "decreased": 3,
+            "stable": 8
+          },
+          "per_class_recall": {
+            "new": 0.0,
+            "resolved": 0.0,
+            "increased": 0.5,
+            "decreased": 0.3333333333333333,
+            "stable": 0.5
+          },
+          "confusion_matrix": {
+            "new": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 1,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "resolved": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "increased": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 1,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "decreased": {
+              "new": 0,
+              "resolved": 1,
+              "increased": 0,
+              "decreased": 1,
+              "stable": 1,
+              "invalid_or_missing": 0
+            },
+            "stable": {
+              "new": 2,
+              "resolved": 1,
+              "increased": 0,
+              "decreased": 1,
+              "stable": 4,
+              "invalid_or_missing": 0
+            }
+          }
+        },
+        "latest_only": {
+          "n": 15,
+          "correct": 8,
+          "accuracy": 0.5333333333333333,
+          "macro_f1": 0.4095238095238095,
+          "macro_f1_fixed_classes": 5,
+          "balanced_accuracy": 0.4916666666666666,
+          "all_five_classes_present": true,
+          "class_support": {
+            "new": 1,
+            "resolved": 1,
+            "increased": 2,
+            "decreased": 3,
+            "stable": 8
+          },
+          "per_class_recall": {
+            "new": 1.0,
+            "resolved": 0.0,
+            "increased": 0.5,
+            "decreased": 0.3333333333333333,
+            "stable": 0.625
+          },
+          "confusion_matrix": {
+            "new": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "resolved": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "increased": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 1,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "decreased": {
+              "new": 0,
+              "resolved": 1,
+              "increased": 0,
+              "decreased": 1,
+              "stable": 1,
+              "invalid_or_missing": 0
+            },
+            "stable": {
+              "new": 2,
+              "resolved": 0,
+              "increased": 1,
+              "decreased": 0,
+              "stable": 5,
+              "invalid_or_missing": 0
+            }
+          }
+        },
+        "no_image": {
+          "n": 15,
+          "correct": 8,
+          "accuracy": 0.5333333333333333,
+          "macro_f1": 0.16,
+          "macro_f1_fixed_classes": 5,
+          "balanced_accuracy": 0.2,
+          "all_five_classes_present": true,
+          "class_support": {
+            "new": 1,
+            "resolved": 1,
+            "increased": 2,
+            "decreased": 3,
+            "stable": 8
+          },
+          "per_class_recall": {
+            "new": 0.0,
+            "resolved": 0.0,
+            "increased": 0.0,
+            "decreased": 0.0,
+            "stable": 1.0
+          },
+          "confusion_matrix": {
+            "new": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 1,
+              "invalid_or_missing": 0
+            },
+            "resolved": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "increased": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 1,
+              "invalid_or_missing": 0
+            },
+            "decreased": {
+              "new": 0,
+              "resolved": 1,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 2,
+              "invalid_or_missing": 0
+            },
+            "stable": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 8,
+              "invalid_or_missing": 0
+            }
+          }
+        },
+        "wrong_patient": {
+          "n": 15,
+          "correct": 4,
+          "accuracy": 0.26666666666666666,
+          "macro_f1": 0.20909090909090908,
+          "macro_f1_fixed_classes": 5,
+          "balanced_accuracy": 0.175,
+          "all_five_classes_present": true,
+          "class_support": {
+            "new": 1,
+            "resolved": 1,
+            "increased": 2,
+            "decreased": 3,
+            "stable": 8
+          },
+          "per_class_recall": {
+            "new": 0.0,
+            "resolved": 0.0,
+            "increased": 0.5,
+            "decreased": 0.0,
+            "stable": 0.375
+          },
+          "confusion_matrix": {
+            "new": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 1,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "resolved": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "increased": {
+              "new": 1,
+              "resolved": 0,
+              "increased": 1,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "decreased": {
+              "new": 1,
+              "resolved": 1,
+              "increased": 1,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "stable": {
+              "new": 3,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 2,
+              "stable": 3,
+              "invalid_or_missing": 0
+            }
+          }
+        },
+        "image_only": {
+          "n": 15,
+          "correct": 11,
+          "accuracy": 0.7333333333333333,
+          "macro_f1": 0.4580392156862745,
+          "macro_f1_fixed_classes": 5,
+          "balanced_accuracy": 0.5083333333333333,
+          "all_five_classes_present": true,
+          "class_support": {
+            "new": 1,
+            "resolved": 1,
+            "increased": 2,
+            "decreased": 3,
+            "stable": 8
+          },
+          "per_class_recall": {
+            "new": 0.0,
+            "resolved": 0.0,
+            "increased": 1.0,
+            "decreased": 0.6666666666666666,
+            "stable": 0.875
+          },
+          "confusion_matrix": {
+            "new": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 1,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "resolved": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 1,
+              "invalid_or_missing": 0
+            },
+            "increased": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 2,
+              "decreased": 0,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "decreased": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 2,
+              "stable": 1,
+              "invalid_or_missing": 0
+            },
+            "stable": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 1,
+              "stable": 7,
+              "invalid_or_missing": 0
+            }
+          }
+        },
+        "time_swap": {
+          "n": 15,
+          "correct": 9,
+          "accuracy": 0.6,
+          "macro_f1": 0.2807017543859649,
+          "macro_f1_fixed_classes": 5,
+          "balanced_accuracy": 0.375,
+          "all_five_classes_present": true,
+          "class_support": {
+            "new": 1,
+            "resolved": 1,
+            "increased": 3,
+            "decreased": 2,
+            "stable": 8
+          },
+          "per_class_recall": {
+            "new": 0.0,
+            "resolved": 0.0,
+            "increased": 0.0,
+            "decreased": 1.0,
+            "stable": 0.875
+          },
+          "confusion_matrix": {
+            "new": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 1,
+              "invalid_or_missing": 0
+            },
+            "resolved": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 1,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "increased": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 0,
+              "stable": 3,
+              "invalid_or_missing": 0
+            },
+            "decreased": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 2,
+              "stable": 0,
+              "invalid_or_missing": 0
+            },
+            "stable": {
+              "new": 0,
+              "resolved": 0,
+              "increased": 0,
+              "decreased": 1,
+              "stable": 7,
+              "invalid_or_missing": 0
+            }
+          }
+        }
+      },
+      "report_transitions": {
+        "image_only_to_complete": {
+          "agree": 8,
+          "both_right": 6,
+          "before_only_right": 5,
+          "after_only_right": 0,
+          "both_wrong_agree": 2
+        },
+        "no_image_to_complete": {
+          "agree": 7,
+          "both_right": 4,
+          "before_only_right": 4,
+          "after_only_right": 2,
+          "both_wrong_agree": 3
+        },
+        "latest_only_to_complete": {
+          "agree": 11,
+          "both_right": 5,
+          "before_only_right": 3,
+          "after_only_right": 1,
+          "both_wrong_agree": 6
+        }
+      }
+    }
+  },
+  "new_metrics": {
+    "guarded_report_complete": {
+      "n": 15,
+      "correct": 6,
+      "accuracy": 0.4,
+      "macro_f1": 0.3230769230769231,
+      "macro_f1_fixed_classes": 5,
+      "balanced_accuracy": 0.26666666666666666,
+      "all_five_classes_present": true,
+      "class_support": {
+        "new": 1,
+        "resolved": 1,
+        "increased": 2,
+        "decreased": 3,
+        "stable": 8
+      },
+      "per_class_recall": {
+        "new": 0.0,
+        "resolved": 0.0,
+        "increased": 0.5,
+        "decreased": 0.3333333333333333,
+        "stable": 0.5
+      },
+      "confusion_matrix": {
+        "new": {
+          "new": 0,
+          "resolved": 0,
+          "increased": 1,
+          "decreased": 0,
+          "stable": 0,
+          "invalid_or_missing": 0
+        },
+        "resolved": {
+          "new": 1,
+          "resolved": 0,
+          "increased": 0,
+          "decreased": 0,
+          "stable": 0,
+          "invalid_or_missing": 0
+        },
+        "increased": {
+          "new": 1,
+          "resolved": 0,
+          "increased": 1,
+          "decreased": 0,
+          "stable": 0,
+          "invalid_or_missing": 0
+        },
+        "decreased": {
+          "new": 0,
+          "resolved": 1,
+          "increased": 0,
+          "decreased": 1,
+          "stable": 1,
+          "invalid_or_missing": 0
+        },
+        "stable": {
+          "new": 3,
+          "resolved": 1,
+          "increased": 0,
+          "decreased": 0,
+          "stable": 4,
+          "invalid_or_missing": 0
+        }
+      }
+    },
+    "structured_hint_complete": {
+      "n": 15,
+      "correct": 8,
+      "accuracy": 0.5333333333333333,
+      "macro_f1": 0.29333333333333333,
+      "macro_f1_fixed_classes": 5,
+      "balanced_accuracy": 0.35,
+      "all_five_classes_present": true,
+      "class_support": {
+        "new": 1,
+        "resolved": 1,
+        "increased": 2,
+        "decreased": 3,
+        "stable": 8
+      },
+      "per_class_recall": {
+        "new": 0.0,
+        "resolved": 0.0,
+        "increased": 1.0,
+        "decreased": 0.0,
+        "stable": 0.75
+      },
+      "confusion_matrix": {
+        "new": {
+          "new": 0,
+          "resolved": 0,
+          "increased": 1,
+          "decreased": 0,
+          "stable": 0,
+          "invalid_or_missing": 0
+        },
+        "resolved": {
+          "new": 1,
+          "resolved": 0,
+          "increased": 0,
+          "decreased": 0,
+          "stable": 0,
+          "invalid_or_missing": 0
+        },
+        "increased": {
+          "new": 0,
+          "resolved": 0,
+          "increased": 2,
+          "decreased": 0,
+          "stable": 0,
+          "invalid_or_missing": 0
+        },
+        "decreased": {
+          "new": 1,
+          "resolved": 0,
+          "increased": 1,
+          "decreased": 0,
+          "stable": 1,
+          "invalid_or_missing": 0
+        },
+        "stable": {
+          "new": 2,
+          "resolved": 0,
+          "increased": 0,
+          "decreased": 0,
+          "stable": 6,
+          "invalid_or_missing": 0
+        }
+      }
+    },
+    "structured_hint_wrong_patient": {
+      "n": 15,
+      "correct": 3,
+      "accuracy": 0.2,
+      "macro_f1": 0.12987012987012986,
+      "macro_f1_fixed_classes": 5,
+      "balanced_accuracy": 0.15,
+      "all_five_classes_present": true,
+      "class_support": {
+        "new": 1,
+        "resolved": 1,
+        "increased": 2,
+        "decreased": 3,
+        "stable": 8
+      },
+      "per_class_recall": {
+        "new": 0.0,
+        "resolved": 0.0,
+        "increased": 0.5,
+        "decreased": 0.0,
+        "stable": 0.25
+      },
+      "confusion_matrix": {
+        "new": {
+          "new": 0,
+          "resolved": 0,
+          "increased": 1,
+          "decreased": 0,
+          "stable": 0,
+          "invalid_or_missing": 0
+        },
+        "resolved": {
+          "new": 0,
+          "resolved": 0,
+          "increased": 1,
+          "decreased": 0,
+          "stable": 0,
+          "invalid_or_missing": 0
+        },
+        "increased": {
+          "new": 0,
+          "resolved": 0,
+          "increased": 1,
+          "decreased": 0,
+          "stable": 1,
+          "invalid_or_missing": 0
+        },
+        "decreased": {
+          "new": 2,
+          "resolved": 0,
+          "increased": 1,
+          "decreased": 0,
+          "stable": 0,
+          "invalid_or_missing": 0
+        },
+        "stable": {
+          "new": 4,
+          "resolved": 1,
+          "increased": 1,
+          "decreased": 0,
+          "stable": 2,
+          "invalid_or_missing": 0
+        }
+      }
+    },
+    "image_first_verification": {
+      "n": 15,
+      "correct": 8,
+      "accuracy": 0.5333333333333333,
+      "macro_f1": 0.2647058823529412,
+      "macro_f1_fixed_classes": 5,
+      "balanced_accuracy": 0.275,
+      "all_five_classes_present": true,
+      "class_support": {
+        "new": 1,
+        "resolved": 1,
+        "increased": 2,
+        "decreased": 3,
+        "stable": 8
+      },
+      "per_class_recall": {
+        "new": 0.0,
+        "resolved": 0.0,
+        "increased": 0.5,
+        "decreased": 0.0,
+        "stable": 0.875
+      },
+      "confusion_matrix": {
+        "new": {
+          "new": 0,
+          "resolved": 0,
+          "increased": 1,
+          "decreased": 0,
+          "stable": 0,
+          "invalid_or_missing": 0
+        },
+        "resolved": {
+          "new": 1,
+          "resolved": 0,
+          "increased": 0,
+          "decreased": 0,
+          "stable": 0,
+          "invalid_or_missing": 0
+        },
+        "increased": {
+          "new": 1,
+          "resolved": 0,
+          "increased": 1,
+          "decreased": 0,
+          "stable": 0,
+          "invalid_or_missing": 0
+        },
+        "decreased": {
+          "new": 0,
+          "resolved": 1,
+          "increased": 0,
+          "decreased": 0,
+          "stable": 2,
+          "invalid_or_missing": 0
+        },
+        "stable": {
+          "new": 0,
+          "resolved": 1,
+          "increased": 0,
+          "decreased": 0,
+          "stable": 7,
+          "invalid_or_missing": 0
+        }
+      }
+    }
+  },
+  "paired_transitions": {
+    "guarded_report_complete": {
+      "vs_complete": {
+        "counts": {
+          "agree": 14,
+          "both_right": 6,
+          "before_only_right": 0,
+          "after_only_right": 0,
+          "both_wrong_agree": 8
+        },
+        "changed": [
+          {
+            "case_id": "0909eb48327eced5b223",
+            "before": "decreased",
+            "after": "new",
+            "true_change": "stable"
+          }
+        ]
+      },
+      "vs_image_only": {
+        "counts": {
+          "agree": 8,
+          "both_right": 6,
+          "before_only_right": 5,
+          "after_only_right": 0,
+          "both_wrong_agree": 2
+        },
+        "changed": [
+          {
+            "case_id": "0909eb48327eced5b223",
+            "before": "stable",
+            "after": "new",
+            "true_change": "stable"
+          },
+          {
+            "case_id": "244941edce43ca9728c3",
+            "before": "decreased",
+            "after": "new",
+            "true_change": "stable"
+          },
+          {
+            "case_id": "9dc4a4503d0cf02a9f72",
+            "before": "stable",
+            "after": "new",
+            "true_change": "stable"
+          },
+          {
+            "case_id": "c8230d9e35f12895b985",
+            "before": "stable",
+            "after": "new",
+            "true_change": "resolved"
+          },
+          {
+            "case_id": "d61197951c1919e8372e",
+            "before": "increased",
+            "after": "new",
+            "true_change": "increased"
+          },
+          {
+            "case_id": "ddb14d921ce92ade3a0a",
+            "before": "decreased",
+            "after": "resolved",
+            "true_change": "decreased"
+          },
+          {
+            "case_id": "e6f8f293ccb314dd7483",
+            "before": "stable",
+            "after": "resolved",
+            "true_change": "stable"
+          }
+        ]
+      },
+      "vs_no_image": {
+        "counts": {
+          "agree": 7,
+          "both_right": 4,
+          "before_only_right": 4,
+          "after_only_right": 2,
+          "both_wrong_agree": 3
+        },
+        "changed": [
+          {
+            "case_id": "06a2ac7e1595341aa61d",
+            "before": "stable",
+            "after": "increased",
+            "true_change": "new"
+          },
+          {
+            "case_id": "0909eb48327eced5b223",
+            "before": "stable",
+            "after": "new",
+            "true_change": "stable"
+          },
+          {
+            "case_id": "244941edce43ca9728c3",
+            "before": "stable",
+            "after": "new",
+            "true_change": "stable"
+          },
+          {
+            "case_id": "2c40e1563646df455f33",
+            "before": "stable",
+            "after": "decreased",
+            "true_change": "decreased"
+          },
+          {
+            "case_id": "5428dee610831169524e",
+            "before": "new",
+            "after": "increased",
+            "true_change": "increased"
+          },
+          {
+            "case_id": "9dc4a4503d0cf02a9f72",
+            "before": "stable",
+            "after": "new",
+            "true_change": "stable"
+          },
+          {
+            "case_id": "d61197951c1919e8372e",
+            "before": "stable",
+            "after": "new",
+            "true_change": "increased"
+          },
+          {
+            "case_id": "e6f8f293ccb314dd7483",
+            "before": "stable",
+            "after": "resolved",
+            "true_change": "stable"
+          }
+        ]
+      }
+    },
+    "structured_hint_complete": {
+      "vs_complete": {
+        "counts": {
+          "agree": 9,
+          "both_right": 5,
+          "before_only_right": 1,
+          "after_only_right": 3,
+          "both_wrong_agree": 4
+        },
+        "changed": [
+          {
+            "case_id": "0909eb48327eced5b223",
+            "before": "decreased",
+            "after": "new",
+            "true_change": "stable"
+          },
+          {
+            "case_id": "244941edce43ca9728c3",
+            "before": "new",
+            "after": "stable",
+            "true_change": "stable"
+          },
+          {
+            "case_id": "2c40e1563646df455f33",
+            "before": "decreased",
+            "after": "increased",
+            "true_change": "decreased"
+          },
+          {
+            "case_id": "d61197951c1919e8372e",
+            "before": "new",
+            "after": "increased",
+            "true_change": "increased"
+          },
+          {
+            "case_id": "ddb14d921ce92ade3a0a",
+            "before": "resolved",
+            "after": "new",
+            "true_change": "decreased"
+          },
+          {
+            "case_id": "e6f8f293ccb314dd7483",
+            "before": "resolved",
+            "after": "stable",
+            "true_change": "stable"
+          }
+        ]
+      },
+      "vs_image_only": {
+        "counts": {
+          "agree": 9,
+          "both_right": 7,
+          "before_only_right": 4,
+          "after_only_right": 1,
+          "both_wrong_agree": 2
+        },
+        "changed": [
+          {
+            "case_id": "0909eb48327eced5b223",
+            "before": "stable",
+            "after": "new",
+            "true_change": "stable"
+          },
+          {
+            "case_id": "244941edce43ca9728c3",
+            "before": "decreased",
+            "after": "stable",
+            "true_change": "stable"
+          },
+          {
+            "case_id": "2c40e1563646df455f33",
+            "before": "decreased",
+            "after": "increased",
+            "true_change": "decreased"
+          },
+          {
+            "case_id": "9dc4a4503d0cf02a9f72",
+            "before": "stable",
+            "after": "new",
+            "true_change": "stable"
+          },
+          {
+            "case_id": "c8230d9e35f12895b985",
+            "before": "stable",
+            "after": "new",
+            "true_change": "resolved"
+          },
+          {
+            "case_id": "ddb14d921ce92ade3a0a",
+            "before": "decreased",
+            "after": "new",
+            "true_change": "decreased"
+          }
+        ]
+      },
+      "vs_no_image": {
+        "counts": {
+          "agree": 8,
+          "both_right": 6,
+          "before_only_right": 2,
+          "after_only_right": 2,
+          "both_wrong_agree": 2
+        },
+        "changed": [
+          {
+            "case_id": "06a2ac7e1595341aa61d",
+            "before": "stable",
+            "after": "increased",
+            "true_change": "new"
+          },
+          {
+            "case_id": "0909eb48327eced5b223",
+            "before": "stable",
+            "after": "new",
+            "true_change": "stable"
+          },
+          {
+            "case_id": "2c40e1563646df455f33",
+            "before": "stable",
+            "after": "increased",
+            "true_change": "decreased"
+          },
+          {
+            "case_id": "5428dee610831169524e",
+            "before": "new",
+            "after": "increased",
+            "true_change": "increased"
+          },
+          {
+            "case_id": "9dc4a4503d0cf02a9f72",
+            "before": "stable",
+            "after": "new",
+            "true_change": "stable"
+          },
+          {
+            "case_id": "d61197951c1919e8372e",
+            "before": "stable",
+            "after": "increased",
+            "true_change": "increased"
+          },
+          {
+            "case_id": "ddb14d921ce92ade3a0a",
+            "before": "resolved",
+            "after": "new",
+            "true_change": "decreased"
+          }
+        ]
+      }
+    },
+    "structured_hint_wrong_patient": {
+      "vs_complete": {
+        "counts": {
+          "agree": 5,
+          "both_right": 2,
+          "before_only_right": 4,
+          "after_only_right": 1,
+          "both_wrong_agree": 3
+        },
+        "changed": [
+          {
+            "case_id": "04dd891b58c4557e7a4f",
+            "before": "stable",
+            "after": "new",
+            "true_change": "stable"
+          },
+          {
+            "case_id": "0909eb48327eced5b223",
+            "before": "decreased",
+            "after": "increased",
+            "true_change": "stable"
+          },
+          {
+            "case_id": "2c40e1563646df455f33",
+            "before": "decreased",
+            "after": "increased",
+            "true_change": "decreased"
+          },
+          {
+            "case_id": "9e68da3c04564ffbabf5",
+            "before": "stable",
+            "after": "resolved",
+            "true_change": "stable"
+          },
+          {
+            "case_id": "c8230d9e35f12895b985",
+            "before": "new",
+            "after": "increased",
+            "true_change": "resolved"
+          },
+          {
+            "case_id": "cc4e7270452b9cc4736b",
+            "before": "stable",
+            "after": "new",
+            "true_change": "stable"
+          },
+          {
+            "case_id": "d61197951c1919e8372e",
+            "before": "new",
+            "after": "stable",
+            "true_change": "increased"
+          },
+          {
+            "case_id": "d8ce443f83220d2ab222",
+            "before": "stable",
+            "after": "new",
+            "true_change": "decreased"
+          },
+          {
+            "case_id": "ddb14d921ce92ade3a0a",
+            "before": "resolved",
+            "after": "new",
+            "true_change": "decreased"
+          },
+          {
+            "case_id": "e6f8f293ccb314dd7483",
+            "before": "resolved",
+            "after": "stable",
+            "true_change": "stable"
+          }
+        ]
+      },
+      "vs_image_only": {
+        "counts": {
+          "agree": 4,
+          "both_right": 3,
+          "before_only_right": 8,
+          "after_only_right": 0,
+          "both_wrong_agree": 1
+        },
+        "changed": [
+          {
+            "case_id": "04dd891b58c4557e7a4f",
+            "before": "stable",
+            "after": "new",
+            "true_change": "stable"
+          },
+          {
+            "case_id": "0909eb48327eced5b223",
+            "before": "stable",
+            "after": "increased",
+            "true_change": "stable"
+          },
+          {
+            "case_id": "244941edce43ca9728c3",
+            "before": "decreased",
+            "after": "new",
+            "true_change": "stable"
+          },
+          {
+            "case_id": "2c40e1563646df455f33",
+            "before": "decreased",
+            "after": "increased",
+            "true_change": "decreased"
+          },
+          {
+            "case_id": "9dc4a4503d0cf02a9f72",
+            "before": "stable",
+            "after": "new",
+            "true_change": "stable"
+          },
+          {
+            "case_id": "9e68da3c04564ffbabf5",
+            "before": "stable",
+            "after": "resolved",
+            "true_change": "stable"
+          },
+          {
+            "case_id": "c8230d9e35f12895b985",
+            "before": "stable",
+            "after": "increased",
+            "true_change": "resolved"
+          },
+          {
+            "case_id": "cc4e7270452b9cc4736b",
+            "before": "stable",
+            "after": "new",
+            "true_change": "stable"
+          },
+          {
+            "case_id": "d61197951c1919e8372e",
+            "before": "increased",
+            "after": "stable",
+            "true_change": "increased"
+          },
+          {
+            "case_id": "d8ce443f83220d2ab222",
+            "before": "stable",
+            "after": "new",
+            "true_change": "decreased"
+          },
+          {
+            "case_id": "ddb14d921ce92ade3a0a",
+            "before": "decreased",
+            "after": "new",
+            "true_change": "decreased"
+          }
+        ]
+      },
+      "vs_no_image": {
+        "counts": {
+          "agree": 3,
+          "both_right": 2,
+          "before_only_right": 6,
+          "after_only_right": 1,
+          "both_wrong_agree": 1
+        },
+        "changed": [
+          {
+            "case_id": "04dd891b58c4557e7a4f",
+            "before": "stable",
+            "after": "new",
+            "true_change": "stable"
+          },
+          {
+            "case_id": "06a2ac7e1595341aa61d",
+            "before": "stable",
+            "after": "increased",
+            "true_change": "new"
+          },
+          {
+            "case_id": "0909eb48327eced5b223",
+            "before": "stable",
+            "after": "increased",
+            "true_change": "stable"
+          },
+          {
+            "case_id": "244941edce43ca9728c3",
+            "before": "stable",
+            "after": "new",
+            "true_change": "stable"
+          },
+          {
+            "case_id": "2c40e1563646df455f33",
+            "before": "stable",
+            "after": "increased",
+            "true_change": "decreased"
+          },
+          {
+            "case_id": "5428dee610831169524e",
+            "before": "new",
+            "after": "increased",
+            "true_change": "increased"
+          },
+          {
+            "case_id": "9dc4a4503d0cf02a9f72",
+            "before": "stable",
+            "after": "new",
+            "true_change": "stable"
+          },
+          {
+            "case_id": "9e68da3c04564ffbabf5",
+            "before": "stable",
+            "after": "resolved",
+            "true_change": "stable"
+          },
+          {
+            "case_id": "c8230d9e35f12895b985",
+            "before": "new",
+            "after": "increased",
+            "true_change": "resolved"
+          },
+          {
+            "case_id": "cc4e7270452b9cc4736b",
+            "before": "stable",
+            "after": "new",
+            "true_change": "stable"
+          },
+          {
+            "case_id": "d8ce443f83220d2ab222",
+            "before": "stable",
+            "after": "new",
+            "true_change": "decreased"
+          },
+          {
+            "case_id": "ddb14d921ce92ade3a0a",
+            "before": "resolved",
+            "after": "new",
+            "true_change": "decreased"
+          }
+        ]
+      }
+    },
+    "image_first_verification": {
+      "vs_complete": {
+        "counts": {
+          "agree": 11,
+          "both_right": 5,
+          "before_only_right": 1,
+          "after_only_right": 3,
+          "both_wrong_agree": 6
+        },
+        "changed": [
+          {
+            "case_id": "0909eb48327eced5b223",
+            "before": "decreased",
+            "after": "stable",
+            "true_change": "stable"
+          },
+          {
+            "case_id": "244941edce43ca9728c3",
+            "before": "new",
+            "after": "stable",
+            "true_change": "stable"
+          },
+          {
+            "case_id": "2c40e1563646df455f33",
+            "before": "decreased",
+            "after": "stable",
+            "true_change": "decreased"
+          },
+          {
+            "case_id": "9dc4a4503d0cf02a9f72",
+            "before": "new",
+            "after": "stable",
+            "true_change": "stable"
+          }
+        ]
+      },
+      "vs_image_only": {
+        "counts": {
+          "agree": 9,
+          "both_right": 7,
+          "before_only_right": 4,
+          "after_only_right": 1,
+          "both_wrong_agree": 2
+        },
+        "changed": [
+          {
+            "case_id": "244941edce43ca9728c3",
+            "before": "decreased",
+            "after": "stable",
+            "true_change": "stable"
+          },
+          {
+            "case_id": "2c40e1563646df455f33",
+            "before": "decreased",
+            "after": "stable",
+            "true_change": "decreased"
+          },
+          {
+            "case_id": "c8230d9e35f12895b985",
+            "before": "stable",
+            "after": "new",
+            "true_change": "resolved"
+          },
+          {
+            "case_id": "d61197951c1919e8372e",
+            "before": "increased",
+            "after": "new",
+            "true_change": "increased"
+          },
+          {
+            "case_id": "ddb14d921ce92ade3a0a",
+            "before": "decreased",
+            "after": "resolved",
+            "true_change": "decreased"
+          },
+          {
+            "case_id": "e6f8f293ccb314dd7483",
+            "before": "stable",
+            "after": "resolved",
+            "true_change": "stable"
+          }
+        ]
+      },
+      "vs_no_image": {
+        "counts": {
+          "agree": 11,
+          "both_right": 7,
+          "before_only_right": 1,
+          "after_only_right": 1,
+          "both_wrong_agree": 4
+        },
+        "changed": [
+          {
+            "case_id": "06a2ac7e1595341aa61d",
+            "before": "stable",
+            "after": "increased",
+            "true_change": "new"
+          },
+          {
+            "case_id": "5428dee610831169524e",
+            "before": "new",
+            "after": "increased",
+            "true_change": "increased"
+          },
+          {
+            "case_id": "d61197951c1919e8372e",
+            "before": "stable",
+            "after": "new",
+            "true_change": "increased"
+          },
+          {
+            "case_id": "e6f8f293ccb314dd7483",
+            "before": "stable",
+            "after": "resolved",
+            "true_change": "stable"
+          }
+        ]
+      }
+    }
+  },
+  "bootstrap_macro_f1": {
+    "guarded_report_complete": {
+      "minus_image_only": {
+        "delta": -0.1349622926093514,
+        "ci95": [
+          -0.35,
+          0.013333333333333364
+        ]
+      },
+      "minus_complete": {
+        "delta": 0.020000000000000018,
+        "ci95": [
+          0.0,
+          0.06666666666666671
+        ]
+      }
+    },
+    "structured_hint_complete": {
+      "minus_image_only": {
+        "delta": -0.16470588235294115,
+        "ci95": [
+          -0.2888888888888889,
+          0.01808695652173914
+        ]
+      },
+      "minus_complete": {
+        "delta": -0.009743589743589742,
+        "ci95": [
+          -0.17833333333333334,
+          0.21769230769230768
+        ]
+      }
+    },
+    "structured_hint_wrong_patient": {
+      "minus_image_only": {
+        "delta": -0.3281690858161446,
+        "ci95": [
+          -0.4833333333333333,
+          -0.11238095238095236
+        ]
+      },
+      "minus_complete": {
+        "delta": -0.17320679320679322,
+        "ci95": [
+          -0.32999999999999996,
+          0.007142857142857138
+        ]
+      }
+    },
+    "image_first_verification": {
+      "minus_image_only": {
+        "delta": -0.1933333333333333,
+        "ci95": [
+          -0.3714285714285715,
+          0.0
+        ]
+      },
+      "minus_complete": {
+        "delta": -0.0383710407239819,
+        "ci95": [
+          -0.17785714285714282,
+          0.09803921568627452
+        ]
+      }
+    }
+  },
+  "wrong_patient_sensitivity": {
+    "counts": {
+      "agree": 7,
+      "both_right": 3,
+      "before_only_right": 5,
+      "after_only_right": 0,
+      "both_wrong_agree": 4
+    },
+    "changed": [
+      {
+        "case_id": "04dd891b58c4557e7a4f",
+        "before": "stable",
+        "after": "new",
+        "true_change": "stable"
+      },
+      {
+        "case_id": "0909eb48327eced5b223",
+        "before": "new",
+        "after": "increased",
+        "true_change": "stable"
+      },
+      {
+        "case_id": "244941edce43ca9728c3",
+        "before": "stable",
+        "after": "new",
+        "true_change": "stable"
+      },
+      {
+        "case_id": "9e68da3c04564ffbabf5",
+        "before": "stable",
+        "after": "resolved",
+        "true_change": "stable"
+      },
+      {
+        "case_id": "c8230d9e35f12895b985",
+        "before": "new",
+        "after": "increased",
+        "true_change": "resolved"
+      },
+      {
+        "case_id": "cc4e7270452b9cc4736b",
+        "before": "stable",
+        "after": "new",
+        "true_change": "stable"
+      },
+      {
+        "case_id": "d61197951c1919e8372e",
+        "before": "increased",
+        "after": "stable",
+        "true_change": "increased"
+      },
+      {
+        "case_id": "d8ce443f83220d2ab222",
+        "before": "stable",
+        "after": "new",
+        "true_change": "decreased"
+      }
+    ]
+  },
+  "support": {
+    "stable": 8,
+    "new": 1,
+    "decreased": 3,
+    "increased": 2,
+    "resolved": 1
+  },
+  "valid_json": 60,
+  "prediction_count": 60,
+  "reference_status": "automatic_report_supported_exploratory_not_expert_gold",
+  "claim_limit": "15-patient diagnostic; the test partition was already inspected and is not used."
+}

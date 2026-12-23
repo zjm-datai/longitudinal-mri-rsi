@@ -1,0 +1,12 @@
+{
+  "completed_this_run": 1,
+  "reused": 99,
+  "total_present": 100,
+  "written_bytes": 6199400,
+  "elapsed_s": 36.6,
+  "project_bytes_estimate": 7404968082,
+  "working_ceiling": 8000000000,
+  "gpu": "GPU-38254df3-77d1-cc59-a66d-7654ad1ca955",
+  "weights_sha256": "744cf058edf34be85118dd2b5410da6fa50dc0ebad648c73ead86eceb1398fc7",
+  "backend": "pure_pytorch_reference_structure_not_official_flash_kernels"
+}
