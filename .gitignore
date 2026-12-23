@@ -1,0 +1,12 @@
+.venv/
+data/
+cache/
+tmp/
+logs/
+results/
+state/
+__pycache__/
+*.pyc
+*.tar.gz
+.project-lock
+.mri-experiment

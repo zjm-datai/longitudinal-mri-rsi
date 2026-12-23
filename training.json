@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "project_root": "/data/workspace/zhujunmiao/longitudinal-mri-rsi",
+  "model_path": "/data/models/Qwen3.5-4B",
+  "render_variant": "axial8_mosaic",
+  "runtime": {
+    "python": "/data/workspace/zhujunmiao/longitudinal-mri-rsi/.venv-train/bin/python",
+    "shared_site_packages": "/data/venvs/vllm/lib/python3.10/site-packages",
+    "versions": {
+      "torch": "2.13.0",
+      "transformers": "5.20.2",
+      "peft": "0.21.3",
+      "bitsandbytes": "0.51.0",
+      "accelerate": "1.15.0"
+    }
+  },
+  "resources": {
+    "gpu_index": 0,
+    "gpu_uuid": "GPU-38254df3-77d1-cc59-a66d-7654ad1ca955",
+    "process_memory_fraction": 0.88,
+    "minimum_device_free_mib": 4096,
+    "maximum_temperature_c": 88,
+    "cpu_threads": 2
+  },
+  "quantization": {
+    "load_in_4bit": true,
+    "quant_type": "nf4",
+    "double_quant": true,
+    "compute_dtype": "bfloat16"
+  },
+  "lora": {
+    "rank": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "target_modules_regex": ".*language_model.*(?:q_proj|k_proj|v_proj|o_proj|gate_proj|up_proj|down_proj)$",
+    "freeze_visual": true
+  },
+  "profiles": {
+    "smoke": {
+      "scope": "existing_development_overfit_smoke",
+      "max_optimizer_steps": 20,
+      "gradient_accumulation_steps": 1,
+      "learning_rate": 0.0001,
+      "weight_decay": 0.0,
+      "warmup_fraction": 0.05,
+      "max_length": 2048,
+      "seed": 20261219,
+      "save_adapter": true
+    },
+    "pilot": {
+      "scope": "100_pair_patient_disjoint_automatic_report_pilot",
+      "epochs": 5,
+      "samples_per_class_per_epoch": 12,
+      "gradient_accumulation_steps": 4,
+      "learning_rate": 0.0001,
+      "weight_decay": 0.01,
+      "warmup_fraction": 0.05,
+      "max_length": 4096,
+      "seed": 20261219,
+      "save_adapter": true,
+      "evaluation_max_new_tokens": 192
+    }
+  },
+  "data": {
+    "target_pairs": 100,
+    "exclude_existing_development_patients": true,
+    "one_pair_per_patient": true,
+    "partition_fraction": {
+      "train": 0.70,
+      "validation": 0.15,
+      "test": 0.15
+    },
+    "seed": 20261219,
+    "transfer_limit_bytes": 45000000000,
+    "storage_limit_bytes": 18000000000,
+    "selection_policy": "automatic_report_supported_exploratory_not_independent_expert_review"
+  }
+}

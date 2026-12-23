@@ -1,0 +1,18 @@
+{
+  "shortlisted": 60,
+  "per_class_requested": 12,
+  "counts": {
+    "new": 12,
+    "resolved": 12,
+    "increased": 12,
+    "decreased": 12,
+    "stable": 12
+  },
+  "modality": {
+    "FLAIR": 35,
+    "T2w": 25
+  },
+  "all_five_classes": true,
+  "shortlist_digest": "ca46ec7965aef64e0e43ed06a231d40da85e0c7341bc6fef8583ce91be314152",
+  "policy": "Report-level shortlist only; image visibility and final eligibility still require review."
+}

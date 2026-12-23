@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "project_root": "/data/workspace/zhujunmiao/longitudinal-mri-rsi",
+  "model_path": "/data/models/Qwen3.5-4B",
+  "disk_limit_bytes": 20000000000,
+  "download_limit_bytes": 15000000000,
+  "min_free_disk_bytes": 50000000000,
+  "min_available_ram_bytes": 32000000000,
+  "min_gpu_free_mib": 30720,
+  "gpu_memory_limit_gib": 28,
+  "backend": {
+    "kind": "vllm",
+    "python": "/data/venvs/vllm/bin/python",
+    "command": "/data/venvs/vllm/bin/vllm",
+    "versions": {
+      "torch": "2.13.0",
+      "transformers": "5.20.2",
+      "vllm": "0.31.0"
+    },
+    "dtype": "bfloat16",
+    "max_model_len": 8192,
+    "gpu_memory_utilization": 0.40,
+    "max_num_seqs": 1,
+    "image_limit": 2,
+    "startup_seconds": 600,
+    "request_seconds": 300
+  },
+  "execution_policy": {
+    "review_mode": "automatic_unverified",
+    "gpu_mode": "shared_explicit",
+    "gpu_index": 0,
+    "min_device_free_mib": 8192,
+    "max_experiment_mib": 24576
+  },
+  "download_workers": 1,
+  "download_bytes_per_second": 5242880,
+  "cpu_threads": 2,
+  "target_per_class": 5,
+  "development_per_class": 5,
+  "interval_days": [30, 730],
+  "render": {
+    "z_mm": [-32, -16, 0, 16, 32, 48, 64, 80],
+    "columns": 4,
+    "tile_pixels": 280,
+    "percentiles": [1, 99],
+    "orientation": "RAS-neurological",
+    "max_volume_voxels": 25000000,
+    "default_variant": "axial8_mosaic",
+    "review_change_judgeable_floor": 10,
+    "variants": {
+      "axial8_mosaic": {
+        "kind": "mosaic",
+        "window_mode": "per_timepoint",
+        "columns": 4,
+        "tile_pixels": 280,
+        "panels": [
+          {"plane": "axial", "mm": -32},
+          {"plane": "axial", "mm": -16},
+          {"plane": "axial", "mm": 0},
+          {"plane": "axial", "mm": 16},
+          {"plane": "axial", "mm": 32},
+          {"plane": "axial", "mm": 48},
+          {"plane": "axial", "mm": 64},
+          {"plane": "axial", "mm": 80}
+        ]
+      },
+      "axial16_mosaic": {
+        "kind": "mosaic",
+        "window_mode": "per_timepoint",
+        "columns": 4,
+        "tile_pixels": 280,
+        "panels": [
+          {"plane": "axial", "mm": -32},
+          {"plane": "axial", "mm": -25},
+          {"plane": "axial", "mm": -17},
+          {"plane": "axial", "mm": -10},
+          {"plane": "axial", "mm": -2},
+          {"plane": "axial", "mm": 5},
+          {"plane": "axial", "mm": 13},
+          {"plane": "axial", "mm": 20},
+          {"plane": "axial", "mm": 28},
+          {"plane": "axial", "mm": 35},
+          {"plane": "axial", "mm": 43},
+          {"plane": "axial", "mm": 50},
+          {"plane": "axial", "mm": 58},
+          {"plane": "axial", "mm": 65},
+          {"plane": "axial", "mm": 73},
+          {"plane": "axial", "mm": 80}
+        ]
+      },
+      "triplane16_mosaic": {
+        "kind": "mosaic",
+        "window_mode": "per_timepoint",
+        "columns": 4,
+        "tile_pixels": 280,
+        "panels": [
+          {"plane": "axial", "mm": -32},
+          {"plane": "axial", "mm": -16},
+          {"plane": "axial", "mm": 0},
+          {"plane": "axial", "mm": 16},
+          {"plane": "axial", "mm": 32},
+          {"plane": "axial", "mm": 48},
+          {"plane": "axial", "mm": 64},
+          {"plane": "axial", "mm": 80},
+          {"plane": "coronal", "mm": -48},
+          {"plane": "coronal", "mm": -16},
+          {"plane": "coronal", "mm": 16},
+          {"plane": "coronal", "mm": 48},
+          {"plane": "sagittal", "mm": -48},
+          {"plane": "sagittal", "mm": -16},
+          {"plane": "sagittal", "mm": 16},
+          {"plane": "sagittal", "mm": 48}
+        ]
+      },
+      "axial8_independent": {
+        "kind": "independent",
+        "window_mode": "per_timepoint",
+        "columns": 4,
+        "tile_pixels": 280,
+        "panels": [
+          {"plane": "axial", "mm": -32},
+          {"plane": "axial", "mm": -16},
+          {"plane": "axial", "mm": 0},
+          {"plane": "axial", "mm": 16},
+          {"plane": "axial", "mm": 32},
+          {"plane": "axial", "mm": 48},
+          {"plane": "axial", "mm": 64},
+          {"plane": "axial", "mm": 80}
+        ]
+      }
+    }
+  },
+  "inference": {
+    "max_new_tokens": 192,
+    "max_text_chars": 6000,
+    "max_text_tokens": 4096,
+    "max_total_tokens": 8192,
+    "max_pixels_per_image": 1300000,
+    "max_seconds": 14400,
+    "seed": 20261211
+  },
+  "source_repositories": {
+    "primary": "Forithmus/MR-RATE",
+    "atlas": "Forithmus/MR-RATE-atlas",
+    "braintrace": "lanqz7766/BrainTRACE"
+  }
+}
